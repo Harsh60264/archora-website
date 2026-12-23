@@ -1,4 +1,51 @@
 {
+  "redirects": [
+    {
+      "source": "/terms-and-conditions-page",
+      "destination": "https://www.archora.in/why-us?tab=privacy",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "https://www.archora.in/why-us?tab=privacy",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-design-a-modular-ot-that-meets-nabh-standards",
+      "destination": "https://www.archora.in/journal/modular-ot-design-nabh-standards-guide",
+      "permanent": true
+    },
+    {
+      "source": "/how-architecture-influences-patient-recovery",
+      "destination": "https://www.archora.in/journal/healing-by-design-how-architecture-influences-patient-recovery",
+      "permanent": true
+    },
+    {
+      "source": "/5-common-mistakes-in-hospital-layout-planning",
+      "destination": "https://www.archora.in/journal/common-mistakes-hospital-layout-planning",
+      "permanent": true
+    },
+    {
+      "source": "/hospital-licenses-and-approvals-in-india",
+      "destination": "https://www.archora.in/journal/hospital-licenses-approvals-india-complete-guide",
+      "permanent": true
+    },
+    {
+      "source": "/hospital-fire-safety-norms-design-evacuation-and-nbc-guidelines",
+      "destination": "https://www.archora.in/journal/hospital-fire-safety-norms-nbc-nabh-design-guide",
+      "permanent": true
+    },
+    {
+      "source": "/hospital-zoning-and-circulation",
+      "destination": "https://www.archora.in/journal/hospital-zoning-circulation-planning-guide",
+      "permanent": true
+    },
+    {
+      "source": "/our-flow",
+      "destination": "https://www.archora.in/why-us",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
