@@ -222,6 +222,10 @@ export function WhyUs() {
       <Helmet>
         <title>Why Choose ARCHORA - Healthcare Infrastructure Specialists | India</title>
         <meta name="description" content="ARCHORA is India's dedicated healthcare infrastructure partner." />
+        <link rel="canonical" href="https://www.archora.in/why-us" />
+        <meta property="og:title" content="Why Choose ARCHORA - Healthcare Infrastructure Specialists | India" />
+        <meta property="og:description" content="ARCHORA is India's dedicated healthcare infrastructure partner." />
+        <meta property="og:url" content="https://www.archora.in/why-us" />
         <script type="application/ld+json">{JSON.stringify({
           "@context":"https://schema.org","@type":"FAQPage",
           "mainEntity": faqSections.flatMap(s => s.questions.map(item => ({

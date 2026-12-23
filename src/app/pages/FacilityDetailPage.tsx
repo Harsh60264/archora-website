@@ -2,6 +2,7 @@ import { useParams, Link, useNavigate } from "react-router";
 import { motion, useInView } from "motion/react";
 import { useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, ChevronDown } from "lucide-react";
+import { Helmet } from "react-helmet";
 
 // ─── Types ─────────────────────────────────────────────────────────────────────
 interface ComplianceItem {
@@ -1227,6 +1228,14 @@ export function FacilityDetailPage() {
 
   return (
     <div className="archora-page-scope" style={{ minHeight: "100vh", background: "#040e1a", overflowX: "hidden" }}>
+      <Helmet>
+        <title>{data.title} Design & Infrastructure | ARCHORA</title>
+        <meta name="description" content={data.intro[0]} />
+        <link rel="canonical" href={`https://www.archora.in/facilities/${data.id}`} />
+        <meta property="og:title" content={`${data.title} Design & Infrastructure | ARCHORA`} />
+        <meta property="og:description" content={data.intro[0]} />
+        <meta property="og:url" content={`https://www.archora.in/facilities/${data.id}`} />
+      </Helmet>
       <style>{`
         @keyframes pulseRing { 0%,100%{transform:scale(1);opacity:0.12} 50%{transform:scale(1.06);opacity:0.22} }
         @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }

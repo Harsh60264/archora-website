@@ -11,20 +11,20 @@ function SEOHead() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Blog",
-    "@id": "https://archora.in/journal#blog",
+    "@id": "https://www.archora.in/journal#blog",
     "name": "ARCHORA Journal, Healthcare Infrastructure Insights",
     "description": "Expert insights on hospital design, NABH compliance, modular OT design, hospital licensing, and healthcare infrastructure in India.",
-    "url": "https://archora.in/journal",
+    "url": "https://www.archora.in/journal",
     "publisher": {
       "@type": "Organization",
       "name": "ARCHORA Healthcare Infrastructure",
-      "url": "https://archora.in"
+      "url": "https://www.archora.in/"
     },
     "blogPost": [
       {
         "@type": "BlogPosting",
         "headline": "The Blueprint for Success: Master Planning, NABH Compliance, and Turnkey Hospital Architecture",
-        "url": "https://archora.in/journal/master-planning-nabh-compliance-turnkey-hospital-architecture",
+        "url": "https://www.archora.in/journal/master-planning-nabh-compliance-turnkey-hospital-architecture",
         "datePublished": "2026-10-09",
         "author": { "@type": "Person", "name": "Ar. Vivek Patil" },
         "keywords": "hospital master planning, NABH compliance, turnkey hospital architecture, modular OT design, ICU architecture, hospital design India"
@@ -32,7 +32,7 @@ function SEOHead() {
       {
         "@type": "BlogPosting",
         "headline": "Healing by Design: How Hospital Architecture Directly Influences Patient Recovery",
-        "url": "https://archora.in/journal/healing-by-design-how-architecture-influences-patient-recovery",
+        "url": "https://www.archora.in/journal/healing-by-design-how-architecture-influences-patient-recovery",
         "datePublished": "2025-06-27",
         "author": { "@type": "Organization", "name": "Team ARCHORA" },
         "keywords": "biophilic design, NABH, patient recovery, hospital architecture"
@@ -40,7 +40,7 @@ function SEOHead() {
       {
         "@type": "BlogPosting",
         "headline": "Hospital Licenses & Approvals in India: A Complete Design-to-Commissioning Guide (2025)",
-        "url": "https://archora.in/journal/hospital-licenses-approvals-india-complete-guide",
+        "url": "https://www.archora.in/journal/hospital-licenses-approvals-india-complete-guide",
         "datePublished": "2025-07-01",
         "author": { "@type": "Organization", "name": "Team ARCHORA" },
         "keywords": "NABH, hospital licensing India, building approvals, healthcare compliance"
@@ -48,7 +48,7 @@ function SEOHead() {
       {
         "@type": "BlogPosting",
         "headline": "Hospital Zoning & Circulation Planning: Designing for Safety, Hygiene, and Efficiency",
-        "url": "https://archora.in/journal/hospital-zoning-circulation-planning-guide",
+        "url": "https://www.archora.in/journal/hospital-zoning-circulation-planning-guide",
         "datePublished": "2025-07-04",
         "author": { "@type": "Organization", "name": "Team ARCHORA" },
         "keywords": "hospital zoning, infection control, NABH, circulation planning"
@@ -56,7 +56,7 @@ function SEOHead() {
       {
         "@type": "BlogPosting",
         "headline": "How to Design a Modular OT That Meets NABH Standards: Complete Guide (2025)",
-        "url": "https://archora.in/journal/modular-ot-design-nabh-standards-guide",
+        "url": "https://www.archora.in/journal/modular-ot-design-nabh-standards-guide",
         "datePublished": "2025-07-11",
         "author": { "@type": "Organization", "name": "Team ARCHORA" },
         "keywords": "modular OT, laminar airflow, NABH OT standards, HVAC"
@@ -64,7 +64,7 @@ function SEOHead() {
       {
         "@type": "BlogPosting",
         "headline": "Digitally Integrated OTs: What Modern Surgeons Expect & How to Design for It",
-        "url": "https://archora.in/journal/digitally-integrated-ot-design-smart-operation-theatre",
+        "url": "https://www.archora.in/journal/digitally-integrated-ot-design-smart-operation-theatre",
         "datePublished": "2025-07-18",
         "author": { "@type": "Organization", "name": "Team ARCHORA" },
         "keywords": "smart OT, PACS integration, digital OT, NABH, MEP"
@@ -72,7 +72,7 @@ function SEOHead() {
       {
         "@type": "BlogPosting",
         "headline": "5 Common Mistakes in Hospital Layout Planning (And How to Avoid Them)",
-        "url": "https://archora.in/journal/common-mistakes-hospital-layout-planning",
+        "url": "https://www.archora.in/journal/common-mistakes-hospital-layout-planning",
         "datePublished": "2025-07-22",
         "author": { "@type": "Organization", "name": "Team ARCHORA" },
         "keywords": "hospital planning, workflow design, NABH, emergency department, master planning"
@@ -80,7 +80,7 @@ function SEOHead() {
       {
         "@type": "BlogPosting",
         "headline": "Hospital Fire Safety Norms: NBC 2016, NABH Compliance & Evacuation Design Guide",
-        "url": "https://archora.in/journal/hospital-fire-safety-norms-nbc-nabh-design-guide",
+        "url": "https://www.archora.in/journal/hospital-fire-safety-norms-nbc-nabh-design-guide",
         "datePublished": "2025-07-26",
         "author": { "@type": "Organization", "name": "Team ARCHORA" },
         "keywords": "fire safety, NBC 2016, NABH, evacuation design, fire NOC"
@@ -88,7 +88,7 @@ function SEOHead() {
       {
         "@type": "BlogPosting",
         "headline": "Why Your Hospital Startup Timeline Will Double (And How ARCHORA Prevents It)",
-        "url": "https://archora.in/journal/why-hospital-startup-timeline-doubles-how-archora-prevents-it",
+        "url": "https://www.archora.in/journal/why-hospital-startup-timeline-doubles-how-archora-prevents-it",
         "datePublished": "2026-02-20",
         "author": { "@type": "Person", "name": "Prasad Patil" },
         "keywords": "hospital timeline, NABH-first design, turnkey delivery, project planning"
@@ -96,7 +96,7 @@ function SEOHead() {
        {
         "@type": "BlogPosting",
         "headline": "Why Every Hospital Needs a View: Nature, Daylight and Patient Recovery",
-        "url": "https://archora.in/journal/biophilic-hospital-design-daylight-nature-patient-recovery",
+        "url": "https://www.archora.in/journal/biophilic-hospital-design-daylight-nature-patient-recovery",
         "datePublished": "2026-09-08",
         "author": { "@type": "Person", "name": "Ar. Vivek Patil" },
         "keywords": "biophilic design in hospital architecture, hospital daylight design, healing gardens, healthcare architecture"
@@ -109,12 +109,12 @@ function SEOHead() {
       <title>Journal, Healthcare Infrastructure Insights | ARCHORA</title>
       <meta name="description" content="Expert insights on hospital design, NABH compliance, modular OT design, hospital licensing, and healthcare infrastructure across India. Written by Team ARCHORA." />
       <meta name="keywords" content="hospital design India, NABH compliance, modular OT design, healthcare infrastructure, hospital licensing India, hospital zoning, biophilic design healthcare" />
-      <link rel="canonical" href="https://archora.in/journal" />
+      <link rel="canonical" href="https://www.archora.in/journal" />
       <meta property="og:type" content="website" />
-      <meta property="og:url" content="https://archora.in/journal" />
+      <meta property="og:url" content="https://www.archora.in/journal" />
       <meta property="og:title" content="ARCHORA Journal, Healthcare Infrastructure Insights" />
       <meta property="og:description" content="Expert insights on hospital design, NABH compliance, modular OT, and healthcare infrastructure in India." />
-      <meta property="og:image" content="https://archora.in/og-image.jpg" />
+      <meta property="og:image" content="https://www.archora.in/og-image.jpg" />
       <meta property="og:locale" content="en_IN" />
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
       <script type="application/ld+json">{JSON.stringify(schema)}</script>

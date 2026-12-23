@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { motion, useInView } from "motion/react";
 import { ArrowRight, ChevronDown, Search } from "lucide-react";
+import { Helmet } from "react-helmet";
 
 // ─── Data ──────────────────────────────────────────────────────────────────────
 
@@ -210,6 +211,14 @@ export function Facilities() {
 
   return (
     <div className="min-h-screen pt-20" style={{ overflowX: "hidden" }}>
+      <Helmet>
+        <title>Healthcare Facility Design & Compliance | ARCHORA</title>
+        <meta name="description" content="See how ARCHORA plans hospitals, clinics, diagnostic centres, laboratories, and specialist healthcare facilities for compliant, efficient operations." />
+        <link rel="canonical" href="https://www.archora.in/facilities" />
+        <meta property="og:title" content="Healthcare Facility Design & Compliance | ARCHORA" />
+        <meta property="og:description" content="See how ARCHORA plans hospitals, clinics, diagnostic centres, laboratories, and specialist healthcare facilities for compliant, efficient operations." />
+        <meta property="og:url" content="https://www.archora.in/facilities" />
+      </Helmet>
       <style>{`
 
         @keyframes scrollBounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(6px)} }

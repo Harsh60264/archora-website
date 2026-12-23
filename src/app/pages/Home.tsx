@@ -32,17 +32,17 @@ const schemaOrg = {
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://archora.in/#website",
-      "url": "https://archora.in/",
+      "@id": "https://www.archora.in/#website",
+      "url": "https://www.archora.in/",
       "name": "ARCHORA",
       "alternateName": ["Archora Healthcare Architecture", "Archora India"]
     },
     {
       "@type": "Organization",
-      "@id": "https://archora.in/#organization",
+      "@id": "https://www.archora.in/#organization",
       "name": "ARCHORA",
-      "url": "https://archora.in/",
-      "logo": "https://archora.in/alogo.png"
+      "url": "https://www.archora.in/",
+      "logo": "https://www.archora.in/alogo.png"
     }
   ]
 };
@@ -52,14 +52,14 @@ const schemaOrg = {
       <title>ARCHORA - Healthcare Architecture & Infrastructure Partner</title>
       <meta name="description" content="ARCHORA is a healthcare architecture firm designing NABH-compliant hospitals, clinics, OTs, ICUs, and labs across India, from planning to installation." />
       <meta name="keywords" content="hospital design India, healthcare infrastructure, NABH compliant hospital, modular OT design, hospital construction India, ICU infrastructure, medical college design, turnkey hospital, hospital architecture India, MEP engineering healthcare" />
-      <link rel="canonical" href="https://archora.in" />
+      <link rel="canonical" href="https://www.archora.in/" />
 
       {/* Open Graph */}
       <meta property="og:type" content="website" />
-      <meta property="og:url" content="https://archora.in" />
+      <meta property="og:url" content="https://www.archora.in/" />
       <meta property="og:title" content="ARCHORA - Healthcare Architecture & Infrastructure Partner" />
       <meta property="og:description" content="ARCHORA is a healthcare architecture firm designing NABH-compliant hospitals, clinics, OTs, ICUs, and labs across India, from planning to installation." />
-      <meta property="og:image" content="https://archora.in/og-image.jpg" />
+      <meta property="og:image" content="https://www.archora.in/og-image.jpg" />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:locale" content="en_IN" />
@@ -69,7 +69,7 @@ const schemaOrg = {
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="ARCHORA - Healthcare Architecture & Infrastructure Partner" />
       <meta name="twitter:description" content="ARCHORA is a healthcare architecture firm designing NABH-compliant hospitals, clinics, OTs, ICUs, and labs across India, from planning to installation." />
-      <meta name="twitter:image" content="https://archora.in/og-image.jpg" />
+      <meta name="twitter:image" content="https://www.archora.in/og-image.jpg" />
 
       {/* Geo & Language */}
       <meta name="geo.region" content="IN" />

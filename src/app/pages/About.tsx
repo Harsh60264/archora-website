@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import { useNavigate } from "react-router";
+import { Helmet } from "react-helmet";
 
 const WHATSAPP_URL = "https://wa.me/917218444700?text=Hi%20ARCHORA%2C%20I%20am%20interested%20in%20discussing%20a%20healthcare%20infrastructure%20project.";
 import { motion, AnimatePresence, useInView, useScroll, useTransform } from "motion/react";
@@ -463,6 +464,14 @@ export function About() {
 
   return (
     <div className="min-h-screen pt-20 archora-page-scope" style={{ overflowX: "hidden", fontFamily: FONT }}>
+      <Helmet>
+        <title>About ARCHORA | Healthcare Infrastructure Experts in India</title>
+        <meta name="description" content="Meet ARCHORA's healthcare infrastructure team. We plan and deliver hospitals, clinics, and specialist healthcare facilities across India." />
+        <link rel="canonical" href="https://www.archora.in/about" />
+        <meta property="og:title" content="About ARCHORA | Healthcare Infrastructure Experts in India" />
+        <meta property="og:description" content="Meet ARCHORA's healthcare infrastructure team. We plan and deliver hospitals, clinics, and specialist healthcare facilities across India." />
+        <meta property="og:url" content="https://www.archora.in/about" />
+      </Helmet>
       <style>{`
         /* ── Global font reset ── */
         .archora-page-scope * { font-family: Calibri, 'Calibri', Arial, sans-serif !important; }

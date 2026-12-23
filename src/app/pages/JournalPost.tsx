@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useParams, Link } from "react-router";
 import { motion, AnimatePresence } from "motion/react";
 import { ArrowLeft, Calendar, Clock, ArrowRight } from "lucide-react";
+import { Helmet } from "react-helmet";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -2168,6 +2169,16 @@ export function JournalPost() {
 
   return (
     <div style={{ minHeight: "100vh", background: "#f7fbfe" }}>
+      <Helmet>
+        <title>{article.title} | ARCHORA Journal</title>
+        <meta name="description" content={article.excerpt} />
+        <link rel="canonical" href={`https://www.archora.in/journal/${article.slug}`} />
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content={`${article.title} | ARCHORA Journal`} />
+        <meta property="og:description" content={article.excerpt} />
+        <meta property="og:url" content={`https://www.archora.in/journal/${article.slug}`} />
+        <meta property="og:image" content={`https://www.archora.in${article.image}`} />
+      </Helmet>
       <style>{responsiveStyles}</style>
 
       {/* ── Hero ──────────────────────────────────────────────────────────── */}

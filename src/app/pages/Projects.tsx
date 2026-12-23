@@ -549,6 +549,10 @@ export function Projects() {
       <Helmet>
         <title>Our Projects, Healthcare Infrastructure Portfolio | ARCHORA</title>
         <meta name="description" content="Explore ARCHORA's ongoing healthcare infrastructure projects across India, hospitals, multispecialty facilities, and turnkey redevelopments delivered with clinical workflow and NABH compliance at the core." />
+        <link rel="canonical" href="https://www.archora.in/projects" />
+        <meta property="og:title" content="Our Projects, Healthcare Infrastructure Portfolio | ARCHORA" />
+        <meta property="og:description" content="Explore ARCHORA's healthcare infrastructure projects across India." />
+        <meta property="og:url" content="https://www.archora.in/projects" />
       </Helmet>
 
       <div style={{ fontFamily: FONT, overflowX: "hidden", background: C.navy, paddingTop: 72 }}>

@@ -1,6 +1,7 @@
 import { useState, useRef } from "react";
 import { Link, useNavigate } from "react-router";
 import { motion, AnimatePresence, useInView } from "motion/react";
+import { Helmet } from "react-helmet";
 import {
   FileText, Building2, Shield, ScrollText, Wrench, Zap,
   Activity, HardHat, Package, ClipboardList, ArrowRight,
@@ -417,6 +418,14 @@ export function Services() {
 
   return (
     <div className="min-h-screen pt-20 archora-page-scope" style={{ overflowX: "hidden", fontFamily: FONT }}>
+      <Helmet>
+        <title>Hospital Design & Healthcare Infrastructure Services | ARCHORA</title>
+        <meta name="description" content="Explore ARCHORA's hospital planning, healthcare architecture, NABH compliance, modular OT and ICU, engineering, and turnkey project services across India." />
+        <link rel="canonical" href="https://www.archora.in/services" />
+        <meta property="og:title" content="Hospital Design & Healthcare Infrastructure Services | ARCHORA" />
+        <meta property="og:description" content="Explore ARCHORA's hospital planning, healthcare architecture, NABH compliance, modular OT and ICU, engineering, and turnkey project services across India." />
+        <meta property="og:url" content="https://www.archora.in/services" />
+      </Helmet>
       <style>{`
         /* ── Global font reset ── */
         .archora-page-scope * { font-family: Calibri, 'Calibri', Arial, sans-serif !important; }

@@ -27,22 +27,22 @@ function SEOHead() {
     "@graph": [
       {
         "@type": "ContactPage",
-        "@id": "https://archora.in/contact#webpage",
-        "url": "https://archora.in/contact",
+        "@id": "https://www.archora.in/contact#webpage",
+        "url": "https://www.archora.in/contact",
         "name": "Contact ARCHORA | Hospital Design & Healthcare Infrastructure Enquiries",
         "description": "Planning a hospital, clinic, modular OT, or healthcare facility? Contact ARCHORA for expert healthcare infrastructure consultation. Based in Thane, serving clients globally.",
-        "isPartOf": { "@id": "https://archora.in/#website" },
+        "isPartOf": { "@id": "https://www.archora.in/#website" },
         "breadcrumb": {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://archora.in" },
-            { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://archora.in/contact" }
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.archora.in/" },
+            { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.archora.in/contact" }
           ]
         }
       },
       {
         "@type": "LocalBusiness",
-        "@id": "https://archora.in/#localbusiness",
+        "@id": "https://www.archora.in/#localbusiness",
         "name": "ARCHORA Healthcare Infrastructure",
         "url": "https://www.archora.in",
         "logo": "https://www.archora.in/logo.png",
@@ -106,12 +106,12 @@ function SEOHead() {
       <title>Contact ARCHORA | Hospital Design & Healthcare Infrastructure Enquiries</title>
       <meta name="description" content="Planning a hospital, clinic, modular OT, or healthcare facility? Contact ARCHORA for expert healthcare infrastructure consultation. Based in Thane, serving clients globally." />
       <meta name="keywords" content="contact ARCHORA, hospital design enquiry, healthcare infrastructure India, NABH hospital design consultation, modular OT enquiry, hospital construction India, Thane healthcare infrastructure" />
-      <link rel="canonical" href="https://archora.in/contact" />
+      <link rel="canonical" href="https://www.archora.in/contact" />
       <meta property="og:type" content="website" />
-      <meta property="og:url" content="https://archora.in/contact" />
+      <meta property="og:url" content="https://www.archora.in/contact" />
       <meta property="og:title" content="Contact ARCHORA | Hospital Design & Healthcare Infrastructure Enquiries" />
       <meta property="og:description" content="Planning a hospital, clinic, modular OT, or healthcare facility? Contact ARCHORA, a dedicated healthcare infrastructure partner. Based in Thane, delivering globally." />
-      <meta property="og:image" content="https://archora.in/og-image.jpg" />
+      <meta property="og:image" content="https://www.archora.in/og-image.jpg" />
       <meta property="og:locale" content="en_IN" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Contact ARCHORA | Hospital Design & Healthcare Infrastructure" />

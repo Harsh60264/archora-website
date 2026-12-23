@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import { useNavigate } from "react-router";
 import { motion, AnimatePresence, useInView } from "motion/react";
+import { Helmet } from "react-helmet";
 import {
   ArrowLeft, ArrowRight, ChevronDown, ChevronUp,
   FileText, Building2, Shield, ScrollText, Wrench, Zap, Activity, Check,
@@ -1685,6 +1686,14 @@ export function ServiceDetailPage({ service, onBack }: { service: ServiceData; o
 
   return (
     <div className="archora-page-scope" style={{ fontFamily: FONT }}>
+      <Helmet>
+        <title>{service.pageTitle} | ARCHORA</title>
+        <meta name="description" content={service.metaDesc} />
+        <link rel="canonical" href={`https://www.archora.in/services/${service.slug}`} />
+        <meta property="og:title" content={`${service.pageTitle} | ARCHORA`} />
+        <meta property="og:description" content={service.metaDesc} />
+        <meta property="og:url" content={`https://www.archora.in/services/${service.slug}`} />
+      </Helmet>
       <style>{`
         .archora-page-scope * { font-family: Calibri, 'Calibri', Arial, sans-serif !important; }
         @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
