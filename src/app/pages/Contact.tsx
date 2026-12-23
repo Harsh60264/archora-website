@@ -103,19 +103,19 @@ function SEOHead() {
 
   return (
     <Helmet>
-      <title>Contact ARCHORA | Hospital Design & Healthcare Infrastructure Enquiries</title>
-      <meta name="description" content="Planning a hospital, clinic, modular OT, or healthcare facility? Contact ARCHORA for expert healthcare infrastructure consultation. Based in Thane, serving clients globally." />
-      <meta name="keywords" content="contact ARCHORA, hospital design enquiry, healthcare infrastructure India, NABH hospital design consultation, modular OT enquiry, hospital construction India, Thane healthcare infrastructure" />
+      <title>Contact ARCHORA | Hospital Design Consultation</title>
+      <meta name="description" content="Planning a hospital or healthcare facility? Contact ARCHORA for planning, architecture, modular OT/ICU and turnkey project enquiries. Thane, India." />
+      <meta name="keywords" content="contact ARCHORA, hospital design consultation, healthcare architecture India, hospital planning enquiry, modular OT and ICU design, Thane healthcare infrastructure" />
       <link rel="canonical" href="https://www.archora.in/contact" />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://www.archora.in/contact" />
-      <meta property="og:title" content="Contact ARCHORA | Hospital Design & Healthcare Infrastructure Enquiries" />
-      <meta property="og:description" content="Planning a hospital, clinic, modular OT, or healthcare facility? Contact ARCHORA, a dedicated healthcare infrastructure partner. Based in Thane, delivering globally." />
+      <meta property="og:title" content="Contact ARCHORA | Hospital Design Consultation" />
+      <meta property="og:description" content="Planning a hospital or healthcare facility? Contact ARCHORA for planning, architecture, modular OT/ICU and turnkey project enquiries. Thane, India." />
       <meta property="og:image" content="https://www.archora.in/og-image.jpg" />
       <meta property="og:locale" content="en_IN" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Contact ARCHORA | Hospital Design & Healthcare Infrastructure" />
-      <meta name="twitter:description" content="Get in touch with India's dedicated healthcare infrastructure partner. Free initial consultation." />
+      <meta name="twitter:title" content="Contact ARCHORA | Hospital Design Consultation" />
+      <meta name="twitter:description" content="Planning a hospital or healthcare facility? Contact ARCHORA for hospital planning, architecture, modular OT/ICU and turnkey project enquiries." />
       <meta name="geo.region" content="IN-MH" />
       <meta name="geo.placename" content="Thane, Maharashtra, India" />
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
@@ -136,9 +136,9 @@ function MedicalCross({ size = 20, color = C.red, opacity = 0.85 }: { size?: num
   );
 }
 
-function SectionLabel({ text, light = false }: { text: string; light?: boolean }) {
+function SectionLabel({ text, light = false, centered = false }: { text: string; light?: boolean; centered?: boolean }) {
   return (
-    <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 20 }}>
+    <div style={{ display: "flex", alignItems: "center", justifyContent: centered ? "center" : "flex-start", gap: 14, marginBottom: 20 }}>
       <span style={{ width: 28, height: 1, background: light ? "rgba(75,204,212,0.6)" : C.blue, display: "block" }} />
       <span style={{ fontFamily: "Calibri, Arial, sans-serif", fontSize: 39, letterSpacing: "0.28em", textTransform: "uppercase", color: light ? "rgba(75,204,212,0.7)" : C.blue }}>
         {text}
@@ -311,7 +311,7 @@ export function Contact() {
 
           /* Shared section wrapper: fixed 80px side padding crushed mobile content. */
           .contact-wrap {
-            max-width: 1280px;
+            max-width: 1600px;
             margin: 0 auto;
             padding: 0 80px;
             box-sizing: border-box;
@@ -326,7 +326,7 @@ export function Contact() {
           .contact-hero-wrap {
             position: relative;
             height: 100%;
-            max-width: 1280px;
+            max-width: 1600px;
             margin: 0 auto;
             padding: 48px 80px 0;
             display: flex;
@@ -545,9 +545,9 @@ export function Contact() {
             FAQ
         ══════════════════════════════════════════ */}
         <section aria-labelledby="faq-heading" style={{ background: C.dark, padding: "64px 0", position: "relative", overflow: "hidden" }}>
-          <div className="contact-wrap" style={{ maxWidth: 860, position: "relative" }}>
+          <div className="contact-wrap" style={{ maxWidth: 1000, position: "relative" }}>
             <motion.div style={{ textAlign: "center", marginBottom: 48 }} {...fadeUp}>
-              <SectionLabel text="Frequently Asked Questions" light />
+              <SectionLabel text="Frequently Asked Questions" light centered />
               <h2 id="faq-heading" style={{ color: C.white, fontSize: "clamp(1.6rem, 6vw, 2.6rem)", fontFamily: "Calibri, Arial, sans-serif", fontWeight: 400, margin: 0 }}>
                 Common Questions About Working With ARCHORA
               </h2>
@@ -614,9 +614,9 @@ export function Contact() {
             />
           ))}
 
-          <div className="contact-wrap" style={{ maxWidth: 720, textAlign: "center", position: "relative", zIndex: 10 }}>
+          <div className="contact-wrap" style={{ maxWidth: 900, textAlign: "center", position: "relative", zIndex: 10 }}>
             <motion.div {...fadeUp}>
-              <SectionLabel text="Ready to Start?" light />
+              <SectionLabel text="Ready to Start?" light centered />
               <h2 id="final-cta" style={{ color: C.white, fontSize: "clamp(1.9rem, 7vw, 3.4rem)", fontFamily: "Calibri, Arial, sans-serif", fontWeight: 400, lineHeight: 1.15, marginBottom: 20 }}>
                 Planning a Healthcare Facility?<br />
                 <em style={{ color: C.teal, fontStyle: "italic" }}>Let's Talk.</em>

@@ -419,11 +419,11 @@ export function Services() {
   return (
     <div className="min-h-screen pt-20 archora-page-scope" style={{ overflowX: "hidden", fontFamily: FONT }}>
       <Helmet>
-        <title>Hospital Design & Healthcare Infrastructure Services | ARCHORA</title>
-        <meta name="description" content="Explore ARCHORA's hospital planning, healthcare architecture, NABH compliance, modular OT and ICU, engineering, and turnkey project services across India." />
+        <title>Hospital Planning, Design &amp; Engineering Services | ARCHORA</title>
+        <meta name="description" content="Explore hospital feasibility, healthcare architecture, statutory approvals, NABH-aligned design, modular OT/ICU, MEP and turnkey services from ARCHORA." />
         <link rel="canonical" href="https://www.archora.in/services" />
-        <meta property="og:title" content="Hospital Design & Healthcare Infrastructure Services | ARCHORA" />
-        <meta property="og:description" content="Explore ARCHORA's hospital planning, healthcare architecture, NABH compliance, modular OT and ICU, engineering, and turnkey project services across India." />
+        <meta property="og:title" content="Hospital Planning, Design &amp; Engineering Services | ARCHORA" />
+        <meta property="og:description" content="Explore hospital feasibility, healthcare architecture, statutory approvals, NABH-aligned design, modular OT/ICU, MEP and turnkey services from ARCHORA." />
         <meta property="og:url" content="https://www.archora.in/services" />
       </Helmet>
       <style>{`
@@ -445,7 +445,7 @@ export function Services() {
 
         /* Consistent horizontal padding for all sections */
         .svc-wrap {
-          max-width: 1200px;
+          max-width: 1600px;
           margin: 0 auto;
           padding: 0 80px;
           box-sizing: border-box;
@@ -455,7 +455,7 @@ export function Services() {
 
         /* Narrow wrap for intro / CTA */
         .svc-wrap-narrow {
-          max-width: 900px;
+          max-width: 1100px;
           margin: 0 auto;
           padding: 0 80px;
           box-sizing: border-box;
@@ -467,7 +467,7 @@ export function Services() {
         .svc-hero-content {
           position: relative;
           height: 100%;
-          max-width: 1200px;
+          max-width: 1600px;
           margin: 0 auto;
           padding: 0 80px;
           display: flex;
@@ -479,7 +479,7 @@ export function Services() {
         @media (max-width: 640px)  { .svc-hero-content { padding: 0 20px; } }
 
         /* Hero heading */
-        .svc-hero-h1 { font-size: clamp(2rem, 6vw, 4.4rem); }
+        .svc-hero-h1 { font-size: clamp(2.2rem, 4vw, 4rem); }
 
         /* Hero sidebar decoration — hide on mobile */
         .svc-hero-sidebar {
@@ -604,7 +604,7 @@ export function Services() {
         </div>
 
         <div className="svc-hero-content">
-          <div style={{ maxWidth: "680px" }}>
+          <div style={{ maxWidth: "1050px" }}>
             <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.7, delay: 0.2 }} style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 22 }}>
               <span style={{ fontFamily: FONT, fontSize: "clamp(11px, 1.3vw, 15px)", letterSpacing: "0.32em", textTransform: "uppercase", color: "rgba(255,255,255,0.90)", fontWeight: 700 }}>Healthcare Infrastructure Services</span>
             </motion.div>

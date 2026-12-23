@@ -466,10 +466,10 @@ export function About() {
     <div className="min-h-screen pt-20 archora-page-scope" style={{ overflowX: "hidden", fontFamily: FONT }}>
       <Helmet>
         <title>About ARCHORA | Healthcare Infrastructure Experts in India</title>
-        <meta name="description" content="Meet ARCHORA's healthcare infrastructure team. We plan and deliver hospitals, clinics, and specialist healthcare facilities across India." />
+        <meta name="description" content="Meet ARCHORA, a healthcare architecture team planning hospitals, clinics and specialist facilities across India from concept to commissioning." />
         <link rel="canonical" href="https://www.archora.in/about" />
         <meta property="og:title" content="About ARCHORA | Healthcare Infrastructure Experts in India" />
-        <meta property="og:description" content="Meet ARCHORA's healthcare infrastructure team. We plan and deliver hospitals, clinics, and specialist healthcare facilities across India." />
+        <meta property="og:description" content="Meet ARCHORA, a healthcare architecture team planning hospitals, clinics and specialist facilities across India from concept to commissioning." />
         <meta property="og:url" content="https://www.archora.in/about" />
       </Helmet>
       <style>{`
@@ -511,7 +511,7 @@ export function About() {
 
         /* Section wrapper — consistent horizontal padding */
         .about-wrap {
-          max-width: 1280px;
+          max-width: 1600px;
           margin: 0 auto;
           padding: 0 80px;
           box-sizing: border-box;
@@ -521,7 +521,7 @@ export function About() {
 
         /* Narrow wrap for intro / story / CTA */
         .about-wrap-narrow {
-          max-width: 860px;
+          max-width: 1000px;
           margin: 0 auto;
           padding: 0 80px;
           box-sizing: border-box;
@@ -533,7 +533,7 @@ export function About() {
         .about-hero-content {
           position: relative;
           height: 100%;
-          max-width: 1280px;
+          max-width: 1600px;
           margin: 0 auto;
           padding: 0 80px;
           display: flex;
@@ -677,6 +677,10 @@ export function About() {
           gap: 14px;
           justify-content: center;
           flex-wrap: wrap;
+          width: min(1000px, calc(100vw - 48px));
+          max-width: 1000px;
+          margin-left: 50%;
+          transform: translateX(-50%);
         }
         @media (max-width: 480px) {
           .about-cta-btns { flex-direction: column; align-items: stretch; }
@@ -734,7 +738,7 @@ export function About() {
         </div>
 
         <motion.div className="about-hero-content" style={{ opacity: heroOpacity }}>
-          <div style={{ maxWidth: "680px" }}>
+          <div style={{ maxWidth: "900px" }}>
             <motion.div className="flex items-center gap-3 mb-5" initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.7, delay: 0.2 }}>
               <span style={{ fontFamily: FONT, fontSize: 13, fontWeight: 700, letterSpacing: "0.32em", textTransform: "uppercase", color: "rgba(255,255,255,0.90)" }}>Healthcare Infrastructure Partner</span>
             </motion.div>

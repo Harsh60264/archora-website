@@ -24,6 +24,8 @@ interface Article {
   slug: string;
   category: string;
   title: string;
+  metaTitle: string;
+  metaDescription: string;
   excerpt: string;
   date: string;
   readTime: string;
@@ -43,6 +45,8 @@ const articles: Article[] = [
     slug: "master-planning-nabh-compliance-turnkey-hospital-architecture",
     category: "Hospital Design",
     title: "The Blueprint for Success: Master Planning, NABH Compliance, and Turnkey Hospital Architecture",
+    metaTitle: "Hospital Master Planning & NABH Design | ARCHORA",
+    metaDescription: "Learn how hospital master planning, NABH-aligned design, modular OT/ICU planning and coordinated project delivery support efficient healthcare facilities.",
     excerpt:
       "Discover how specialized hospital master planning, Day-1 NABH compliance integration, modular OT/ICU engineering, and turnkey execution build high-efficiency, profitable medical facilities.",
     date: "October 9, 2026",
@@ -196,6 +200,8 @@ const articles: Article[] = [
     slug: "healing-by-design-how-architecture-influences-patient-recovery",
     category: "Hospital Design",
     title: "Healing by Design: How Hospital Architecture Directly Influences Patient Recovery",
+    metaTitle: "How Hospital Architecture Supports Patient Recovery | ARCHORA",
+    metaDescription: "Explore how daylight, wayfinding, room layouts and material choices in hospital architecture can support patient comfort, recovery and clinical workflows.",
     excerpt:
       "Every corridor, window orientation, ceiling height, and material choice has a measurable impact on how quickly patients recover. The built environment is a silent but powerful caregiver.",
     date: "June 27, 2025",
@@ -256,6 +262,8 @@ const articles: Article[] = [
     slug: "hospital-licenses-approvals-india-complete-guide",
     category: "Healthcare Compliance",
     title: "Hospital Licenses & Approvals in India: A Complete Design-to-Commissioning Guide (2025)",
+    metaTitle: "Hospital Licences & Approvals in India | ARCHORA",
+    metaDescription: "A practical guide to hospital licences and approvals in India, from land-use clearance and registrations to fire safety and NABH readiness.",
     excerpt: "From Land Use Clearance to NABH accreditation, a practitioner's guide to every regulatory approval required, and how your design decisions directly determine how smoothly you move through each stage.",
     date: "July 1, 2025",
     readTime: "9–10 min read",
@@ -316,6 +324,8 @@ const articles: Article[] = [
     slug: "hospital-zoning-circulation-planning-guide",
     category: "Hospital Design",
     title: "Hospital Zoning & Circulation Planning: Designing for Safety, Hygiene, and Efficiency",
+    metaTitle: "Hospital Zoning & Circulation Planning | ARCHORA",
+    metaDescription: "Understand hospital zoning, patient and staff circulation, clean and dirty flows, infection control and how layout decisions affect safe operations.",
     excerpt: "Patients moving through the wrong corridors. Waste crossing clean zones. Sterile areas compromised by inadequate air pressure differentials. These are not hypothetical problems, they are the daily reality of hospitals designed without rigorous zoning strategy.",
     date: "July 4, 2025",
     readTime: "8–9 min read",
@@ -367,6 +377,8 @@ const articles: Article[] = [
     slug: "modular-ot-design-nabh-standards-guide",
     category: "Modular OT",
     title: "How to Design a Modular OT That Meets NABH Standards: Complete Guide (2025)",
+    metaTitle: "NABH-Aligned Modular OT Design Guide | ARCHORA",
+    metaDescription: "Plan a modular operating theatre with suitable zoning, airflow, finishes and coordinated MEP systems aligned with hospital clinical and safety needs.",
     excerpt:
       "The operating theatre is the most demanding space in any hospital. A well-designed modular OT makes doing the right thing easy, the right air pressure differentials, zoning, surface finishes, and MEP integration, all working invisibly.",
     date: "July 11, 2025",
@@ -603,6 +615,8 @@ const articles: Article[] = [
     slug: "digitally-integrated-ot-design-smart-operation-theatre",
     category: "Modular OT",
     title: "Digitally Integrated OTs: What Modern Surgeons Expect & How to Design for It",
+    metaTitle: "Digital Operation Theatre Design | ARCHORA",
+    metaDescription: "Explore smart OT planning for imaging, digital records, environmental controls and communication systems in modern operating theatres.",
     excerpt:
       "Modern surgeons work within a digital ecosystem. An OT that cannot support real-time imaging, electronic records, smart environmental controls, and seamless communication is not just inconvenient, it is a clinical liability.",
     date: "July 18, 2025",
@@ -830,6 +844,8 @@ const articles: Article[] = [
     slug: "common-mistakes-hospital-layout-planning",
     category: "Hospital Design",
     title: "5 Common Mistakes in Hospital Layout Planning (And How to Avoid Them)",
+    metaTitle: "Hospital Layout Planning: 5 Common Mistakes | ARCHORA",
+    metaDescription: "Avoid five common hospital layout mistakes that can disrupt patient flow, delay commissioning, increase costs and create avoidable design changes.",
     excerpt:
       "Poor hospital layout planning costs money, delays commissioning, and endangers patients. These five mistakes appear consistently across projects of every scale, and every one of them is preventable at the design stage.",
     date: "July 22, 2025",
@@ -1051,6 +1067,8 @@ const articles: Article[] = [
     slug: "hospital-fire-safety-norms-nbc-nabh-design-guide",
     category: "Healthcare Compliance",
     title: "Hospital Fire Safety Norms: NBC 2016, NABH Compliance & Evacuation Design Guide",
+    metaTitle: "Hospital Fire Safety & NBC 2016 Guide | ARCHORA",
+    metaDescription: "Review hospital fire safety planning, NBC 2016 considerations, evacuation routes, compartmentation and Fire NOC design coordination.",
     excerpt:
       "Fire safety in hospitals is a life-safety obligation, not a checkbox. The design decisions made during planning (compartmentalisation, evacuation routes, suppression systems, materials) directly determine whether patients and staff survive a fire event.",
     date: "July 26, 2025",
@@ -1320,6 +1338,8 @@ const articles: Article[] = [
     slug: "why-hospital-startup-timeline-doubles-how-archora-prevents-it",
     category: "Hospital Planning",
     title: "Why Your Hospital Startup Timeline Will Double (And How ARCHORA Prevents It)",
+    metaTitle: "Hospital Project Delays: Causes & Planning Tips | ARCHORA",
+    metaDescription: "Discover planning and sequencing issues that can delay hospital projects, and how early feasibility, approvals coordination and project controls help.",
     excerpt:
       "Most hospital projects in India take 30+ months and blow their budget. The losses are avoidable, and they happen before a single wall is built, in the planning assumptions and sequencing choices made in the earliest weeks of the project.",
     date: "February 20, 2026",
@@ -1585,6 +1605,8 @@ const articles: Article[] = [
     slug: "biophilic-hospital-design-daylight-nature-patient-recovery",
     category: "Hospital Design",
     title: "Why Every Hospital Needs a View: Nature, Daylight and Patient Recovery",
+    metaTitle: "Daylight & Nature in Hospital Design | ARCHORA",
+    metaDescription: "See how daylight, views, courtyards and greenery can support more welcoming hospital environments while respecting clinical workflows and care needs.",
     excerpt:
       "How daylight, natural views, courtyards and greenery can create healthier and more supportive hospital environments, without compromising clinical function.",
     date: "September 8, 2026",
@@ -2170,12 +2192,12 @@ export function JournalPost() {
   return (
     <div style={{ minHeight: "100vh", background: "#f7fbfe" }}>
       <Helmet>
-        <title>{article.title} | ARCHORA Journal</title>
-        <meta name="description" content={article.excerpt} />
+        <title>{article.metaTitle}</title>
+        <meta name="description" content={article.metaDescription} />
         <link rel="canonical" href={`https://www.archora.in/journal/${article.slug}`} />
         <meta property="og:type" content="article" />
-        <meta property="og:title" content={`${article.title} | ARCHORA Journal`} />
-        <meta property="og:description" content={article.excerpt} />
+        <meta property="og:title" content={article.metaTitle} />
+        <meta property="og:description" content={article.metaDescription} />
         <meta property="og:url" content={`https://www.archora.in/journal/${article.slug}`} />
         <meta property="og:image" content={`https://www.archora.in${article.image}`} />
       </Helmet>

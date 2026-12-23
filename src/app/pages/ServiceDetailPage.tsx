@@ -63,8 +63,8 @@ export const servicesData: ServiceData[] = [
     slug: "feasibility-studies",
     icon: <FileText size={24} />,
     color: "#7eb8f7",
-    pageTitle: "Hospital Feasibility Study and Detailed Project Report Services in India",
-    metaDesc: "Planning a new hospital, clinic, or diagnostic centre in India? ARCHORA provides expert healthcare feasibility studies and detailed project reports that give you clarity before you commit capital.",
+    pageTitle: "Hospital Feasibility & DPR Services in India",
+    metaDesc: "Evaluate demand, site suitability, project costs and viability with hospital feasibility studies and detailed project reports from ARCHORA before you invest.",
     heroH1: "Hospital Feasibility Study and Detailed Project Report Services in India",
     heroSub: "Before you invest crores into a healthcare facility, you need evidence, not assumptions. ARCHORA prepares comprehensive feasibility studies and detailed project reports that give doctors, investors, and healthcare promoters a clear, data-backed picture of their project before a single drawing is made.",
     problem: {
@@ -211,8 +211,8 @@ export const servicesData: ServiceData[] = [
     slug: "healthcare-architecture",
     icon: <Building2 size={24} />,
     color: "#7eb8f7",
-    pageTitle: "Healthcare Architecture and Hospital Design Services in India",
-    metaDesc: "ARCHORA provides specialist healthcare architecture and clinical space planning services across India. NABH-compliant hospital design, department planning, and patient flow optimisation.",
+    pageTitle: "Healthcare Architecture & Hospital Design in India",
+    metaDesc: "Plan hospitals around clinical workflows, patient movement and future growth with ARCHORA's healthcare architecture and hospital design services across India.",
     heroH1: "Healthcare Architecture and Hospital Design Services in India",
     heroSub: "A hospital is not a building. It is a clinical environment where patient outcomes, staff efficiency, infection control, and operational performance are directly shaped by the quality of the design. ARCHORA designs healthcare facilities that work as well as they look.",
     problem: {
@@ -377,8 +377,8 @@ export const servicesData: ServiceData[] = [
     slug: "regulatory-compliance",
     icon: <Shield size={24} />,
     color: "#7eb8f7",
-    pageTitle: "NABH Compliant Hospital Design and Healthcare Regulatory Compliance Services in India",
-    metaDesc: "ARCHORA integrates NABH, NABL, INC, NMC, AERB, and all applicable regulatory standards into your healthcare facility design from day one. No last-minute corrections. No accreditation failures.",
+    pageTitle: "NABH & Healthcare Compliance Design Services",
+    metaDesc: "Integrate NABH, NABL, AERB, INC, NMC and applicable statutory requirements into healthcare facility planning and design from the start.",
     heroH1: "NABH Compliant Hospital Design and Healthcare Regulatory Compliance Services in India",
     heroSub: "Every healthcare facility in India must comply with a complex, multi-layered framework of national and state-level regulations. ARCHORA integrates every applicable compliance standard into your facility design from the very first drawing, so you never face costly corrections, failed inspections, or delayed openings.",
     problem: {
@@ -524,8 +524,8 @@ export const servicesData: ServiceData[] = [
     slug: "hospital-licensing",
     icon: <ScrollText size={24} />,
     color: "#7eb8f7",
-    pageTitle: "Hospital Licensing and Approvals Support Services in India | ARCHORA",
-    metaDesc: "ARCHORA provides expert hospital licensing and approvals support across India. Clinical establishment registration, fire NOC, AERB, PCPNDT, and all statutory approvals handled by specialists. Talk to our team today.",
+    pageTitle: "Hospital Licences & Approvals Support in India",
+    metaDesc: "Get support navigating clinical establishment registration, Fire NOC, AERB and other hospital approvals, coordinated with your facility design.",
     heroH1: "Hospital Licensing and Approvals Support Services in India",
     heroSub: "Opening a healthcare facility in India requires navigating one of the most complex multi-agency approval processes in any industry. ARCHORA provides structured, expert support for every licence and approval your facility needs, from the first application to the final certificate.",
     problem: {
@@ -682,8 +682,8 @@ export const servicesData: ServiceData[] = [
     slug: "structural-design",
     icon: <Wrench size={24} />,
     color: "#7eb8f7",
-    pageTitle: "Structural Design and Engineering for Hospitals and Healthcare Facilities in India | ARCHORA",
-    metaDesc: "ARCHORA provides specialist structural design and engineering for hospitals, medical colleges, and diagnostic centres across India. Heavy equipment loads, seismic compliance, and healthcare-specific structural requirements handled by experts.",
+    pageTitle: "Hospital Structural Design & Engineering",
+    metaDesc: "Healthcare-specific structural engineering for hospitals, medical colleges and diagnostic centres, including equipment loads, seismic design and durability.",
     heroH1: "Structural Design and Engineering for Hospitals and Healthcare Facilities in India",
     heroSub: "A hospital structure carries demands that no standard commercial building faces. Heavy medical equipment, vibration-sensitive clinical environments, 24x7 operational loads, and life-safety structural requirements all demand a structural engineer who understands healthcare from the ground up. ARCHORA delivers structural design built specifically for healthcare.",
     problem: {
@@ -844,8 +844,8 @@ export const servicesData: ServiceData[] = [
     slug: "mep-engineering",
     icon: <Zap size={24} />,
     color: "#7eb8f7",
-    pageTitle: "MEP Engineering Services for Hospitals and Healthcare Facilities in India | ARCHORA",
-    metaDesc: "ARCHORA provides specialist MEP engineering for hospitals, OTs, ICUs, and healthcare facilities across India. Medical gas, HVAC, electrical, plumbing, and fire protection systems designed for clinical performance and regulatory compliance.",
+    pageTitle: "Hospital MEP Engineering Services in India",
+    metaDesc: "Design medical gas, HVAC, electrical, plumbing and fire-protection systems for hospitals, operating theatres and ICUs with clinical use in mind.",
     heroH1: "MEP Engineering Services for Hospitals and Healthcare Facilities in India",
     heroSub: "The mechanical, electrical, and plumbing systems in a hospital are not building services. They are life-support infrastructure. Every pipe, every duct, every wire, and every medical gas outlet in a healthcare facility has a direct consequence for patient safety, clinical performance, and regulatory compliance. ARCHORA engineers these systems with the precision and rigour that healthcare demands.",
     problem: {
@@ -1014,8 +1014,8 @@ export const servicesData: ServiceData[] = [
     slug: "modular-ot-icu",
     icon: <Activity size={24} />,
     color: "#7eb8f7",
-    pageTitle: "Modular Operation Theatre and ICU Setup Services in India | ARCHORA",
-    metaDesc: "ARCHORA designs and installs modular OTs and ICUs for hospitals and surgical centres across India. Laminar airflow, medical gas, isolated power, NABH compliant, and fully turnkey. Talk to our team today.",
+    pageTitle: "Modular OT & ICU Design and Setup in India",
+    metaDesc: "ARCHORA plans and installs modular operating theatres and ICUs with coordinated airflow, medical gases, electrical systems and infection-control requirements.",
     heroH1: "Modular Operation Theatre and ICU Setup Services in India",
     heroSub: "An operating theatre and an intensive care unit are the two most critical clinical environments in any hospital. Every design decision, every material choice, every engineering system, and every installation detail in these spaces has a direct consequence for patient safety and surgical outcomes. ARCHORA designs, engineers, and delivers modular OTs and ICUs that meet the highest clinical and regulatory standards in India.",
     problem: {
@@ -1181,8 +1181,8 @@ export const servicesData: ServiceData[] = [
     slug: "turnkey-execution",
     icon: <HardHat size={24} />,
     color: "#7eb8f7",
-    pageTitle: "Turnkey Civil Construction and Interior Execution for Hospitals and Healthcare Facilities in India | ARCHORA",
-    metaDesc: "ARCHORA delivers turnkey civil construction and healthcare interior execution for hospitals, clinics, diagnostic centres, and medical colleges across India. Single point accountability from foundation to handover. Talk to our team today.",
+    pageTitle: "Turnkey Hospital Construction & Interiors",
+    metaDesc: "Coordinate hospital construction and clinical interiors from civil works to MEP, finishes and handover through ARCHORA's turnkey project delivery.",
     heroH1: "Turnkey Civil Construction and Interior Execution for Hospitals and Healthcare Facilities in India",
     heroSub: "Building a healthcare facility is not like building any other structure. Every wall, every floor, every ceiling, every surface, and every finish in a healthcare building has a clinical consequence. ARCHORA delivers the complete civil construction and interior execution of healthcare facilities under a single contract, a single programme, and a single point of accountability from foundation to handover.",
     problem: {
@@ -1343,8 +1343,8 @@ export const servicesData: ServiceData[] = [
     slug: "medical-equipment-planning",
     icon: <Package size={24} />,
     color: "#7eb8f7",
-    pageTitle: "Medical Equipment Planning and Procurement Services for Hospitals in India | ARCHORA",
-    metaDesc: "ARCHORA provides end-to-end medical equipment planning and procurement for hospitals, diagnostic centres, and healthcare facilities across India. Needs assessment, vendor selection, installation, and commissioning. Talk to our team today.",
+    pageTitle: "Hospital Medical Equipment Planning",
+    metaDesc: "Plan medical equipment needs, layouts, vendor coordination, installation and commissioning for hospitals and diagnostic facilities with ARCHORA.",
     heroH1: "Medical Equipment Planning and Procurement Services for Hospitals and Healthcare Facilities in India",
     heroSub: "The medical equipment in your hospital is not a procurement exercise. It is a clinical strategy decision. ARCHORA plans and procures medical equipment as an integrated part of the healthcare facility design and construction process, ensuring every piece of equipment is clinically appropriate, correctly specified, properly installed, and ready to operate on the day your facility opens.",
     problem: {
@@ -1490,8 +1490,8 @@ export const servicesData: ServiceData[] = [
     slug: "project-management",
     icon: <ClipboardList size={24} />,
     color: "#7eb8f7",
-    pageTitle: "Healthcare Project Management and Commissioning Services in India | ARCHORA",
-    metaDesc: "ARCHORA provides end-to-end healthcare project management and commissioning for hospitals, diagnostic centres, and medical colleges across India. On time, within budget, and NABH ready. Talk to our team today.",
+    pageTitle: "Healthcare Project Management & Commissioning",
+    metaDesc: "Manage healthcare projects from planning through construction and commissioning with coordinated timelines, scope, budgets and readiness milestones.",
     heroH1: "Healthcare Project Management and Commissioning Services in India",
     heroSub: "A healthcare facility project combines the complexity of large-scale construction with the precision of clinical engineering, the rigour of regulatory compliance, and the irreversibility of a fixed opening date. ARCHORA provides specialist project management and commissioning that keeps your project on programme, within budget, and ready for clinical operation and NABH accreditation from the first day of handover.",
     problem: {
@@ -1716,19 +1716,19 @@ export function ServiceDetailPage({ service, onBack }: { service: ServiceData; o
           box-sizing: border-box;
         }
         .svc-wrap-1100 {
-          max-width: 1100px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 3rem;
           box-sizing: border-box;
         }
         .svc-wrap-1200 {
-          max-width: 1200px;
+          max-width: 1600px;
           margin: 0 auto;
           padding: 0 3rem;
           box-sizing: border-box;
         }
         .svc-wrap-1100-wide {
-          max-width: 1100px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 3.5rem;
           box-sizing: border-box;
@@ -1763,7 +1763,7 @@ export function ServiceDetailPage({ service, onBack }: { service: ServiceData; o
            crowd the headline on phones. */
         .svc-hero-inner {
           position: relative;
-          max-width: 1200px;
+          max-width: 1600px;
           margin: 0 auto;
           padding: 6rem 5rem 6rem 5.5rem;
           z-index: 2;
@@ -1874,7 +1874,7 @@ export function ServiceDetailPage({ service, onBack }: { service: ServiceData; o
             animate={{ opacity: 1, y: 0, clipPath: "inset(0% 0 0 0)" }}
             transition={{ duration: 0.9, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
             className="svc-hero-headline"
-            style={{ fontFamily: FONT, fontWeight: 600, color: "#fff", lineHeight: 1.1, marginBottom: 24, maxWidth: 760, letterSpacing: "-0.01em" }}
+            style={{ fontFamily: FONT, fontWeight: 600, color: "#fff", lineHeight: 1.1, marginBottom: 24, maxWidth: 960, letterSpacing: "-0.01em" }}
           >
             {service.heroH1.split(".").map((part, i, arr) =>
               i < arr.length - 1 ? (
@@ -1885,7 +1885,7 @@ export function ServiceDetailPage({ service, onBack }: { service: ServiceData; o
             )}
           </motion.h1>
 
-          <motion.p initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.45 }} style={{ fontFamily: FONT, fontSize: 18, lineHeight: 1.95, color: "rgba(255,255,255,0.95)", maxWidth: 600, marginBottom: 40, fontWeight: 400 }}>
+          <motion.p initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.45 }} style={{ fontFamily: FONT, fontSize: 18, lineHeight: 1.85, color: "rgba(255,255,255,0.95)", maxWidth: 720, marginBottom: 40, fontWeight: 400 }}>
             {service.heroSub}
           </motion.p>
 
@@ -1959,7 +1959,7 @@ export function ServiceDetailPage({ service, onBack }: { service: ServiceData; o
       </section>
 
       {/* ── COVERAGE ── */}
-      <section style={{ background: "linear-gradient(170deg,#040e1a 0%,#071e30 55%,#04141f 100%)", padding: "7rem 0", position: "relative" }}>
+      <section style={{ background: "linear-gradient(170deg,#040e1a 0%,#071e30 55%,#04141f 100%)", padding: "7rem 0", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: "50%", left: "50%", transform: "translate(-50%,-50%)", width: 800, height: 800, borderRadius: "50%", background: `radial-gradient(circle, ${service.color}04 0%, transparent 65%)`, pointerEvents: "none" }} />
         <div className="svc-wrap-1200" style={{ position: "relative", zIndex: 1 }}>
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }} style={{ textAlign: "center", marginBottom: "4.5rem" }}>
@@ -2174,7 +2174,7 @@ export function ServiceDetailPage({ service, onBack }: { service: ServiceData; o
           />
         ))}
 
-        <div className="svc-wrap-680" style={{ position: "relative", zIndex: 2 }}>
+        <div className="svc-wrap-680" style={{ position: "relative", zIndex: 2, maxWidth: 1000 }}>
           <motion.div initial={{ opacity: 0, y: 36 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}>
             <div style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 60, height: 60, borderRadius: "50%", background: `${service.color}15`, border: `1px solid ${service.color}30`, color: service.color, marginBottom: 28 }}>
               {service.icon}
@@ -2183,7 +2183,7 @@ export function ServiceDetailPage({ service, onBack }: { service: ServiceData; o
               {service.bottomCTA.heading.split("?")[0]}?<br />
               <em style={{ fontStyle: "italic", color: service.color }}>Talk to ARCHORA.</em>
             </h2>
-            <p style={{ fontFamily: FONT, fontSize: 17, color: "rgba(255,255,255,0.90)", lineHeight: 1.9, marginBottom: 40, fontWeight: 400 }}>
+            <p style={{ fontFamily: FONT, fontSize: 17, color: "rgba(255,255,255,0.90)", lineHeight: 1.9, maxWidth: 760, margin: "0 auto 40px", fontWeight: 400 }}>
               {service.bottomCTA.body}
             </p>
             <div className="svc-cta-btn-row" style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>

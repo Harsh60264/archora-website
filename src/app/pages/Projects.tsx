@@ -32,9 +32,9 @@ function MedicalCross({ size = 20, color = C.red, opacity = 0.85 }: { size?: num
   );
 }
 
-function SectionLabel({ text, light = false }: { text: string; light?: boolean }) {
+function SectionLabel({ text, light = false, centered = false }: { text: string; light?: boolean; centered?: boolean }) {
   return (
-    <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 20 }}>
+    <div style={{ display: "flex", alignItems: "center", justifyContent: centered ? "center" : "flex-start", gap: 14, marginBottom: 20 }}>
       <span style={{ width: 28, height: 1, background: light ? "rgba(75,204,212,0.6)" : C.blue, display: "block" }} />
       <span style={{ fontFamily: "monospace", fontSize: 39, letterSpacing: "0.28em", textTransform: "uppercase", color: light ? "rgba(75,204,212,0.7)" : C.blue }}>
         {text}
@@ -547,11 +547,11 @@ export function Projects() {
   return (
     <>
       <Helmet>
-        <title>Our Projects, Healthcare Infrastructure Portfolio | ARCHORA</title>
-        <meta name="description" content="Explore ARCHORA's ongoing healthcare infrastructure projects across India, hospitals, multispecialty facilities, and turnkey redevelopments delivered with clinical workflow and NABH compliance at the core." />
+        <title>Healthcare Projects &amp; Hospital Portfolio | ARCHORA</title>
+        <meta name="description" content="Explore ARCHORA's healthcare infrastructure portfolio, including hospital design, multispecialty facilities and turnkey redevelopment projects across India." />
         <link rel="canonical" href="https://www.archora.in/projects" />
-        <meta property="og:title" content="Our Projects, Healthcare Infrastructure Portfolio | ARCHORA" />
-        <meta property="og:description" content="Explore ARCHORA's healthcare infrastructure projects across India." />
+        <meta property="og:title" content="Healthcare Projects &amp; Hospital Portfolio | ARCHORA" />
+        <meta property="og:description" content="Explore ARCHORA's healthcare infrastructure portfolio, including hospital design, multispecialty facilities and turnkey redevelopment projects across India." />
         <meta property="og:url" content="https://www.archora.in/projects" />
       </Helmet>
 
@@ -565,7 +565,7 @@ export function Projects() {
           /* Page-wide horizontal padding wrappers — fixed 80px sides crush
              content on tablet/phone, scale down same as Home's .home-wrap. */
           .proj-wrap {
-            max-width: 1280px;
+            max-width: 1600px;
             margin: 0 auto;
             padding: 0 80px;
             box-sizing: border-box;
@@ -578,7 +578,7 @@ export function Projects() {
           }
 
           .proj-cta-wrap {
-            max-width: 1100px;
+            max-width: 1300px;
             margin: 0 auto;
             padding: 0 80px;
             text-align: center;
@@ -610,7 +610,7 @@ export function Projects() {
           }
 
           .proj-hero-title {
-            font-size: 32px;
+            font-size: clamp(32px, 2.2vw, 44px);
             max-width: 600px;
           }
           @media (max-width: 640px) {
@@ -946,7 +946,7 @@ export function Projects() {
               initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }} transition={{ duration: 0.9 }}
             >
-              <SectionLabel text="Ready to Start" light />
+              <SectionLabel text="Ready to Start" light centered />
               <h2 style={{ color: C.white, fontSize: "clamp(1.9rem, 4vw, 3.4rem)", marginBottom: 20, fontWeight: 400, lineHeight: 1.15, fontFamily: "'Cormorant Garamond', Georgia, serif" }}>
   <span style={{ whiteSpace: "nowrap" }}>Your Hospital Project Deserves Specialists.</span><br />
   <em style={{ color: C.teal, whiteSpace: "nowrap" }}>Not Generalists.</em>
@@ -956,20 +956,20 @@ export function Projects() {
               </p>
               <div className="proj-cta-btn-row">
                 <button onClick={() => navigate("/contact")} style={{
-                  padding: "14px 32px", background: C.blue, color: C.white,
-                  border: "none", fontSize: 19, letterSpacing: "0.18em",
+                  padding: "14px 28px", background: C.blue, color: C.white,
+                  border: "none", fontSize: "clamp(14px, 1vw, 16px)", letterSpacing: "0.12em",
                   textTransform: "uppercase", fontFamily: "monospace", cursor: "pointer",
                 }}>Start Your Project Consultation →</button>
                 <button onClick={() => navigate("/services")} style={{
-                  padding: "14px 32px", background: "transparent",
+                  padding: "14px 28px", background: "transparent",
                   color: "rgba(75,204,212,0.75)", border: "1px solid rgba(75,204,212,0.28)",
-                  fontSize: 19, letterSpacing: "0.18em", textTransform: "uppercase",
+                  fontSize: "clamp(14px, 1vw, 16px)", letterSpacing: "0.12em", textTransform: "uppercase",
                   fontFamily: "monospace", cursor: "pointer",
                 }}>Explore Our Services →</button>
                 <button onClick={() => navigate("/facilities")} style={{
-                  padding: "14px 32px", background: "transparent",
+                  padding: "14px 28px", background: "transparent",
                   color: "rgba(255,255,255,0.95)", border: "1px solid rgba(255,255,255,0.18)",
-                  fontSize: 19, letterSpacing: "0.18em", textTransform: "uppercase",
+                  fontSize: "clamp(14px, 1vw, 16px)", letterSpacing: "0.12em", textTransform: "uppercase",
                   fontFamily: "monospace", cursor: "pointer",
                 }}>View Ongoing Projects →</button>
               </div>

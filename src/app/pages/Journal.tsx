@@ -106,14 +106,14 @@ function SEOHead() {
 
   return (
     <Helmet>
-      <title>Journal, Healthcare Infrastructure Insights | ARCHORA</title>
-      <meta name="description" content="Expert insights on hospital design, NABH compliance, modular OT design, hospital licensing, and healthcare infrastructure across India. Written by Team ARCHORA." />
-      <meta name="keywords" content="hospital design India, NABH compliance, modular OT design, healthcare infrastructure, hospital licensing India, hospital zoning, biophilic design healthcare" />
+      <title>Hospital Design &amp; Healthcare Infrastructure Journal | ARCHORA</title>
+      <meta name="description" content="Practical insights on hospital planning, NABH-aligned design, modular operating theatres, healthcare approvals and facility engineering from ARCHORA." />
+      <meta name="keywords" content="hospital planning, healthcare architecture, NABH-aligned design, modular operating theatre, hospital approvals India, hospital zoning, healthcare facility engineering" />
       <link rel="canonical" href="https://www.archora.in/journal" />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://www.archora.in/journal" />
-      <meta property="og:title" content="ARCHORA Journal, Healthcare Infrastructure Insights" />
-      <meta property="og:description" content="Expert insights on hospital design, NABH compliance, modular OT, and healthcare infrastructure in India." />
+      <meta property="og:title" content="Hospital Design &amp; Healthcare Infrastructure Journal | ARCHORA" />
+      <meta property="og:description" content="Practical insights on hospital planning, NABH-aligned design, modular operating theatres, healthcare approvals and facility engineering from ARCHORA." />
       <meta property="og:image" content="https://www.archora.in/og-image.jpg" />
       <meta property="og:locale" content="en_IN" />
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
@@ -299,9 +299,9 @@ function MedicalCross({ size = 20, color = C.red, opacity = 0.85 }: { size?: num
   );
 }
 
-function SectionLabel({ text, light = false }: { text: string; light?: boolean }) {
+function SectionLabel({ text, light = false, centered = false }: { text: string; light?: boolean; centered?: boolean }) {
   return (
-    <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 20 }}>
+    <div style={{ display: "flex", alignItems: "center", justifyContent: centered ? "center" : "flex-start", gap: 14, marginBottom: 20 }}>
       <span style={{ width: 28, height: 1, background: light ? "rgba(75,204,212,0.6)" : C.blue, display: "block" }} />
       <span style={{ fontFamily: "Calibri, Arial, sans-serif", fontSize: 39, letterSpacing: "0.28em", textTransform: "uppercase" as const, color: light ? "rgba(75,204,212,0.7)" : C.blue }}>
         {text}
@@ -509,7 +509,7 @@ export function Journal() {
           /* Page-wide horizontal padding wrappers — fixed 80px sides crush
              content on tablet/phone, same scaling as Home's .home-wrap. */
           .jrnl-wrap {
-            max-width: 1280px;
+            max-width: 1600px;
             margin: 0 auto;
             padding: 0 80px;
             box-sizing: border-box;
@@ -592,7 +592,7 @@ export function Journal() {
           .jrnl-newsletter-row {
             display: flex;
             gap: 0;
-            max-width: 460px;
+            max-width: 560px;
             margin: 0 auto;
           }
           @media (max-width: 480px) {
@@ -605,7 +605,7 @@ export function Journal() {
         <section style={{ position: "relative", height: "52vh", minHeight: 380, overflow: "hidden", background: "linear-gradient(160deg, #040e1a 0%, #071e30 60%, #04141f 100%)" }}>
           <div style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(circle, rgba(75,209,217,0.05) 1px, transparent 1px)", backgroundSize: "28px 28px", pointerEvents: "none" }} />
 
-          <div className="jrnl-hero-inner" style={{ position: "relative", height: "100%", maxWidth: 1280, margin: "0 auto", display: "flex", alignItems: "center", zIndex: 10 }}>
+          <div className="jrnl-hero-inner" style={{ position: "relative", height: "100%", maxWidth: 1600, margin: "0 auto", display: "flex", alignItems: "center", zIndex: 10 }}>
             <motion.div initial={{ opacity: 0, y: 36 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}>
               <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 20 }}>
                 <span style={{ color: "rgba(255,255,255,0.90)", fontSize: 15, fontWeight: 700, letterSpacing: "0.32em", textTransform: "uppercase", fontFamily: "Calibri, Arial, sans-serif" }}>
@@ -615,7 +615,7 @@ export function Journal() {
               <h1 className="jrnl-hero-headline" style={{ color: C.white, fontFamily: "Calibri, Arial, sans-serif", fontWeight: 600, lineHeight: 1.06, marginBottom: 16, letterSpacing: "-0.01em" }}>
                 The ARCHORA Journal
               </h1>
-              <p style={{ color: "rgba(255,255,255,0.65)", fontSize: 17, lineHeight: 1.75, maxWidth: 500, fontFamily: "Calibri, Arial, sans-serif" }}>
+              <p style={{ color: "rgba(255,255,255,0.65)", fontSize: 18, lineHeight: 1.75, maxWidth: 680, fontFamily: "Calibri, Arial, sans-serif" }}>
                 Insights on hospital design, NABH compliance, modular OT infrastructure, and healthcare architecture in India.
               </p>
             </motion.div>
@@ -624,7 +624,7 @@ export function Journal() {
 
         {/* ── CATEGORY FILTER ── */}
         <div style={{ background: C.white, borderBottom: "1px solid rgba(27,108,168,0.1)", position: "sticky", top: 0, zIndex: 50 }}>
-          <div className="jrnl-wrap jrnl-filter-bar" style={{ maxWidth: 1280 }}>
+          <div className="jrnl-wrap jrnl-filter-bar" style={{ maxWidth: 1600 }}>
             <div style={{ display: "flex", gap: 0, overflowX: "auto" }}>
               {allCategories.map(cat => (
                 <button
@@ -708,7 +708,7 @@ export function Journal() {
 
           <div className="jrnl-wrap" style={{ maxWidth: 640, textAlign: "center", position: "relative", zIndex: 10 }}>
             <motion.div {...fadeUp}>
-              <SectionLabel text="Stay Informed" light />
+              <SectionLabel text="Stay Informed" light centered />
               <h2 style={{ color: C.white, fontSize: "clamp(1.8rem, 3.5vw, 3rem)", fontFamily: "Calibri, Arial, sans-serif", fontWeight: 400, lineHeight: 1.1, marginBottom: 16 }}>
                 Healthcare Infrastructure<br />
                 <em style={{ color: C.teal, fontStyle: "italic" }}>Insights in Your Inbox</em>

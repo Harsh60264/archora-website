@@ -56,8 +56,8 @@ export function Navbar() {
 
         .nav-link-item {
           position: relative;
-          font-size: 11px;
-          letter-spacing: 0.14em;
+          font-size: clamp(12px, 0.75vw, 15px);
+          letter-spacing: 0.1em;
           text-transform: uppercase;
           font-weight: 700;
           text-decoration: none;
@@ -84,10 +84,10 @@ export function Navbar() {
           display: flex;
           align-items: center;
           gap: 8px;
-          padding: 9px 22px;
+          padding: 11px 24px;
           font-family: 'DM Sans', sans-serif;
-          font-size: 11px;
-          letter-spacing: 0.14em;
+          font-size: clamp(12px, 0.7vw, 14px);
+          letter-spacing: 0.1em;
           text-transform: uppercase;
           font-weight: 700;
           border: 1px solid;
@@ -131,7 +131,7 @@ export function Navbar() {
         .mobile-link-item {
           display: block;
           font-family: 'DM Sans', sans-serif;
-          font-size: 13px;
+          font-size: 14px;
           letter-spacing: 0.1em;
           text-transform: uppercase;
           font-weight: 600;
@@ -159,8 +159,8 @@ export function Navbar() {
           padding: 14px;
           margin-top: 20px;
           font-family: 'DM Sans', sans-serif;
-          font-size: 11px;
-          letter-spacing: 0.14em;
+          font-size: 12px;
+          letter-spacing: 0.1em;
           text-transform: uppercase;
           font-weight: 700;
           border: 1px solid #4bccd4;
@@ -206,22 +206,22 @@ export function Navbar() {
           borderBottom: "1px solid rgba(0,0,0,0.07)",
         }}
       >
-        <div className="max-w-7xl mx-auto px-6 lg:px-10">
-          <div className="flex items-center justify-between h-[72px]">
+        <div className="max-w-[1600px] w-full mx-auto px-6 xl:px-10">
+          <div className="flex items-center justify-between h-[68px] xl:h-[88px]">
 
             {/* Logo */}
 <Link to="/" className="flex items-center gap-3 no-underline">
   <img
     src="/logo.png"
     alt="Archora Logo"
-    style={{ height: "48px", width: "auto", objectFit: "contain" }}
+    style={{ height: "clamp(50px, 3.4vw, 68px)", width: "auto", objectFit: "contain" }}
   />
   <span
     style={{
       fontFamily: "'DM Sans', sans-serif",
-      fontSize: "10px",
+      fontSize: "clamp(11px, 0.7vw, 14px)",
       fontWeight: 600,
-      letterSpacing: "0.22em",
+      letterSpacing: "0.16em",
       textTransform: "uppercase",
       color: "rgba(0,0,0,0.78)",
       borderLeft: "1px solid rgba(0,0,0,0.15)",
@@ -234,7 +234,7 @@ export function Navbar() {
 </Link>
 
             {/* Desktop nav links */}
-            <div className="hidden md:flex items-center gap-7">
+            <div className="hidden xl:flex items-center gap-5 2xl:gap-6">
               <style>{`
                 .nav-link-item::after { background: var(--link-underline-color, #4bccd4); }
               `}</style>
@@ -265,7 +265,7 @@ export function Navbar() {
             </div>
 
             {/* Desktop CTA */}
-            <div className="hidden md:flex items-center gap-5">
+            <div className="hidden xl:flex items-center gap-5">
               <div
                 style={{
                   width: "1px",
@@ -284,7 +284,7 @@ export function Navbar() {
             {/* Mobile burger */}
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="md:hidden transition-colors"
+              className="xl:hidden transition-colors"
               style={{ color: "#0a2233" }}
               aria-label="Toggle menu"
             >
@@ -296,7 +296,7 @@ export function Navbar() {
         {/* Mobile menu */}
         {isMobileMenuOpen && (
           <div
-            className="md:hidden"
+            className="xl:hidden"
             style={{
               background: "#041c2e",
               borderTop: "1px solid rgba(75,204,212,0.1)",
@@ -312,7 +312,7 @@ export function Navbar() {
                 >
                   {link.label}
                   {link.path === "/facilities" && (
-                    <span style={{ marginLeft: 8, fontSize: 9, letterSpacing: "1.5px", color: "#4bccd4", opacity: 0.9 }}>35 Types</span>
+                    <span style={{ marginLeft: 8, fontSize: 11, letterSpacing: "1px", color: "#4bccd4", opacity: 0.9 }}>35 Types</span>
                   )}
                 </Link>
               ))}

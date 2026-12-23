@@ -49,16 +49,16 @@ const schemaOrg = {
   return (
     <Helmet>
       {/* Primary Meta */}
-      <title>ARCHORA - Healthcare Architecture & Infrastructure Partner</title>
-      <meta name="description" content="ARCHORA is a healthcare architecture firm designing NABH-compliant hospitals, clinics, OTs, ICUs, and labs across India, from planning to installation." />
-      <meta name="keywords" content="hospital design India, healthcare infrastructure, NABH compliant hospital, modular OT design, hospital construction India, ICU infrastructure, medical college design, turnkey hospital, hospital architecture India, MEP engineering healthcare" />
+      <title>Hospital Architecture &amp; Design in India | ARCHORA</title>
+      <meta name="description" content="ARCHORA plans hospitals, clinics, modular OTs, ICUs and diagnostic centres across India with clinical workflows, NABH-aligned design and turnkey delivery." />
+      <meta name="keywords" content="hospital architecture India, hospital design, healthcare infrastructure, NABH-aligned hospital planning, modular OT design, ICU design, diagnostic centre design, turnkey hospital projects" />
       <link rel="canonical" href="https://www.archora.in/" />
 
       {/* Open Graph */}
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://www.archora.in/" />
-      <meta property="og:title" content="ARCHORA - Healthcare Architecture & Infrastructure Partner" />
-      <meta property="og:description" content="ARCHORA is a healthcare architecture firm designing NABH-compliant hospitals, clinics, OTs, ICUs, and labs across India, from planning to installation." />
+      <meta property="og:title" content="Hospital Architecture &amp; Design in India | ARCHORA" />
+      <meta property="og:description" content="ARCHORA plans hospitals, clinics, modular OTs, ICUs and diagnostic centres across India with clinical workflows, NABH-aligned design and turnkey delivery." />
       <meta property="og:image" content="https://www.archora.in/og-image.jpg" />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
@@ -67,8 +67,8 @@ const schemaOrg = {
 
       {/* Twitter Card */}
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="ARCHORA - Healthcare Architecture & Infrastructure Partner" />
-      <meta name="twitter:description" content="ARCHORA is a healthcare architecture firm designing NABH-compliant hospitals, clinics, OTs, ICUs, and labs across India, from planning to installation." />
+      <meta name="twitter:title" content="Hospital Architecture &amp; Design in India | ARCHORA" />
+      <meta name="twitter:description" content="ARCHORA plans hospitals, clinics, modular OTs, ICUs and diagnostic centres across India with clinical workflows, NABH-aligned design and turnkey delivery." />
       <meta name="twitter:image" content="https://www.archora.in/og-image.jpg" />
 
       {/* Geo & Language */}
@@ -187,9 +187,9 @@ const fadeUp = {
 // ─────────────────────────────────────────────
 // SECTION LABEL
 // ─────────────────────────────────────────────
-function SectionLabel({ text, light = false }: { text: string; light?: boolean }) {
+function SectionLabel({ text, light = false, centered = false }: { text: string; light?: boolean; centered?: boolean }) {
   return (
-    <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 20 }}>
+    <div style={{ display: "flex", alignItems: "center", justifyContent: centered ? "center" : "flex-start", gap: 14, marginBottom: 20 }}>
       <span style={{ width: 28, height: 1, background: light ? "rgba(75,204,212,0.6)" : C.blue, display: "block" }} />
       <span style={{
         fontFamily: FONT,
@@ -241,7 +241,7 @@ export function Home() {
           /* Section wrappers: fixed 80px side padding crushed mobile content.
              Scale padding down at tablet and phone widths. */
           .home-wrap {
-            max-width: 1280px;
+            max-width: 1600px;
             margin: 0 auto;
             padding: 0 80px;
             box-sizing: border-box;
@@ -357,7 +357,7 @@ export function Home() {
           .home-hero-content {
             position: relative;
             height: 100%;
-            max-width: 1280px;
+            max-width: 1600px;
             margin: 0 auto;
             padding: 0 80px;
             display: flex;
@@ -373,7 +373,7 @@ export function Home() {
           }
 
           .home-hero-inner {
-             max-width: 760px; 
+             max-width: 900px;
           }
 
           .home-hero-headline {
@@ -753,7 +753,7 @@ export function Home() {
         <section aria-labelledby="services-heading" style={{ background: "#0a1628", padding: "80px 0", position: "relative", overflow: "hidden" }}>
           <div className="home-wrap">
             <motion.div style={{ marginBottom: 56, textAlign: "center" }} {...fadeUp}>
-              <SectionLabel text="What We Do" light />
+              <SectionLabel text="What We Do" light centered />
               <h2 id="services-heading" style={{ color: C.white, fontSize: "clamp(1.9rem, 5vw, 3.4rem)", fontWeight: 400, fontFamily: FONT, margin: "0 auto 16px" }}>
                 Everything You Need to Design, Build & Deliver
               </h2>
@@ -815,7 +815,7 @@ export function Home() {
 
           <div className="home-wrap" style={{ maxWidth: 800, textAlign: "center", position: "relative", zIndex: 10 }}>
             <motion.div {...fadeUp}>
-              <SectionLabel text="Get In Touch" light />
+              <SectionLabel text="Get In Touch" light centered />
 
               <h2 id="cta-heading" style={{ color: C.white, fontSize: "clamp(2rem, 7vw, 4.2rem)", marginBottom: 24, fontWeight: 400, lineHeight: 1.15, fontFamily: FONT }}>
                 Planning a Healthcare Facility?<br />
@@ -826,7 +826,7 @@ export function Home() {
                 Whether you are starting from zero or need expert support at any stage, ARCHORA is ready to help you design, build, and deliver infrastructure that works.
               </p>
 
-              <div style={{ display: "flex", gap: 14, justifyContent: "center", flexWrap: "wrap" }}>
+              <div style={{ display: "flex", gap: 14, justifyContent: "center", flexWrap: "wrap", width: "min(1000px, calc(100vw - 48px))", marginLeft: "50%", transform: "translateX(-50%)" }}>
                 <HeroBtn primary onClick={() => navigate("/contact")}>Book a Free Consultation</HeroBtn>
                 <HeroBtn onClick={() => window.open(WHATSAPP_URL, "_blank")}>WhatsApp Us</HeroBtn>
                 <HeroBtn onClick={() => navigate("/contact")}>Send an Enquiry →</HeroBtn>

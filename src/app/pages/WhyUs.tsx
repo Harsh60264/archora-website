@@ -33,9 +33,9 @@ function MedicalCross({ size=20, color=C.red, opacity=0.85 }: { size?:number; co
   );
 }
 
-function SectionLabel({ text, light=false }: { text:string; light?:boolean }) {
+function SectionLabel({ text, light=false, centered=false }: { text:string; light?:boolean; centered?:boolean }) {
   return (
-    <div style={{ display:"flex",alignItems:"center",gap:14,marginBottom:20 }}>
+    <div style={{ display:"flex",alignItems:"center",justifyContent:centered?"center":"flex-start",gap:14,marginBottom:20 }}>
       <span style={{ width:28,height:1,background:light?"rgba(75,204,212,0.6)":C.blue,display:"block" }}/>
       <span style={{ fontFamily:"Calibri, Arial, sans-serif",fontSize:39,letterSpacing:"0.28em",textTransform:"uppercase",
         color:light?"rgba(75,204,212,0.7)":C.blue }}>
@@ -220,11 +220,11 @@ export function WhyUs() {
   return (
     <>
       <Helmet>
-        <title>Why Choose ARCHORA - Healthcare Infrastructure Specialists | India</title>
-        <meta name="description" content="ARCHORA is India's dedicated healthcare infrastructure partner." />
+        <title>Why Choose ARCHORA for Hospital Design in India</title>
+        <meta name="description" content="ARCHORA combines healthcare planning, architecture, engineering and project delivery to create clinically efficient, approval-ready hospitals across India." />
         <link rel="canonical" href="https://www.archora.in/why-us" />
-        <meta property="og:title" content="Why Choose ARCHORA - Healthcare Infrastructure Specialists | India" />
-        <meta property="og:description" content="ARCHORA is India's dedicated healthcare infrastructure partner." />
+        <meta property="og:title" content="Why Choose ARCHORA for Hospital Design in India" />
+        <meta property="og:description" content="ARCHORA combines healthcare planning, architecture, engineering and project delivery to create clinically efficient, approval-ready hospitals across India." />
         <meta property="og:url" content="https://www.archora.in/why-us" />
         <script type="application/ld+json">{JSON.stringify({
           "@context":"https://schema.org","@type":"FAQPage",
@@ -245,7 +245,7 @@ export function WhyUs() {
           /* Page-wide horizontal padding wrappers — fixed 80px sides crush
              content on tablet/phone, same scaling as Home's .home-wrap. */
           .why-wrap {
-            max-width: 1280px;
+            max-width: 1600px;
             margin: 0 auto;
             padding: 0 80px;
             box-sizing: border-box;
@@ -446,9 +446,9 @@ export function WhyUs() {
               animation: `${i%2===0?"spinCW":"spinCCW"} ${70-i*15}s linear infinite`,
               willChange: "transform" }}/>
           ))}
-          <div className="why-wrap why-hero-inner" style={{ maxWidth:1280, zIndex:10 }}>
+          <div className="why-wrap why-hero-inner" style={{ maxWidth:1600, zIndex:10 }}>
             <motion.div initial={{ opacity:0, y:48 }} animate={{ opacity:1, y:0 }}
-              transition={{ duration:1, ease:[0.22,1,0.36,1] }} style={{ maxWidth:720 }}>
+              transition={{ duration:1, ease:[0.22,1,0.36,1] }} style={{ maxWidth:900 }}>
               <div style={{ display:"flex", alignItems:"center", gap:10, marginBottom:28 }}>
                 <span style={{ color:"rgba(255,255,255,0.90)", fontSize:15, fontWeight:700, letterSpacing:"0.32em",
                   textTransform:"uppercase", fontFamily:"Calibri, Arial, sans-serif" }}>
@@ -460,7 +460,7 @@ export function WhyUs() {
                 Most Hospital Projects<br />Go Wrong Before<br />
                 <em style={{ color:C.teal }}>a Single Brick Is Laid.</em>
               </h1>
-              <p style={{ fontSize:18, color:"rgba(255,255,255,0.72)", lineHeight:1.85, maxWidth:560, marginBottom:16 }}>
+              <p style={{ fontSize:18, color:"rgba(255,255,255,0.72)", lineHeight:1.85, maxWidth:640, marginBottom:16 }}>
                 Wrong zoning. Missing NABH requirements. MEP designed for offices, not OTs.
                 Most healthcare projects are handed to architects who treat a hospital like any other
                 building, and the client pays for it twice: once for the build, and again for the retrofit.
@@ -919,7 +919,7 @@ export function WhyUs() {
           <div className="why-narrow-wrap" style={{ maxWidth:720, textAlign:"center", zIndex:10 }}>
             <motion.div initial={{ opacity:0, y:40 }} whileInView={{ opacity:1, y:0 }}
               viewport={{ once:true }} transition={{ duration:0.9 }}>
-              <SectionLabel text="Get In Touch" light/>
+              <SectionLabel text="Get In Touch" light centered/>
               <h2 style={{ color:C.white, fontSize:"clamp(2rem,4.5vw,3.6rem)",
                 marginBottom:24, fontWeight:400, lineHeight:1.1,
                 fontFamily:"Calibri, Arial, sans-serif" }}>

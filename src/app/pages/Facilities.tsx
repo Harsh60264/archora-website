@@ -212,11 +212,11 @@ export function Facilities() {
   return (
     <div className="min-h-screen pt-20" style={{ overflowX: "hidden" }}>
       <Helmet>
-        <title>Healthcare Facility Design & Compliance | ARCHORA</title>
-        <meta name="description" content="See how ARCHORA plans hospitals, clinics, diagnostic centres, laboratories, and specialist healthcare facilities for compliant, efficient operations." />
+        <title>Hospital &amp; Healthcare Facility Design in India | ARCHORA</title>
+        <meta name="description" content="Explore ARCHORA's approach to planning hospitals, clinics, diagnostic centres, laboratories and specialist healthcare facilities across India." />
         <link rel="canonical" href="https://www.archora.in/facilities" />
-        <meta property="og:title" content="Healthcare Facility Design & Compliance | ARCHORA" />
-        <meta property="og:description" content="See how ARCHORA plans hospitals, clinics, diagnostic centres, laboratories, and specialist healthcare facilities for compliant, efficient operations." />
+        <meta property="og:title" content="Hospital &amp; Healthcare Facility Design in India | ARCHORA" />
+        <meta property="og:description" content="Explore ARCHORA's approach to planning hospitals, clinics, diagnostic centres, laboratories and specialist healthcare facilities across India." />
         <meta property="og:url" content="https://www.archora.in/facilities" />
       </Helmet>
       <style>{`
@@ -276,7 +276,7 @@ export function Facilities() {
         /* Page-wide horizontal padding wrapper — fixed 3rem/5-6rem values
            crushed content edge-to-edge on tablet/phone, so scale it down. */
         .fac-wrap {
-          max-width: 1200px;
+          max-width: 1600px;
           margin: 0 auto;
           padding: 0 3rem;
           box-sizing: border-box;
@@ -292,7 +292,7 @@ export function Facilities() {
            plus the absolute side-dot rail eats into headline width on mobile. */
         .fac-hero-inner {
           position: relative;
-          max-width: 1200px;
+          max-width: 1600px;
           margin: 0 auto;
           padding: 5rem 5rem 5rem 6rem;
           z-index: 2;
@@ -334,7 +334,7 @@ export function Facilities() {
         /* Sticky filter/search bar: fixed 3px side padding + a 240px-wide
            search box overflow on phones, so let them shrink/scroll. */
         .fac-filter-bar {
-          max-width: 1200px;
+          max-width: 1600px;
           margin: 0 auto;
           padding: 0 3rem;
           display: flex;
@@ -386,7 +386,7 @@ export function Facilities() {
         }
 
         .fac-compliance-section-pad {
-          max-width: 1100px;
+          max-width: 1300px;
           margin: 0 auto;
           padding: 0 3.5rem;
           box-sizing: border-box;
@@ -442,7 +442,7 @@ export function Facilities() {
             initial={{ opacity: 0, y: 36, clipPath: "inset(100% 0 0 0)" }}
             animate={{ opacity: 1, y: 0, clipPath: "inset(0% 0 0 0)" }}
             transition={{ duration: 0.95, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            style={{ fontFamily: "Calibri, Arial, sans-serif", fontSize: "clamp(2.2rem, 4.5vw, 4.4rem)", fontWeight: 600, color: "#fff", lineHeight: 1.05, marginBottom: 24, maxWidth: 680, letterSpacing: "-0.01em" }}
+            style={{ fontFamily: "Calibri, Arial, sans-serif", fontSize: "clamp(2.2rem, 4.5vw, 4.4rem)", fontWeight: 600, color: "#fff", lineHeight: 1.05, marginBottom: 24, maxWidth: 960, letterSpacing: "-0.01em" }}
           >
             Every Healthcare Facility<br />
             <em style={{ fontStyle: "italic", color: "#4bccd4" }}>We Design & Build.</em>
@@ -452,7 +452,7 @@ export function Facilities() {
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.55 }}
-            style={{ fontFamily: "Calibri, Arial, sans-serif", fontSize: 19, lineHeight: 1.95, color: "rgba(255,255,255,0.92)", maxWidth: 520, marginBottom: 44 }}
+            style={{ fontFamily: "Calibri, Arial, sans-serif", fontSize: 19, lineHeight: 1.85, color: "rgba(255,255,255,0.92)", maxWidth: 680, marginBottom: 44 }}
           >
             35 facility types across 7 categories, from a 200 sq ft clinic to a 1000-bed hospital campus. ARCHORA brings the same compliance rigour and clinical planning precision to every one.
           </motion.p>

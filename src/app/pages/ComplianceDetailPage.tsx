@@ -11,7 +11,7 @@ const FONT = "Calibri, Arial, sans-serif";
 
 // ─── Type-scale constants (kept here so every compliance page is identical) ──
 const SIZE = {
-  eyebrow: 39,        // small uppercase label above a heading
+  eyebrow: "clamp(0.85rem, 1.2vw, 1.2rem)",
   h1: "clamp(2.6rem, 4.5vw, 4.4rem)",
   h2: "clamp(2.1rem, 3.2vw, 3rem)",
   h3: "1.7rem",
@@ -30,6 +30,7 @@ export interface ComplianceData {
   slug: string;
   abbr: string;
   fullName: string;
+  metaTitle: string;
   color: string;
   metaDesc: string;
   heroH1: string;
@@ -51,8 +52,9 @@ export const complianceData: ComplianceData[] = [
     slug: "aerb",
     abbr: "AERB",
     fullName: "Atomic Energy Regulatory Board",
+    metaTitle: "AERB Licensing for Hospitals in India | ARCHORA",
     color: "#4bd1d9",
-    metaDesc: "Complete guide to AERB licensing in India for X-ray, CT, MRI, PET-CT, Cath Lab, radiotherapy, and nuclear medicine facilities.",
+    metaDesc: "AERB licensing in India for hospital X-ray, CT, MRI, PET-CT, cath lab and radiotherapy facilities, including shielding and eLORA planning.",
     heroH1: "AERB Licence for Hospitals and Diagnostic Centres in India",
     heroSub: "Complete guide to AERB licensing for X-ray, CT, MRI, PET-CT, Cath Lab, radiotherapy, and nuclear medicine facilities, including eLORA registration, shielding design, and how ARCHORA builds AERB-compliant facilities from day one.",
     whatIsIt: {
@@ -150,8 +152,9 @@ export const complianceData: ComplianceData[] = [
     slug: "art-authority",
     abbr: "ART Authority",
     fullName: "Assisted Reproductive Technology (Regulation) Act, 2021",
+    metaTitle: "ART Clinic Registration in India | ARCHORA",
     color: "#34d399",
-    metaDesc: "Complete guide to ART Act 2021 registration for IVF labs, fertility centres, and surrogacy facilities in India.",
+    metaDesc: "Understand ART Act 2021 registration and facility requirements for IVF clinics, fertility centres and surrogacy centres in India.",
     heroH1: "ART Act 2021 Registration for IVF Labs and Fertility Centres",
     heroSub: "Complete guide to ART Authority registration, ICMR guidelines, minimum infrastructure standards, and how ARCHORA designs ART-compliant fertility centres from day one.",
     whatIsIt: {
@@ -244,8 +247,9 @@ export const complianceData: ComplianceData[] = [
     slug: "clinical-establishments-act",
     abbr: "CEA",
     fullName: "Clinical Establishments (Registration and Regulation) Act, 2010",
+    metaTitle: "Clinical Establishments Act Registration | ARCHORA",
     color: "#7eb8f7",
-    metaDesc: "Complete guide to Clinical Establishments Act registration in India for healthcare facilities.",
+    metaDesc: "Guide to Clinical Establishments Act registration in India, including facility requirements and planning considerations for hospitals and clinics.",
     heroH1: "Clinical Establishments Act Registration in India",
     heroSub: "Complete guide to CEA applicability, registration categories, minimum standards, the state-by-state registration process, and how ARCHORA designs facilities that meet CEA requirements from day one.",
     whatIsIt: {
@@ -338,8 +342,9 @@ export const complianceData: ComplianceData[] = [
     slug: "nabl",
     abbr: "NABL",
     fullName: "National Accreditation Board for Testing and Calibration Laboratories",
+    metaTitle: "NABL Accreditation for Labs in India | ARCHORA",
     color: "#a78bfa",
-    metaDesc: "Complete guide to NABL accreditation for clinical, pathology, biochemistry, microbiology, molecular, and diagnostic laboratories in India. Understand ISO 15189, the NABL accreditation process, laboratory infrastructure requirements, and how ARCHORA designs NABL-ready laboratories from day one.",
+    metaDesc: "NABL accreditation guidance for diagnostic and pathology labs in India, including ISO 15189, laboratory infrastructure and accreditation preparation.",
     heroH1: "NABL Accreditation for Medical Laboratories in India",
     heroSub: "Complete guide to ISO 15189, the NABL accreditation process, laboratory infrastructure requirements, and how ARCHORA designs NABL-ready laboratories from day one — for clinical pathology, biochemistry, microbiology, molecular, and diagnostic laboratories.",
     whatIsIt: {
@@ -429,8 +434,9 @@ export const complianceData: ComplianceData[] = [
     slug: "nabh",
     abbr: "NABH",
     fullName: "National Accreditation Board for Hospitals and Healthcare Providers",
+    metaTitle: "NABH Accreditation for Hospitals | ARCHORA",
     color: "#4bd1d9",
-    metaDesc: "Complete guide to NABH accreditation in India. Understand NABH standards, programmes, eligibility, the step-by-step accreditation process, and how ARCHORA builds NABH-compliant healthcare facilities from day one.",
+    metaDesc: "NABH accreditation guide for hospitals in India, covering standards, eligibility, assessment and infrastructure planning for compliant care.",
     heroH1: "NABH Accreditation in India — Complete Guide for Hospitals and Healthcare Facilities",
     heroSub: "Complete guide to NABH standards, programmes, eligibility, and the step-by-step accreditation process, and how ARCHORA builds NABH-compliant healthcare facilities from day one — for hospitals, clinics, diagnostic centres, labs, and every healthcare facility type.",
     whatIsIt: {
@@ -521,8 +527,9 @@ export const complianceData: ComplianceData[] = [
     slug: "inc",
     abbr: "INC",
     fullName: "Indian Nursing Council",
+    metaTitle: "INC Approval for Nursing Colleges | ARCHORA",
     color: "#f59e0b",
-    metaDesc: "Complete guide to INC approval for nursing colleges, BSc Nursing, GNM, and post-basic nursing programmes in India. Understand INC infrastructure requirements, clinical facility standards, hostel provisions, and how ARCHORA designs INC-compliant nursing colleges from day one.",
+    metaDesc: "INC approval for nursing colleges in India: understand infrastructure, clinical facilities, hostel provisions and BSc Nursing or GNM requirements.",
     heroH1: "INC Approval for Nursing Colleges and Schools of Nursing in India",
     heroSub: "Complete guide to INC infrastructure requirements, clinical facility standards, hostel provisions, the step-by-step approval process, and how ARCHORA designs INC-compliant nursing college and hospital complexes from day one.",
     whatIsIt: {
@@ -608,8 +615,9 @@ export const complianceData: ComplianceData[] = [
     slug: "nmc",
     abbr: "NMC",
     fullName: "National Medical Commission",
+    metaTitle: "NMC Approval for Medical Colleges | ARCHORA",
     color: "#f59e0b",
-    metaDesc: "Complete guide to NMC approval for medical colleges and teaching hospitals in India. Understand NMC infrastructure requirements, MBBS seat approval, bed strength, department specifications, and how ARCHORA designs NMC-compliant medical college hospitals from day one.",
+    metaDesc: "NMC approval for medical colleges and teaching hospitals in India, including infrastructure, bed capacity and department planning.",
     heroH1: "NMC Approval for Medical Colleges and Teaching Hospitals in India",
     heroSub: "Complete guide to NMC infrastructure requirements, MBBS seat approval, bed strength, operation theatre and department specifications, and how ARCHORA designs NMC-compliant medical college and teaching hospital campuses from day one.",
     whatIsIt: {
@@ -696,8 +704,9 @@ export const complianceData: ComplianceData[] = [
     slug: "icmr",
     abbr: "ICMR",
     fullName: "Indian Council of Medical Research",
+    metaTitle: "ICMR Registration for Research Facilities | ARCHORA",
     color: "#34d399",
-    metaDesc: "Complete guide to ICMR guidelines and registration for IVF labs, ART clinics, clinical trial facilities, and biomedical research centres in India.",
+    metaDesc: "ICMR registration and guidelines for IVF labs, ART clinics, clinical trials and biomedical research facilities in India.",
     heroH1: "ICMR Guidelines and Registration for IVF Labs and Research Facilities",
     heroSub: "Complete guide to ICMR's role as the technical standards authority for ART clinics and the ethical standards authority for biomedical research — and how ARCHORA designs ICMR-compliant facilities from day one.",
     whatIsIt: {
@@ -790,8 +799,9 @@ export const complianceData: ComplianceData[] = [
     slug: "fire-noc",
     abbr: "Fire NOC",
     fullName: "State Fire Department — No Objection Certificate",
+    metaTitle: "Hospital Fire NOC & NBC 2016 Guide | ARCHORA",
     color: "#fb923c",
-    metaDesc: "Complete guide to Fire NOC for hospitals, clinics, diagnostic centres, and all healthcare buildings in India. Understand NBC 2016 fire safety requirements and the Fire NOC process.",
+    metaDesc: "Hospital Fire NOC and NBC 2016 guidance for healthcare buildings in India, including fire safety planning and evacuation requirements.",
     heroH1: "Fire NOC for Hospitals and Healthcare Buildings in India",
     heroSub: "Complete guide to Fire NOC requirements under NBC 2016, the step-by-step Fire NOC process for healthcare buildings, and how ARCHORA integrates fire safety compliance into every healthcare facility project from the first line of the architectural brief.",
     whatIsIt: {
@@ -886,8 +896,9 @@ export const complianceData: ComplianceData[] = [
     slug: "dci",
     abbr: "DCI",
     fullName: "Dental Council of India",
+    metaTitle: "DCI Approval for Dental Colleges | ARCHORA",
     color: "#f59e0b",
-    metaDesc: "Complete guide to DCI approval for dental colleges and dental hospitals in India. Understand DCI infrastructure requirements, clinical facility standards, and department specifications.",
+    metaDesc: "DCI approval guidance for dental colleges and hospitals in India, with clinical facilities, departments and infrastructure requirements.",
     heroH1: "DCI Approval for Dental Colleges and Dental Hospitals in India",
     heroSub: "Complete guide to DCI minimum standards for dental college infrastructure, clinical department requirements, the attached dental hospital, AERB compliance for dental X-ray installations, and how ARCHORA designs DCI-compliant dental colleges and hospitals from day one.",
     whatIsIt: {
@@ -977,8 +988,9 @@ export const complianceData: ComplianceData[] = [
     slug: "pci",
     abbr: "PCI",
     fullName: "Pharmacy Council of India",
+    metaTitle: "PCI Approval for Pharmacy Colleges | ARCHORA",
     color: "#f59e0b",
-    metaDesc: "Complete guide to PCI approval for pharmacy colleges offering D.Pharm, B.Pharm, and Pharm.D programmes in India. Understand PCI infrastructure requirements, laboratory standards, machine room provisions, and how ARCHORA designs PCI-compliant pharmacy colleges from day one.",
+    metaDesc: "PCI approval for pharmacy colleges in India, covering D.Pharm, B.Pharm and Pharm.D infrastructure, laboratories and machine rooms.",
     heroH1: "PCI Approval for Pharmacy Colleges in India",
     heroSub: "Complete guide to PCI infrastructure requirements, the laboratory and machine room standards behind D.Pharm, B.Pharm, and Pharm.D programmes, and how ARCHORA designs PCI-compliant pharmacy colleges from day one.",
     whatIsIt: {
@@ -1063,8 +1075,9 @@ export const complianceData: ComplianceData[] = [
     slug: "irca",
     abbr: "IRCA",
     fullName: "Integrated Rehabilitation Centre for Addicts",
+    metaTitle: "IRCA Accreditation for Rehab Centres | ARCHORA",
     color: "#f43f5e",
-    metaDesc: "Complete guide to IRCA accreditation for addiction treatment and rehabilitation centres in India. Understand NABH IRCA standards, Ministry of Social Justice registration, infrastructure requirements, and how ARCHORA designs IRCA-compliant rehabilitation centres from day one.",
+    metaDesc: "IRCA accreditation guidance for addiction treatment and rehabilitation centres in India, including infrastructure and registration requirements.",
     heroH1: "IRCA Accreditation for Addiction and Rehabilitation Centres in India",
     heroSub: "Complete guide to NABH IRCA standards, Ministry of Social Justice registration, the therapeutic and clinical infrastructure an IRCA requires, and how ARCHORA designs IRCA-compliant rehabilitation centres from day one.",
     whatIsIt: {
@@ -1160,7 +1173,7 @@ export const complianceStubs: Record<string, { abbr: string; fullName: string; c
 // ─── Section label ─────────────────────────────────────────────────────────────
 function SectionLabel({ text, color }: { text: string; color: string }) {
   return (
-    <p style={{ fontFamily: FONT, fontSize: SIZE.eyebrow, letterSpacing: "3px", textTransform: "uppercase", color, marginBottom: 16, display: "flex", alignItems: "center", gap: 14, fontWeight: 600 }}>
+    <p style={{ fontFamily: FONT, fontSize: SIZE.eyebrow, letterSpacing: "0.1em", textTransform: "uppercase", color, marginBottom: 16, display: "flex", alignItems: "center", gap: "clamp(6px, 1vw, 14px)", fontWeight: 600 }}>
       <span style={{ display: "block", width: 28, height: "0.5px", background: color }} />
       {text}
       <span style={{ display: "block", width: 28, height: "0.5px", background: color }} />
@@ -1218,11 +1231,11 @@ function ComplianceStubView({ stub, onBack }: { stub: { abbr: string; fullName: 
     <div style={{ fontFamily: FONT }}>
       <section style={{ position: "relative", minHeight: "52vh", display: "flex", alignItems: "center", overflow: "hidden", background: "linear-gradient(160deg,#040e1a 0%,#071e30 60%,#04141f 100%)" }}>
         <div style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(circle, rgba(75,209,217,0.05) 1px, transparent 1px)", backgroundSize: "30px 30px", pointerEvents: "none" }} />
-        <div style={{ position: "relative", maxWidth: 900, margin: "0 auto", padding: "6rem 3rem", zIndex: 2, width: "100%" }}>
+        <div style={{ position: "relative", maxWidth: 900, margin: "0 auto", padding: "6rem clamp(20px, 5vw, 48px)", zIndex: 2, width: "100%" }}>
           <button onClick={onBack} style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: FONT, fontSize: 14, letterSpacing: "0.16em", textTransform: "uppercase", color: "rgba(255,255,255,0.45)", background: "none", border: "none", cursor: "pointer", padding: 0, marginBottom: 32 }}>
             <ArrowLeft size={14} /> Back to Facilities
           </button>
-          <p style={{ fontFamily: FONT, fontSize: SIZE.eyebrow, letterSpacing: "0.3em", textTransform: "uppercase", color: `${stub.color}90`, marginBottom: 16, fontWeight: 600 }}>{stub.abbr}</p>
+          <p style={{ fontFamily: FONT, fontSize: SIZE.eyebrow, letterSpacing: "0.12em", textTransform: "uppercase", color: `${stub.color}90`, marginBottom: 16, fontWeight: 600 }}>{stub.abbr}</p>
           <h1 style={{ fontFamily: FONT, fontSize: SIZE.h1, fontWeight: 600, color: "#fff", lineHeight: 1.1, marginBottom: 22, maxWidth: 700 }}>{stub.fullName}</h1>
           <p style={{ fontFamily: FONT, fontSize: SIZE.bodyLg, lineHeight: 1.9, color: "rgba(255,255,255,0.92)", maxWidth: 560, marginBottom: 16, fontWeight: 400 }}>
             <strong style={{ fontWeight: 600, color: "#fff" }}>Covers: </strong>{stub.covers}
@@ -1249,17 +1262,17 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
   return (
     <div style={{ fontFamily: FONT }}>
       <Helmet>
-        <title>{compliance.fullName} Compliance Guide | ARCHORA</title>
+        <title>{compliance.metaTitle}</title>
         <meta name="description" content={compliance.metaDesc} />
         <link rel="canonical" href={`https://www.archora.in/compliance/${compliance.slug}`} />
-        <meta property="og:title" content={`${compliance.fullName} Compliance Guide | ARCHORA`} />
+        <meta property="og:title" content={compliance.metaTitle} />
         <meta property="og:description" content={compliance.metaDesc} />
         <meta property="og:url" content={`https://www.archora.in/compliance/${compliance.slug}`} />
       </Helmet>
       <style>{`
         .compliance-table-row { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px; padding: 16px 0; border-bottom: 0.5px solid rgba(24,95,165,0.12); }
         .compliance-process-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; }
-        .compliance-who-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
+        .compliance-who-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1.2rem; }
         @media (max-width: 768px) {
           .compliance-table-row { grid-template-columns: 1fr; gap: 6px; }
           .compliance-process-grid { grid-template-columns: 1fr; }
@@ -1271,7 +1284,7 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
         <div style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(circle, rgba(75,209,217,0.05) 1px, transparent 1px)", backgroundSize: "28px 28px", pointerEvents: "none" }} />
         <div style={{ position: "absolute", top: "20%", right: "5%", width: 480, height: 480, borderRadius: "50%", background: `radial-gradient(circle, ${compliance.color}10 0%, transparent 65%)`, pointerEvents: "none" }} />
 
-        <div style={{ position: "relative", maxWidth: 1100, margin: "0 auto", padding: "6rem 3rem 4.5rem", zIndex: 2, width: "100%" }}>
+        <div style={{ position: "relative", maxWidth: 1100, margin: "0 auto", padding: "6rem clamp(20px, 5vw, 48px) 4.5rem", zIndex: 2, width: "100%" }}>
           <motion.button
             initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }}
             onClick={onBack}
@@ -1314,7 +1327,7 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
 
       {/* ── WHAT IS IT ── */}
       <section style={{ background: "linear-gradient(160deg,#ffffff 0%,#e8f4fd 100%)", padding: "5.5rem 0" }}>
-        <div style={{ maxWidth: 900, margin: "0 auto", padding: "0 3rem" }}>
+        <div style={{ maxWidth: 900, margin: "0 auto", padding: "0 clamp(20px, 5vw, 48px)" }}>
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}>
             <SectionLabel text="The Authority" color="#185FA5" />
             <h2 style={{ fontFamily: FONT, fontSize: SIZE.h2, fontWeight: 600, color: "#042C53", marginBottom: 28, lineHeight: 1.2 }}>
@@ -1331,7 +1344,7 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
 
       {/* ── WHY IT MATTERS ── */}
       <section style={{ background: "linear-gradient(170deg,#040e1a 0%,#071e30 55%,#04141f 100%)", padding: "5.5rem 0" }}>
-        <div style={{ maxWidth: 900, margin: "0 auto", padding: "0 3rem" }}>
+        <div style={{ maxWidth: 900, margin: "0 auto", padding: "0 clamp(20px, 5vw, 48px)" }}>
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}>
             <SectionLabel text="Why It Matters" color={compliance.color} />
             <h2 style={{ fontFamily: FONT, fontSize: SIZE.h2, fontWeight: 600, color: "#fff", marginBottom: 28, lineHeight: 1.2 }}>
@@ -1348,7 +1361,7 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
 
       {/* ── WHO NEEDS IT ── */}
       <section style={{ background: "linear-gradient(160deg,#ffffff 0%,#daeef9 50%,#e8f4fd 100%)", padding: "5.5rem 0" }}>
-        <div style={{ maxWidth: 1100, margin: "0 auto", padding: "0 3rem" }}>
+        <div style={{ maxWidth: 1100, margin: "0 auto", padding: "0 clamp(20px, 5vw, 48px)" }}>
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }} style={{ marginBottom: 44 }}>
             <SectionLabel text="Applicability" color="#185FA5" />
             <h2 style={{ fontFamily: FONT, fontSize: SIZE.h2, fontWeight: 600, color: "#042C53", lineHeight: 1.2 }}>
@@ -1376,7 +1389,7 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
       {/* ── PROCESS ── */}
       {compliance.process && (
         <section style={{ background: "linear-gradient(170deg,#040e1a 0%,#071e30 55%,#04141f 100%)", padding: "5.5rem 0" }}>
-          <div style={{ maxWidth: 1000, margin: "0 auto", padding: "0 3rem" }}>
+          <div style={{ maxWidth: 1000, margin: "0 auto", padding: "0 clamp(20px, 5vw, 48px)" }}>
             <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }} style={{ marginBottom: 48 }}>
               <SectionLabel text="The Process" color={compliance.color} />
               <h2 style={{ fontFamily: FONT, fontSize: SIZE.h2, fontWeight: 600, color: "#fff", lineHeight: 1.2 }}>{compliance.process.heading}</h2>
@@ -1398,7 +1411,7 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
 
       {/* ── REFERENCE TABLE ── */}
       <section ref={tableRef} style={{ background: "linear-gradient(160deg,#ffffff 0%,#e8f4fd 100%)", padding: "5.5rem 0" }}>
-        <div style={{ maxWidth: 900, margin: "0 auto", padding: "0 3rem" }}>
+        <div style={{ maxWidth: 900, margin: "0 auto", padding: "0 clamp(20px, 5vw, 48px)" }}>
           <motion.div initial={{ opacity: 0, y: 24 }} animate={tableInView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.7 }} style={{ marginBottom: 36 }}>
             <SectionLabel text="Reference Table" color="#185FA5" />
             <h2 style={{ fontFamily: FONT, fontSize: SIZE.h2, fontWeight: 600, color: "#042C53", lineHeight: 1.2 }}>{compliance.referenceTable.heading}</h2>
@@ -1420,7 +1433,7 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
 
       {/* ── CONSEQUENCES + HOW ARCHORA HELPS ── */}
       <section style={{ background: "linear-gradient(170deg,#040e1a 0%,#071e30 55%,#04141f 100%)", padding: "5.5rem 0" }}>
-        <div style={{ maxWidth: 1100, margin: "0 auto", padding: "0 3rem", display: "grid", gridTemplateColumns: "1fr 1fr", gap: 56 }}>
+        <div style={{ maxWidth: 1100, margin: "0 auto", padding: "0 clamp(20px, 5vw, 48px)", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 320px), 1fr))", gap: 56 }}>
           <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}>
             <SectionLabel text="The Risk" color="#f43f5e" />
             <h2 style={{ fontFamily: FONT, fontSize: "1.7rem", fontWeight: 600, color: "#fff", marginBottom: 22, lineHeight: 1.25 }}>{compliance.consequences.heading}</h2>
@@ -1450,7 +1463,7 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
 
       {/* ── FAQ ── */}
       <section style={{ background: "linear-gradient(160deg,#ffffff 0%,#e8f4fd 100%)", padding: "5.5rem 0" }}>
-        <div style={{ maxWidth: 820, margin: "0 auto", padding: "0 3rem" }}>
+        <div style={{ maxWidth: 820, margin: "0 auto", padding: "0 clamp(20px, 5vw, 48px)" }}>
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }} style={{ marginBottom: 16 }}>
             <SectionLabel text="FAQ" color="#185FA5" />
             <h2 style={{ fontFamily: FONT, fontSize: SIZE.h2, fontWeight: 600, color: "#042C53", lineHeight: 1.2 }}>Frequently Asked Questions</h2>
@@ -1467,7 +1480,7 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
 
       {/* ── CTA ── */}
       <section style={{ background: "#060f1e", padding: "100px 0", position: "relative", overflow: "hidden" }}>
-        <div style={{ maxWidth: 660, margin: "0 auto", padding: "0 3rem", textAlign: "center", position: "relative", zIndex: 2 }}>
+        <div style={{ maxWidth: 900, margin: "0 auto", padding: "0 clamp(20px, 5vw, 48px)", textAlign: "center", position: "relative", zIndex: 2 }}>
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>
             <h2 style={{ fontFamily: FONT, fontSize: "clamp(2rem, 3.4vw, 2.8rem)", fontWeight: 600, color: "#fff", lineHeight: 1.2, marginBottom: 18 }}>
               Planning a {compliance.abbr}-Regulated Facility?

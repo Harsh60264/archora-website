@@ -80,7 +80,7 @@ export function Footer() {
         }
 
         .footer-col {
-          padding: 56px 48px;
+          padding: 56px clamp(24px, 2.5vw, 48px);
         }
 
         .footer-col + .footer-col {
@@ -95,7 +95,7 @@ export function Footer() {
 
         .footer-brand-name {
           font-family: 'Cormorant Garamond', serif;
-          font-size: 34px;
+          font-size: clamp(34px, 2.2vw, 42px);
           font-weight: 300;
           letter-spacing: 0.02em;
           color: #ffffff;
@@ -110,18 +110,18 @@ export function Footer() {
         }
 
         .footer-brand-sub {
-          font-size: 9px;
-          letter-spacing: 0.25em;
+          font-size: 11px;
+          letter-spacing: 0.18em;
           text-transform: uppercase;
           color: rgba(255, 255, 255, 0.65);
           margin-bottom: 22px;
         }
 
         .footer-tagline {
-          font-size: 13px;
+          font-size: clamp(14px, 0.85vw, 16px);
           line-height: 1.75;
           color: rgba(255, 255, 255, 0.82);
-          max-width: 230px;
+          max-width: 320px;
           margin-bottom: 28px;
           font-weight: 400;
         }
@@ -132,8 +132,8 @@ export function Footer() {
           gap: 8px;
           padding: 7px 14px;
           border: 1px solid rgba(75, 204, 212, 0.2);
-          font-size: 9.5px;
-          letter-spacing: 0.15em;
+          font-size: 11px;
+          letter-spacing: 0.12em;
           text-transform: uppercase;
           color: rgba(75, 204, 212, 0.65);
           font-weight: 400;
@@ -149,8 +149,8 @@ export function Footer() {
         }
 
         .footer-col-head {
-          font-size: 9.5px;
-          letter-spacing: 0.22em;
+          font-size: 11px;
+          letter-spacing: 0.16em;
           text-transform: uppercase;
           color: rgba(255, 255, 255, 0.72);
           margin-bottom: 24px;
@@ -169,7 +169,7 @@ export function Footer() {
         .footer-link-list a {
           display: inline-flex;
           align-items: center;
-          font-size: 13px;
+          font-size: 15px;
           color: rgba(255, 255, 255, 0.88);
           text-decoration: none;
           transition: color 0.2s ease;
@@ -179,7 +179,7 @@ export function Footer() {
 
         .footer-link-list a::before {
           content: ', ';
-          font-size: 10px;
+          font-size: 12px;
           color: #4bccd4;
           opacity: 0;
           width: 0;
@@ -200,7 +200,7 @@ export function Footer() {
         }
 
         .footer-service-item {
-          font-size: 13px;
+          font-size: 15px;
           color: rgba(255, 255, 255, 0.86);
           font-weight: 400;
           padding: 5px 0;
@@ -225,7 +225,7 @@ export function Footer() {
           align-items: flex-start;
           gap: 12px;
           margin-bottom: 16px;
-          font-size: 13px;
+          font-size: 15px;
           color: rgba(255, 255, 255, 0.88);
           font-weight: 400;
           line-height: 1.6;
@@ -236,8 +236,8 @@ export function Footer() {
           color: #4bccd4;
           opacity: 0.78;
           margin-top: 2px;
-          width: 14px;
-          height: 14px;
+          width: 17px;
+          height: 17px;
         }
 
         .footer-socials {
@@ -248,8 +248,8 @@ export function Footer() {
         }
 
         .footer-social-btn {
-          width: 36px;
-          height: 36px;
+          width: 40px;
+          height: 40px;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -274,7 +274,7 @@ export function Footer() {
           display: flex;
           align-items: center;
           justify-content: space-between;
-          padding: 20px 48px;
+          padding: 24px clamp(24px, 2.5vw, 48px);
           gap: 20px;
         }
 
@@ -287,7 +287,7 @@ export function Footer() {
         }
 
         .footer-copy {
-          font-size: 11px;
+          font-size: 12px;
           color: rgba(255, 255, 255, 0.72);
           letter-spacing: 0.04em;
           font-weight: 400;
@@ -298,7 +298,7 @@ export function Footer() {
         }
 
         .footer-award {
-          font-size: 11px;
+          font-size: 12px;
           color: rgba(255, 255, 255, 0.7);
           display: flex;
           align-items: center;
@@ -309,7 +309,7 @@ export function Footer() {
 
         .footer-award-star {
           color: rgba(75, 204, 212, 0.65);
-          font-size: 13px;
+          font-size: 14px;
           line-height: 1;
         }
 
@@ -320,7 +320,7 @@ export function Footer() {
         }
 
         .footer-legal a {
-          font-size: 11px;
+          font-size: 12px;
           color: rgba(255, 255, 255, 0.72);
           text-decoration: none;
           letter-spacing: 0.04em;
@@ -342,7 +342,7 @@ export function Footer() {
       `}</style>
 
       <footer className="footer-root">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-[1600px] w-full mx-auto">
           <div className="footer-top-grid">
 
             {/* Brand col */}

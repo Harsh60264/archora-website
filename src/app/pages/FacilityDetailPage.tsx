@@ -1225,15 +1225,17 @@ export function FacilityDetailPage() {
   }
 
   const { accentColor: color } = data;
+  const pageTitle = `${data.title} Design in India | ARCHORA`;
+  const pageDescription = `ARCHORA designs ${data.title.toLowerCase()} facilities in India with clinical workflows and compliant healthcare infrastructure.`;
 
   return (
     <div className="archora-page-scope" style={{ minHeight: "100vh", background: "#040e1a", overflowX: "hidden" }}>
       <Helmet>
-        <title>{data.title} Design & Infrastructure | ARCHORA</title>
-        <meta name="description" content={data.intro[0]} />
+        <title>{pageTitle}</title>
+        <meta name="description" content={pageDescription} />
         <link rel="canonical" href={`https://www.archora.in/facilities/${data.id}`} />
-        <meta property="og:title" content={`${data.title} Design & Infrastructure | ARCHORA`} />
-        <meta property="og:description" content={data.intro[0]} />
+        <meta property="og:title" content={pageTitle} />
+        <meta property="og:description" content={pageDescription} />
         <meta property="og:url" content={`https://www.archora.in/facilities/${data.id}`} />
       </Helmet>
       <style>{`
@@ -1250,7 +1252,7 @@ export function FacilityDetailPage() {
            rail decoration -- but these sections don't have that rail, so on mobile
            it just eats most of the viewport width for nothing. */
         .fac-section-wrap {
-          max-width: 1100px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 5rem 0 6rem;
           box-sizing: border-box;
@@ -1264,7 +1266,7 @@ export function FacilityDetailPage() {
 
         .fac-hero-wrap {
           position: relative;
-          max-width: 1100px;
+          max-width: 1600px;
           margin: 0 auto;
           padding: 4rem 5rem 4rem 6rem;
           z-index: 2;
@@ -1279,7 +1281,7 @@ export function FacilityDetailPage() {
         }
 
         .fac-backnav-wrap {
-          max-width: 1100px;
+          max-width: 1400px;
           margin: 0 auto;
           padding: 0 3rem;
           display: flex;
@@ -1403,7 +1405,7 @@ export function FacilityDetailPage() {
             initial={{ opacity: 0, y: 32, clipPath: "inset(100% 0 0 0)" }}
             animate={{ opacity: 1, y: 0, clipPath: "inset(0% 0 0 0)" }}
             transition={{ duration: 0.9, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            style={{ fontFamily: "Calibri, Arial, sans-serif", fontSize: "clamp(2.1rem, 7vw, 4.4rem)", fontWeight: 600, color: "#fff", lineHeight: 1.12, marginBottom: 16, letterSpacing: "-0.01em", maxWidth: 760 }}
+            style={{ fontFamily: "Calibri, Arial, sans-serif", fontSize: "clamp(2.1rem, 6vw, 4.4rem)", fontWeight: 600, color: "#fff", lineHeight: 1.12, marginBottom: 16, letterSpacing: "-0.01em", maxWidth: 960 }}
           >
             {data.title}
           </motion.h1>
