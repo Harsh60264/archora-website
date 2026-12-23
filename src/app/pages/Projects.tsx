@@ -226,6 +226,8 @@ function GalleryLightbox({ images, index, onClose, onNav }: { images: string[]; 
     return () => window.removeEventListener("keydown", handler);
   }, [index, images.length, onClose, onNav]);
 
+  if (typeof document === "undefined") return null;
+
   return createPortal(
     <motion.div
       initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
@@ -306,6 +308,8 @@ function ProjectModal({ project, onClose }: { project: Project | null; onClose: 
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
   }, [onClose, lightboxIndex]);
+
+  if (typeof document === "undefined") return null;
 
   return createPortal(
     <AnimatePresence>
@@ -780,9 +784,9 @@ export function Projects() {
 
             <motion.div style={{ marginBottom: 72 }} {...fadeUp}>
               <SectionLabel text="Ongoing Portfolio" />
-              <h2 id="projects-heading" style={{ color: C.navy, fontSize: "clamp(2.1rem, 3.6vw, 3.4rem)", fontWeight: 400, fontFamily: FONT, margin: 0 }}>
+              <h1 id="projects-heading" style={{ color: C.navy, fontSize: "clamp(2.1rem, 3.6vw, 3.4rem)", fontWeight: 400, fontFamily: FONT, margin: 0 }}>
                 Healthcare Infrastructure<br />Projects Across India
-              </h2>
+              </h1>
             </motion.div>
 
             {/* Featured hero project, Suresh Matre */}

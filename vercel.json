@@ -48,6 +48,54 @@
   ],
   "rewrites": [
     {
+      "source": "/about",
+      "destination": "/about/index.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/services/index.html"
+    },
+    {
+      "source": "/services/:slug",
+      "destination": "/services/:slug/index.html"
+    },
+    {
+      "source": "/facilities",
+      "destination": "/facilities/index.html"
+    },
+    {
+      "source": "/facilities/:facilityId",
+      "destination": "/facilities/:facilityId/index.html"
+    },
+    {
+      "source": "/compliance/:slug",
+      "destination": "/compliance/:slug/index.html"
+    },
+    {
+      "source": "/projects",
+      "destination": "/projects/index.html"
+    },
+    {
+      "source": "/why-us",
+      "destination": "/why-us/index.html"
+    },
+    {
+      "source": "/journal",
+      "destination": "/journal/index.html"
+    },
+    {
+      "source": "/journal/:id",
+      "destination": "/journal/:id/index.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact/index.html"
+    },
+    {
+      "source": "/healthcare-infrastructure-company-india",
+      "destination": "/healthcare-infrastructure-company-india/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
