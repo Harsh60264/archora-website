@@ -113,17 +113,17 @@ export function Footer() {
           font-size: 9px;
           letter-spacing: 0.25em;
           text-transform: uppercase;
-          color: rgba(255, 255, 255, 0.28);
+          color: rgba(255, 255, 255, 0.65);
           margin-bottom: 22px;
         }
 
         .footer-tagline {
           font-size: 13px;
           line-height: 1.75;
-          color: rgba(255, 255, 255, 0.42);
+          color: rgba(255, 255, 255, 0.82);
           max-width: 230px;
           margin-bottom: 28px;
-          font-weight: 300;
+          font-weight: 400;
         }
 
         .footer-badge {
@@ -152,7 +152,7 @@ export function Footer() {
           font-size: 9.5px;
           letter-spacing: 0.22em;
           text-transform: uppercase;
-          color: rgba(255, 255, 255, 0.28);
+          color: rgba(255, 255, 255, 0.72);
           margin-bottom: 24px;
           padding-bottom: 14px;
           border-bottom: 1px solid rgba(255, 255, 255, 0.06);
@@ -170,11 +170,11 @@ export function Footer() {
           display: inline-flex;
           align-items: center;
           font-size: 13px;
-          color: rgba(255, 255, 255, 0.45);
+          color: rgba(255, 255, 255, 0.88);
           text-decoration: none;
           transition: color 0.2s ease;
           gap: 0;
-          font-weight: 300;
+          font-weight: 400;
         }
 
         .footer-link-list a::before {
@@ -190,7 +190,7 @@ export function Footer() {
         }
 
         .footer-link-list a:hover {
-          color: rgba(255, 255, 255, 0.85);
+          color: rgba(255, 255, 255, 0.95);
         }
 
         .footer-link-list a:hover::before {
@@ -201,8 +201,8 @@ export function Footer() {
 
         .footer-service-item {
           font-size: 13px;
-          color: rgba(255, 255, 255, 0.4);
-          font-weight: 300;
+          color: rgba(255, 255, 255, 0.86);
+          font-weight: 400;
           padding: 5px 0;
           padding-left: 14px;
           position: relative;
@@ -217,7 +217,7 @@ export function Footer() {
           width: 4px;
           height: 4px;
           border-radius: 50%;
-          background: rgba(75, 204, 212, 0.35);
+          background: rgba(75, 204, 212, 0.6);
         }
 
         .footer-contact-row {
@@ -226,15 +226,15 @@ export function Footer() {
           gap: 12px;
           margin-bottom: 16px;
           font-size: 13px;
-          color: rgba(255, 255, 255, 0.42);
-          font-weight: 300;
+          color: rgba(255, 255, 255, 0.88);
+          font-weight: 400;
           line-height: 1.6;
         }
 
         .footer-contact-icon {
           flex-shrink: 0;
           color: #4bccd4;
-          opacity: 0.55;
+          opacity: 0.78;
           margin-top: 2px;
           width: 14px;
           height: 14px;
@@ -255,7 +255,7 @@ export function Footer() {
           justify-content: center;
           border: 1px solid rgba(255, 255, 255, 0.08);
           margin-right: -1px;
-          color: rgba(255, 255, 255, 0.32);
+          color: rgba(255, 255, 255, 0.72);
           transition: all 0.2s ease;
           cursor: pointer;
           background: transparent;
@@ -288,27 +288,27 @@ export function Footer() {
 
         .footer-copy {
           font-size: 11px;
-          color: rgba(255, 255, 255, 0.2);
+          color: rgba(255, 255, 255, 0.72);
           letter-spacing: 0.04em;
-          font-weight: 300;
+          font-weight: 400;
         }
 
         .footer-copy span {
-          color: rgba(75, 204, 212, 0.45);
+          color: rgba(75, 204, 212, 0.78);
         }
 
         .footer-award {
           font-size: 11px;
-          color: rgba(255, 255, 255, 0.18);
+          color: rgba(255, 255, 255, 0.7);
           display: flex;
           align-items: center;
           gap: 6px;
           letter-spacing: 0.06em;
-          font-weight: 300;
+          font-weight: 400;
         }
 
         .footer-award-star {
-          color: rgba(75, 204, 212, 0.35);
+          color: rgba(75, 204, 212, 0.65);
           font-size: 13px;
           line-height: 1;
         }
@@ -321,15 +321,15 @@ export function Footer() {
 
         .footer-legal a {
           font-size: 11px;
-          color: rgba(255, 255, 255, 0.18);
+          color: rgba(255, 255, 255, 0.72);
           text-decoration: none;
           letter-spacing: 0.04em;
-          font-weight: 300;
+          font-weight: 400;
           transition: color 0.2s ease;
         }
 
         .footer-legal a:hover {
-          color: rgba(255, 255, 255, 0.5);
+          color: rgba(255, 255, 255, 0.9);
         }
 
         .footer-legal-dot {
