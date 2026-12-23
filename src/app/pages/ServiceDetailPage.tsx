@@ -1693,6 +1693,15 @@ export function ServiceDetailPage({ service, onBack }: { service: ServiceData; o
         <meta property="og:title" content={`${service.pageTitle} | ARCHORA`} />
         <meta property="og:description" content={service.metaDesc} />
         <meta property="og:url" content={`https://www.archora.in/services/${service.slug}`} />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": service.faqs.map(({ q, a }) => ({
+            "@type": "Question",
+            "name": q,
+            "acceptedAnswer": { "@type": "Answer", "text": a }
+          }))
+        })}</script>
       </Helmet>
       <style>{`
         .archora-page-scope * { font-family: Calibri, 'Calibri', Arial, sans-serif !important; }

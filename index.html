@@ -31,14 +31,89 @@
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
     <meta property="og:type" content="website" />
 
-    <!-- 4. WebSite Schema for Google Site Name -->
+    <!-- 4. Site and business structured data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "ARCHORA",
-      "alternateName": ["Archora India", "Archora Healthcare Architecture"],
-      "url": "https://www.archora.in/"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.archora.in/#website",
+          "name": "ARCHORA",
+          "alternateName": ["Archora India", "Archora Healthcare Architecture"],
+          "url": "https://www.archora.in/",
+          "publisher": { "@id": "https://www.archora.in/#organization" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.archora.in/#organization",
+          "name": "ARCHORA Healthcare Infrastructure",
+          "alternateName": "ARCHORA",
+          "url": "https://www.archora.in/",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://www.archora.in/#logo",
+            "url": "https://www.archora.in/alogo.png"
+          },
+          "description": "ARCHORA plans and delivers healthcare facilities, combining architecture, engineering, regulatory planning, and turnkey project delivery.",
+          "telephone": "+917218444700",
+          "email": "contact@archora.in",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "903 Niramaya Heights, Parsik Nagar, Kalwa",
+            "addressLocality": "Thane East",
+            "addressRegion": "Maharashtra",
+            "postalCode": "400605",
+            "addressCountry": "IN"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "enquiries",
+            "telephone": "+917218444700",
+            "email": "contact@archora.in"
+          },
+          "knowsAbout": [
+            "Healthcare architecture",
+            "Hospital planning and design",
+            "NABH-aligned healthcare facility planning",
+            "JCI-informed healthcare design",
+            "NHS healthcare capital programme advisory",
+            "Modular operation theatre and ICU design",
+            "Healthcare MEPF engineering"
+          ]
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://www.archora.in/#professionalservice",
+          "name": "ARCHORA Healthcare Infrastructure",
+          "alternateName": "ARCHORA",
+          "url": "https://www.archora.in/",
+          "description": "Healthcare architecture and infrastructure planning, engineering, compliance-informed design, and turnkey project delivery.",
+          "image": { "@id": "https://www.archora.in/#logo" },
+          "telephone": "+917218444700",
+          "email": "contact@archora.in",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "903 Niramaya Heights, Parsik Nagar, Kalwa",
+            "addressLocality": "Thane East",
+            "addressRegion": "Maharashtra",
+            "postalCode": "400605",
+            "addressCountry": "IN"
+          },
+          "areaServed": [
+            { "@type": "Country", "name": "India" },
+            { "@type": "Place", "name": "International project locations" }
+          ],
+          "parentOrganization": { "@id": "https://www.archora.in/#organization" },
+          "knowsAbout": [
+            "Hospital architecture",
+            "Healthcare facility planning",
+            "NABH and JCI compliance-informed design",
+            "Modular operation theatre and ICU design",
+            "Healthcare project delivery"
+          ]
+        }
+      ]
     }
     </script>
 

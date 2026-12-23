@@ -32,6 +32,8 @@ function SEOHead() {
         "name": "Contact ARCHORA | Hospital Design & Healthcare Infrastructure Enquiries",
         "description": "Planning a hospital, clinic, modular OT, or healthcare facility? Contact ARCHORA for expert healthcare infrastructure consultation. Based in Thane, serving clients globally.",
         "isPartOf": { "@id": "https://www.archora.in/#website" },
+        "about": { "@id": "https://www.archora.in/#organization" },
+        "provider": { "@id": "https://www.archora.in/#professionalservice" },
         "breadcrumb": {
           "@type": "BreadcrumbList",
           "itemListElement": [
@@ -41,62 +43,12 @@ function SEOHead() {
         }
       },
       {
-        "@type": "LocalBusiness",
-        "@id": "https://www.archora.in/#localbusiness",
-        "name": "ARCHORA Healthcare Infrastructure",
-        "url": "https://www.archora.in",
-        "logo": "https://www.archora.in/logo.png",
-        "image": "https://www.archora.in/office-image.jpg",
-        "telephone": "+917218444700",
-        "email": "contact@archora.in",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "903 Niramaya Heights, Parsik Nagar, Kalwa",
-          "addressLocality": "Thane East",
-          "addressRegion": "Maharashtra",
-          "postalCode": "400605",
-          "addressCountry": "IN"
-        },
-        "openingHoursSpecification": {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-          "opens": "10:00",
-          "closes": "19:00"
-        },
-        "areaServed": "India",
-        "description": "ARCHORA is India's trusted healthcare infrastructure company specialising in hospital design, construction, modular OTs, ICU setup, IVF labs, and NABH-compliant healthcare facilities.",
-        "priceRange": "₹₹₹",
-        "sameAs": ["https://wa.me/917218444700"]
-      },
-      {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What types of healthcare projects does ARCHORA handle?",
-            "acceptedAnswer": { "@type": "Answer", "text": "ARCHORA handles hospitals, multispeciality clinics, modular OTs, ICU setups, IVF labs, diagnostic centres, medical colleges, and healthcare renovation projects across India." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does ARCHORA work outside Maharashtra?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. We provide healthcare infrastructure services globally. Remote consultations are available and our team can visit project sites anywhere." }
-          },
-          {
-            "@type": "Question",
-            "name": "How quickly will ARCHORA respond to my enquiry?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Our team responds to all project enquiries within 24 working hours. For urgent queries, you can reach us directly on WhatsApp at +91 72184 44700." }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the first step to start a project with ARCHORA?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Simply fill in the enquiry form or WhatsApp us. Our team will schedule an initial consultation call to understand your project requirements, completely free of charge." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does ARCHORA provide NABH-compliant designs?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. All our hospital and healthcare facility designs are planned in alignment with NABH standards to support your accreditation process." }
-          }
-        ]
+        "mainEntity": faqs.map(({ q, a }) => ({
+          "@type": "Question",
+          "name": q,
+          "acceptedAnswer": { "@type": "Answer", "text": a }
+        }))
       }
     ]
   };

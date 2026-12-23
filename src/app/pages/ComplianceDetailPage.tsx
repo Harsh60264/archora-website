@@ -1268,6 +1268,15 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
         <meta property="og:title" content={compliance.metaTitle} />
         <meta property="og:description" content={compliance.metaDesc} />
         <meta property="og:url" content={`https://www.archora.in/compliance/${compliance.slug}`} />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": compliance.faqs.map(({ q, a }) => ({
+            "@type": "Question",
+            "name": q,
+            "acceptedAnswer": { "@type": "Answer", "text": a }
+          }))
+        })}</script>
       </Helmet>
       <style>{`
         .compliance-table-row { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px; padding: 16px 0; border-bottom: 0.5px solid rgba(24,95,165,0.12); }

@@ -26,26 +26,6 @@ const C = {
 // ─────────────────────────────────────────────
 function SEOHead() {
  
-// 1. Define schemaOrg right above your return statement
-const schemaOrg = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://www.archora.in/#website",
-      "url": "https://www.archora.in/",
-      "name": "ARCHORA",
-      "alternateName": ["Archora Healthcare Architecture", "Archora India"]
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.archora.in/#organization",
-      "name": "ARCHORA",
-      "url": "https://www.archora.in/",
-      "logo": "https://www.archora.in/alogo.png"
-    }
-  ]
-};
   return (
     <Helmet>
       {/* Primary Meta */}
@@ -80,8 +60,6 @@ const schemaOrg = {
       {/* Robots */}
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 
-      {/* Schema.org JSON-LD */}
-      <script type="application/ld+json">{JSON.stringify(schemaOrg)}</script>
     </Helmet>
   );
 }
