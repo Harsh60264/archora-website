@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.claude/
+.vscode/
+guidelines/
+.vite
+.env
+.env.*
+!.env.example
