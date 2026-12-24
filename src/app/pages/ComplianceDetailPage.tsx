@@ -3,6 +3,7 @@ import { useParams, useNavigate, Navigate, Link } from "react-router";
 import { motion, AnimatePresence, useInView } from "motion/react";
 import { ArrowLeft, ArrowRight, ChevronDown, ChevronUp } from "lucide-react";
 import { Helmet } from "react-helmet";
+import { enrichMetaDescription } from "../seo";
 
 const WHATSAPP_URL = "https://wa.me/917218444700?text=Hi%20ARCHORA%2C%20I%20am%20interested%20in%20discussing%20a%20healthcare%20infrastructure%20project.";
 
@@ -1258,15 +1259,19 @@ function ComplianceFullView({ compliance, onBack }: { compliance: ComplianceData
   const navigate = useNavigate();
   const tableRef = useRef(null);
   const tableInView = useInView(tableRef, { once: true, margin: "-60px" });
+  const metaDescription = enrichMetaDescription(
+    compliance.metaDesc,
+    "ARCHORA shares healthcare facility planning guidance for projects across India.",
+  );
 
   return (
     <div style={{ fontFamily: FONT }}>
       <Helmet>
         <title>{compliance.metaTitle}</title>
-        <meta name="description" content={compliance.metaDesc} />
+        <meta name="description" content={metaDescription} />
         <link rel="canonical" href={`https://www.archora.in/compliance/${compliance.slug}`} />
         <meta property="og:title" content={compliance.metaTitle} />
-        <meta property="og:description" content={compliance.metaDesc} />
+        <meta property="og:description" content={metaDescription} />
         <meta property="og:url" content={`https://www.archora.in/compliance/${compliance.slug}`} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",

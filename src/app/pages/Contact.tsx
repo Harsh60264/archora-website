@@ -56,13 +56,13 @@ function SEOHead() {
   return (
     <Helmet>
       <title>Contact ARCHORA | Hospital Design Consultation</title>
-      <meta name="description" content="Planning a hospital or healthcare facility? Contact ARCHORA for planning, architecture, modular OT/ICU and turnkey project enquiries. Thane, India." />
+      <meta name="description" content="Planning a hospital or healthcare facility? Contact ARCHORA in Thane for feasibility, architecture, modular OT and ICU, engineering, approvals and turnkey project enquiries across India." />
       <meta name="keywords" content="contact ARCHORA, hospital design consultation, healthcare architecture India, hospital planning enquiry, modular OT and ICU design, Thane healthcare infrastructure" />
       <link rel="canonical" href="https://www.archora.in/contact" />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://www.archora.in/contact" />
       <meta property="og:title" content="Contact ARCHORA | Hospital Design Consultation" />
-      <meta property="og:description" content="Planning a hospital or healthcare facility? Contact ARCHORA for planning, architecture, modular OT/ICU and turnkey project enquiries. Thane, India." />
+      <meta property="og:description" content="Planning a hospital or healthcare facility? Contact ARCHORA in Thane for feasibility, architecture, modular OT and ICU, engineering, approvals and turnkey project enquiries across India." />
       <meta property="og:image" content="https://www.archora.in/og-image.jpg" />
       <meta property="og:locale" content="en_IN" />
       <meta name="twitter:card" content="summary_large_image" />

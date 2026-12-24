@@ -3,6 +3,7 @@ import { useParams, Link } from "react-router";
 import { motion, AnimatePresence } from "motion/react";
 import { ArrowLeft, Calendar, Clock, ArrowRight } from "lucide-react";
 import { Helmet } from "react-helmet";
+import { enrichMetaDescription } from "../seo";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -2188,16 +2189,20 @@ export function JournalPost() {
   }
 
   const catColor = categoryColors[article.category] ?? "#0f4c75";
+  const metaDescription = enrichMetaDescription(
+    article.metaDescription,
+    "Read practical healthcare planning guidance from ARCHORA's infrastructure team.",
+  );
 
   return (
     <div style={{ minHeight: "100vh", background: "#f7fbfe" }}>
       <Helmet>
         <title>{article.metaTitle}</title>
-        <meta name="description" content={article.metaDescription} />
+        <meta name="description" content={metaDescription} />
         <link rel="canonical" href={`https://www.archora.in/journal/${article.slug}`} />
         <meta property="og:type" content="article" />
         <meta property="og:title" content={article.metaTitle} />
-        <meta property="og:description" content={article.metaDescription} />
+        <meta property="og:description" content={metaDescription} />
         <meta property="og:url" content={`https://www.archora.in/journal/${article.slug}`} />
         <meta property="og:image" content={`https://www.archora.in${article.image}`} />
       </Helmet>

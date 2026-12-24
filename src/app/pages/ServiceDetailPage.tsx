@@ -2,6 +2,7 @@ import { useState, useRef, useEffect } from "react";
 import { useNavigate } from "react-router";
 import { motion, AnimatePresence, useInView } from "motion/react";
 import { Helmet } from "react-helmet";
+import { enrichMetaDescription } from "../seo";
 import {
   ArrowLeft, ArrowRight, ChevronDown, ChevronUp,
   FileText, Building2, Shield, ScrollText, Wrench, Zap, Activity, Check,
@@ -1680,6 +1681,10 @@ function LightFAQItem({ faq }: { faq: FAQ }) {
 // ─── Main ServiceDetailPage Component ─────────────────────────────────────────
 export function ServiceDetailPage({ service, onBack }: { service: ServiceData; onBack: () => void }) {
   const navigate = useNavigate();
+  const metaDescription = enrichMetaDescription(
+    service.metaDesc,
+    "ARCHORA coordinates clinical planning, compliance and delivery for healthcare projects across India.",
+  );
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, [service.slug]);
@@ -1688,10 +1693,10 @@ export function ServiceDetailPage({ service, onBack }: { service: ServiceData; o
     <div className="archora-page-scope" style={{ fontFamily: FONT }}>
       <Helmet>
         <title>{service.pageTitle} | ARCHORA</title>
-        <meta name="description" content={service.metaDesc} />
+        <meta name="description" content={metaDescription} />
         <link rel="canonical" href={`https://www.archora.in/services/${service.slug}`} />
         <meta property="og:title" content={`${service.pageTitle} | ARCHORA`} />
-        <meta property="og:description" content={service.metaDesc} />
+        <meta property="og:description" content={metaDescription} />
         <meta property="og:url" content={`https://www.archora.in/services/${service.slug}`} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",

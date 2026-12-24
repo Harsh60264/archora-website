@@ -466,10 +466,10 @@ export function About() {
     <div className="min-h-screen pt-20 archora-page-scope" style={{ overflowX: "hidden", fontFamily: FONT }}>
       <Helmet>
         <title>About ARCHORA | Healthcare Infrastructure Experts in India</title>
-        <meta name="description" content="Meet ARCHORA, a healthcare architecture team planning hospitals, clinics and specialist facilities across India from concept to commissioning." />
+        <meta name="description" content="Meet ARCHORA's healthcare architecture and infrastructure team. Explore our hospital, clinic and specialist facility planning, design and delivery experience across India." />
         <link rel="canonical" href="https://www.archora.in/about" />
         <meta property="og:title" content="About ARCHORA | Healthcare Infrastructure Experts in India" />
-        <meta property="og:description" content="Meet ARCHORA, a healthcare architecture team planning hospitals, clinics and specialist facilities across India from concept to commissioning." />
+        <meta property="og:description" content="Meet ARCHORA's healthcare architecture and infrastructure team. Explore our hospital, clinic and specialist facility planning, design and delivery experience across India." />
         <meta property="og:url" content="https://www.archora.in/about" />
       </Helmet>
       <style>{`

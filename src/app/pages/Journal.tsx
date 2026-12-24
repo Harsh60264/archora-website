@@ -107,13 +107,13 @@ function SEOHead() {
   return (
     <Helmet>
       <title>Hospital Design &amp; Healthcare Infrastructure Journal | ARCHORA</title>
-      <meta name="description" content="Practical insights on hospital planning, NABH-aligned design, modular operating theatres, healthcare approvals and facility engineering from ARCHORA." />
+      <meta name="description" content="Read ARCHORA's practical guidance on hospital planning, NABH-aligned design, modular operating theatres, healthcare approvals, facility engineering and project delivery." />
       <meta name="keywords" content="hospital planning, healthcare architecture, NABH-aligned design, modular operating theatre, hospital approvals India, hospital zoning, healthcare facility engineering" />
       <link rel="canonical" href="https://www.archora.in/journal" />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://www.archora.in/journal" />
       <meta property="og:title" content="Hospital Design &amp; Healthcare Infrastructure Journal | ARCHORA" />
-      <meta property="og:description" content="Practical insights on hospital planning, NABH-aligned design, modular operating theatres, healthcare approvals and facility engineering from ARCHORA." />
+      <meta property="og:description" content="Read ARCHORA's practical guidance on hospital planning, NABH-aligned design, modular operating theatres, healthcare approvals, facility engineering and project delivery." />
       <meta property="og:image" content="https://www.archora.in/og-image.jpg" />
       <meta property="og:locale" content="en_IN" />
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />

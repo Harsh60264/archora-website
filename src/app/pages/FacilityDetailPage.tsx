@@ -1226,7 +1226,7 @@ export function FacilityDetailPage() {
 
   const { accentColor: color } = data;
   const pageTitle = `${data.title} Design in India | ARCHORA`;
-  const pageDescription = `ARCHORA designs ${data.title.toLowerCase()} facilities in India with clinical workflows and compliant healthcare infrastructure.`;
+  const pageDescription = `${data.title}: ${data.intro[0]}`;
 
   return (
     <div className="archora-page-scope" style={{ minHeight: "100vh", background: "#040e1a", overflowX: "hidden" }}>

@@ -213,10 +213,10 @@ export function Facilities() {
     <div className="min-h-screen pt-20" style={{ overflowX: "hidden" }}>
       <Helmet>
         <title>Hospital &amp; Healthcare Facility Design in India | ARCHORA</title>
-        <meta name="description" content="Explore ARCHORA's approach to planning hospitals, clinics, diagnostic centres, laboratories and specialist healthcare facilities across India." />
+        <meta name="description" content="Explore ARCHORA's hospital and healthcare facility planning across India, including clinics, diagnostic centres, laboratories, teaching hospitals and specialist care environments." />
         <link rel="canonical" href="https://www.archora.in/facilities" />
         <meta property="og:title" content="Hospital &amp; Healthcare Facility Design in India | ARCHORA" />
-        <meta property="og:description" content="Explore ARCHORA's approach to planning hospitals, clinics, diagnostic centres, laboratories and specialist healthcare facilities across India." />
+        <meta property="og:description" content="Explore ARCHORA's hospital and healthcare facility planning across India, including clinics, diagnostic centres, laboratories, teaching hospitals and specialist care environments." />
         <meta property="og:url" content="https://www.archora.in/facilities" />
       </Helmet>
       <style>{`
