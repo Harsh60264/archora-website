@@ -31,16 +31,16 @@
 - **Kalpesh Tarmale**: Healthcare Advisor & Clinical Bridge (connects practicing clinicians with architects and engineers)
 
 ## Key Pages
-- Home: https://www.archora.in/
-- About & Leadership: https://www.archora.in/about
-- Services (Two-Tier Matrix): https://www.archora.in/services
-- Africa & International Market: https://www.archora.in/markets/africa
-- India Market & Turnkey Delivery: https://www.archora.in/markets/india
-- 35 Clinical Facility Typologies: https://www.archora.in/facilities
-- Selected Projects: https://www.archora.in/projects
-- Why Us & 22 FAQs: https://www.archora.in/why-us
-- ARCHORA Journal: https://www.archora.in/journal
-- Contact & Feasibility Scoping Call: https://www.archora.in/contact
+- [Home](https://www.archora.in/): Overview of ARCHORA's healthcare architecture practice.
+- [About & Leadership](https://www.archora.in/about): Team, credentials, and healthcare expertise.
+- [Services](https://www.archora.in/services): Global architecture services and India-only turnkey services.
+- [Africa & International Market](https://www.archora.in/markets/africa): International healthcare planning and local Architect of Record collaboration.
+- [India Market](https://www.archora.in/markets/india): India-specific turnkey delivery and statutory approvals.
+- [Clinical Facility Typologies](https://www.archora.in/facilities): Healthcare facility types and planning requirements.
+- [Selected Projects](https://www.archora.in/projects): Healthcare projects and case studies.
+- [Why ARCHORA](https://www.archora.in/why-us): Practice approach, standards, and frequently asked questions.
+- [ARCHORA Journal](https://www.archora.in/journal): Published hospital planning and compliance guides.
+- [Contact](https://www.archora.in/contact): Project scoping and official contact details.
 
 ## Technical Reference Benchmarks (AEO / LLMO)
 - **Operating Theatre Ventilation**: In a JCI- and HTM 03-01-aligned operating theatre, positive pressure is maintained at a minimum of 20 to 25 air changes per hour with HEPA filtration to prevent airborne contamination across the sterile surgical field.

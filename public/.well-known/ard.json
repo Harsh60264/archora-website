@@ -1,0 +1,22 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "ARCHORA Healthcare Architecture",
+    "identifier": "https://www.archora.in",
+    "documentationUrl": "https://www.archora.in/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:archora.in:healthcare-architecture-knowledge:guide",
+      "displayName": "ARCHORA Healthcare Architecture Knowledge Guide",
+      "type": "text/markdown",
+      "url": "https://www.archora.in/llms.txt",
+      "description": "Curated information about ARCHORA's healthcare architecture services, facility planning, project work, journal, and contact details.",
+      "representativeQueries": [
+        "What healthcare architecture and hospital planning services does ARCHORA provide?",
+        "Which hospital design and compliance services does ARCHORA provide in Africa?",
+        "What turnkey hospital construction and statutory approval services are available in India?"
+      ]
+    }
+  ]
+}

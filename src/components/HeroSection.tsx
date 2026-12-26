@@ -232,12 +232,17 @@ export function HeroSection({
                           type="button"
                           onClick={() => setCurrentIndex(idx)}
                           aria-label={`Show slide ${idx + 1}: ${s.label}`}
-                          className={`h-[3px] transition-all cursor-pointer ${
-                            idx === safeIndex
-                              ? 'w-7 bg-[#93C5FD]'
-                              : 'w-3.5 bg-white/35 hover:bg-white/65'
-                          }`}
-                        />
+                          className="group flex h-11 w-11 shrink-0 items-center justify-center rounded-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                        >
+                          <span
+                            aria-hidden="true"
+                            className={`h-[3px] transition-all ${
+                              idx === safeIndex
+                                ? 'w-7 bg-[#93C5FD]'
+                                : 'w-3.5 bg-white/35 group-hover:bg-white/65'
+                            }`}
+                          />
+                        </button>
                       ))}
                     </div>
                   </div>

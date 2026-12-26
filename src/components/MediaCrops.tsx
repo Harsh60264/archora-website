@@ -30,12 +30,12 @@ interface PortraitCropSpec {
 
 /**
  * Exact SVG viewBox crops from the founder's real archora.in About screenshot
- * (/assets/aistudio/image_a5eeefd9.png, 1283x840) keeping faces & suits crisp
+ * (/assets/aistudio/image_a5eeefd9.webp, 1283x840) keeping faces & suits crisp
  * while cropping out all baked-in screenshot labels.
  */
 const PORTRAIT_CROPS: Record<RealPortraitId, PortraitCropSpec> = {
   prasad: {
-    src: '/assets/aistudio/image_a5eeefd9.png',
+    src: '/assets/aistudio/image_a5eeefd9.webp',
     viewBox: '242 268 230 278',
     imgW: 1283,
     imgH: 840,
@@ -115,7 +115,7 @@ export const BUILT_IN_COVERS: Record<BuiltInCoverId, { label: string; spec: Cove
   blueprint: {
     label: 'Hospital Isometric Blueprint',
     spec: {
-      src: '/assets/aistudio/image_d44d0796.png',
+      src: '/assets/aistudio/image_d44d0796.webp',
       viewBox: '132 74 644 446',
       imgW: 1666,
       imgH: 899,
@@ -124,7 +124,7 @@ export const BUILT_IN_COVERS: Record<BuiltInCoverId, { label: string; spec: Cove
   healing: {
     label: 'Twilight Healing Campus',
     spec: {
-      src: '/assets/aistudio/download_e182bc32.jpg',
+      src: '/assets/aistudio/download_e182bc32.webp',
       viewBox: '455 106 889 522',
       imgW: 1344,
       imgH: 756,
@@ -151,7 +151,7 @@ export const BUILT_IN_COVERS: Record<BuiltInCoverId, { label: string; spec: Cove
   'modular-ot': {
     label: 'Hospital Patient Care & OT',
     spec: {
-      src: '/assets/aistudio/image_a5cfb5ce.png',
+      src: '/assets/aistudio/image_a5cfb5ce.webp',
       viewBox: '55 460 413 214',
       imgW: 1451,
       imgH: 940,
@@ -178,7 +178,7 @@ export const BUILT_IN_COVERS: Record<BuiltInCoverId, { label: string; spec: Cove
   'fire-safety': {
     label: 'Hospital Exit Corridor & Safety',
     spec: {
-      src: '/assets/aistudio/image_a7674e42.png',
+      src: '/assets/aistudio/image_a7674e42.webp',
       viewBox: '94 152 412 212',
       imgW: 1563,
       imgH: 817,
@@ -285,13 +285,13 @@ export function JournalCover({
  */
 const PROJECT_PHOTO_CROPS: Record<RealProjectImageId, CoverCropSpec> = {
   'suresh-matre': {
-    src: '/assets/aistudio/image_4813ce65.png',
+    src: '/assets/aistudio/image_4813ce65.webp',
     viewBox: '705 212 755 276',
     imgW: 1782,
     imgH: 924,
   },
   'binar-hospital': {
-    src: '/assets/aistudio/image_d44d0796.png',
+    src: '/assets/aistudio/image_d44d0796.webp',
     viewBox: '1008 614 414 212',
     imgW: 1666,
     imgH: 899,
@@ -303,7 +303,7 @@ const PROJECT_PHOTO_CROPS: Record<RealProjectImageId, CoverCropSpec> = {
     imgH: 924,
   },
   'chembur-conversion': {
-    src: '/assets/aistudio/image_a7674e42.png',
+    src: '/assets/aistudio/image_a7674e42.webp',
     viewBox: '94 152 412 212',
     imgW: 1563,
     imgH: 817,

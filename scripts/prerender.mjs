@@ -76,6 +76,29 @@ function removeUnmatchedHomeFaqSchema(document) {
 }
 
 const sitemap = await readFile(join(publicDirectory, 'sitemap.xml'), 'utf8');
+const llmsGuide = await readFile(join(publicDirectory, 'llms.txt'), 'utf8');
+if (!/^#\s+\S/m.test(llmsGuide) || !/\[[^\]]+\]\(https?:\/\/[^)]+\)/.test(llmsGuide)) {
+  throw new Error('public/llms.txt must contain a title and at least one Markdown link.');
+}
+const ardManifest = JSON.parse(
+  await readFile(join(publicDirectory, '.well-known', 'ard.json'), 'utf8'),
+);
+if (
+  ardManifest.specVersion !== '1.0' ||
+  !Array.isArray(ardManifest.entries) ||
+  ardManifest.entries.length === 0 ||
+  ardManifest.entries.some((entry) =>
+    !/^urn:air:/.test(entry.identifier) ||
+    !entry.displayName ||
+    !/^[\w.+-]+\/[\w.+-]+(?:\s*;.*)?$/.test(entry.type) ||
+    (typeof entry.url === 'string') === (typeof entry.data === 'string') ||
+    !Array.isArray(entry.representativeQueries) ||
+    entry.representativeQueries.length < 2 ||
+    entry.representativeQueries.length > 5
+  )
+) {
+  throw new Error('public/.well-known/ard.json does not meet the ARD manifest requirements.');
+}
 const paths = [
   ...new Set(
     [...sitemap.matchAll(/<loc>(.*?)<\/loc>/gs)].map(([, loc]) => new URL(loc.trim()).pathname),
@@ -196,6 +219,12 @@ try {
       '</head>',
       `<link rel="canonical" href="${escapeAttribute(metadata.canonical)}" />\n</head>`,
     );
+    if (pathname === '/') {
+      document = document.replace(
+        '</head>',
+        '<link rel="preload" as="image" href="/assets/aistudio/image_3eb88b8a.webp" fetchpriority="high" />\n</head>',
+      );
+    }
 
     const routeSchema = buildRouteJsonLd(route, seo, article);
     if (routeSchema['@graph'].length > 0) {
@@ -246,6 +275,12 @@ try {
       robotsContent !== metadata.robots
     ) {
       throw new Error(`${pathname} prerendered output does not match its route SEO metadata.`);
+    }
+    const hasHeroPreload = document.includes(
+      'rel="preload" as="image" href="/assets/aistudio/image_3eb88b8a.webp" fetchpriority="high"',
+    );
+    if (hasHeroPreload !== (pathname === '/')) {
+      throw new Error(`${pathname} has an unexpected homepage hero image preload.`);
     }
     const schemaScripts = [...document.matchAll(
       /<script\b(?=[^>]*type="application\/ld\+json")[^>]*>([\s\S]*?)<\/script>/gi,

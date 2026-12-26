@@ -33,3 +33,4 @@ Allow: /
 
 Sitemap: https://www.archora.in/sitemap.xml
 # LLM-friendly knowledge guide: https://www.archora.in/llms.txt
+Agentmap: https://www.archora.in/.well-known/ard.json

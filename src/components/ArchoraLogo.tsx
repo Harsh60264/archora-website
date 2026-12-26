@@ -4,7 +4,7 @@ interface ArchoraLogoProps {
 }
 
 /**
- * Renders the official ARCHORA emblem (/assets/aistudio/image_a6c18459.png, 447x447)
+ * Renders the official ARCHORA emblem (/assets/aistudio/image_a6c18459.webp, 447x447)
  * cleanly cropped via SVG viewBox alongside refined architectural typography.
  * Use tone="dark" on white/light headers and tone="light" on deep navy footers.
  */
@@ -24,7 +24,7 @@ export function ArchoraLogo({ compact = false, tone = 'dark' }: ArchoraLogoProps
           aria-label="ARCHORA emblem"
         >
           <image
-            href="/assets/aistudio/image_a6c18459.png"
+            href="/assets/aistudio/image_a6c18459.webp"
             x="0"
             y="0"
             width="447"
