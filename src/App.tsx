@@ -18,6 +18,10 @@ import { MarketsPage } from './pages/MarketsPage';
 import { AdminPage } from './pages/AdminPage';
 import { usePageSeo, type PageRoute } from './hooks/usePageSeo';
 import {
+  DEFAULT_CMS_LEADERS,
+  DEFAULT_CMS_SERVICES,
+  DEFAULT_HERO_SLIDES,
+  DEFAULT_SITE_SETTINGS,
   loadArticles,
   saveArticles,
   loadHeroSlides,
@@ -40,6 +44,11 @@ import type {
   JournalArticle,
   LeaderItem,
 } from './data/archoraData';
+import {
+  JOURNAL_ARTICLES,
+  LEADERSHIP_TEAM,
+  PROJECT_CASE_STUDIES,
+} from './data/archoraData';
 
 const VALID_ROUTES: PageRoute[] = [
   '/',
@@ -55,31 +64,37 @@ const VALID_ROUTES: PageRoute[] = [
   '/admin',
 ];
 
-function readRoute(): PageRoute {
-  if (typeof window === 'undefined') return '/';
-  const hashRoute = window.location.hash.replace(/^#/, '');
-  const raw = hashRoute || window.location.pathname;
+function readRoute(initialPath?: string): PageRoute {
+  const raw = typeof window === 'undefined'
+    ? initialPath || '/'
+    : window.location.hash.replace(/^#/, '') || window.location.pathname;
   if (raw.startsWith('/journal/')) return '/journal';
   return VALID_ROUTES.includes(raw as PageRoute) ? (raw as PageRoute) : '/';
 }
 
-function readJournalSlugFromHash(): string | null {
-  if (typeof window === 'undefined') return null;
-  const hashRoute = window.location.hash.replace(/^#/, '');
-  const raw = hashRoute || window.location.pathname;
+function readJournalSlugFromPath(initialPath?: string): string | null {
+  const raw = typeof window === 'undefined'
+    ? initialPath || '/'
+    : window.location.hash.replace(/^#/, '') || window.location.pathname;
   if (!raw.startsWith('/journal/')) return null;
   return decodeURIComponent(raw.slice('/journal/'.length).trim()) || null;
 }
 
-export default function App() {
-  const [currentRoute, setCurrentRoute] = useState<PageRoute>(readRoute);
-  const [articles, setArticles] = useState<JournalArticle[]>(() => loadArticles());
-  const [heroSlides, setHeroSlides] = useState<HeroSlide[]>(() => loadHeroSlides());
-  const [siteSettings, setSiteSettings] = useState<SiteSettings>(() => loadSiteSettings());
-  const [projects, setProjects] = useState<ProjectCaseStudy[]>(() => loadProjects());
-  const [services, setServices] = useState<CmsServiceItem[]>(() => loadCmsServices());
-  const [leaders, setLeaders] = useState<LeaderItem[]>(() => loadLeaders());
-  const [activeArticleSlug, setActiveArticleSlug] = useState<string | null>(readJournalSlugFromHash);
+interface AppProps {
+  initialPath?: string;
+}
+
+export default function App({ initialPath }: AppProps) {
+  const [currentRoute, setCurrentRoute] = useState<PageRoute>(() => readRoute(initialPath));
+  const [articles, setArticles] = useState<JournalArticle[]>(JOURNAL_ARTICLES);
+  const [heroSlides, setHeroSlides] = useState<HeroSlide[]>(DEFAULT_HERO_SLIDES);
+  const [siteSettings, setSiteSettings] = useState<SiteSettings>(DEFAULT_SITE_SETTINGS);
+  const [projects, setProjects] = useState<ProjectCaseStudy[]>(PROJECT_CASE_STUDIES);
+  const [services, setServices] = useState<CmsServiceItem[]>(DEFAULT_CMS_SERVICES);
+  const [leaders, setLeaders] = useState<LeaderItem[]>(DEFAULT_CMS_LEADERS);
+  const [activeArticleSlug, setActiveArticleSlug] = useState<string | null>(
+    () => readJournalSlugFromPath(initialPath)
+  );
   const [inquiryVersion, setInquiryVersion] = useState(0);
   const [facilityFilter, setFacilityFilter] = useState<FacilityVertical>('All Verticals');
   const [selectedConsultationType, setSelectedConsultationType] = useState('Hospital');
@@ -88,12 +103,10 @@ export default function App() {
   // Used exclusively for live preview of unsaved drafts inside Admin Studio
   const [adminPreviewArticle, setAdminPreviewArticle] = useState<JournalArticle | null>(null);
 
-  usePageSeo(currentRoute);
-
   useEffect(() => {
     const onRouteChange = () => {
       setCurrentRoute(readRoute());
-      setActiveArticleSlug(readJournalSlugFromHash());
+      setActiveArticleSlug(readJournalSlugFromPath());
       window.scrollTo({ top: 0, behavior: 'instant' });
     };
     window.addEventListener('hashchange', onRouteChange);
@@ -112,6 +125,17 @@ export default function App() {
       ) ?? null
     );
   }, [articles, activeArticleSlug]);
+
+  usePageSeo(currentRoute, currentJournalArticle ?? undefined);
+
+  useEffect(() => {
+    setArticles(loadArticles());
+    setHeroSlides(loadHeroSlides());
+    setSiteSettings(loadSiteSettings());
+    setProjects(loadProjects());
+    setServices(loadCmsServices());
+    setLeaders(loadLeaders());
+  }, []);
 
   const handleArticlesChange = useCallback((next: JournalArticle[]) => {
     setArticles(next);

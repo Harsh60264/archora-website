@@ -32,16 +32,6 @@ interface ArticleFaq {
   answer: string;
 }
 
-function setMetaAttr(attr: 'name' | 'property', key: string, content: string) {
-  let el = document.querySelector(`meta[${attr}="${key}"]`);
-  if (!el) {
-    el = document.createElement('meta');
-    el.setAttribute(attr, key);
-    document.head.appendChild(el);
-  }
-  el.setAttribute('content', content);
-}
-
 function buildArticleFaqs(article: JournalArticle): ArticleFaq[] {
   const cat = article.category.toLowerCase();
   const focus = article.focusKeyword?.trim() || article.tags[0] || article.category;
@@ -186,39 +176,6 @@ export function JournalArticlePage({
     setActiveSectionId(tocItems[0]?.id || '');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [article.id, tocItems]);
-
-  useEffect(() => {
-    const prevTitle = document.title;
-    const prevDesc = document.querySelector('meta[name="description"]')?.getAttribute('content') || '';
-    const prevKw = document.querySelector('meta[name="keywords"]')?.getAttribute('content') || '';
-    const prevOgTitle = document.querySelector('meta[property="og:title"]')?.getAttribute('content') || '';
-    const prevOgDesc = document.querySelector('meta[property="og:description"]')?.getAttribute('content') || '';
-    const canonicalEl = document.querySelector('link[rel="canonical"]');
-    const prevCanonical = canonicalEl?.getAttribute('href') || '';
-
-    const seoTitle = article.metaTitle?.trim() || `${article.title} | ARCHORA Journal`;
-    const seoDesc = article.metaDescription?.trim() || article.excerpt;
-    const seoKw = (article.metaKeywords?.length ? article.metaKeywords : article.tags).join(', ');
-    const seoCanonical =
-      article.canonicalUrl?.trim() ||
-      `https://www.archora.in/journal/${article.slug || article.id}`;
-
-    document.title = seoTitle;
-    setMetaAttr('name', 'description', seoDesc);
-    setMetaAttr('name', 'keywords', seoKw);
-    setMetaAttr('property', 'og:title', seoTitle);
-    setMetaAttr('property', 'og:description', seoDesc);
-    if (canonicalEl) canonicalEl.setAttribute('href', seoCanonical);
-
-    return () => {
-      document.title = prevTitle;
-      setMetaAttr('name', 'description', prevDesc);
-      setMetaAttr('name', 'keywords', prevKw);
-      setMetaAttr('property', 'og:title', prevOgTitle);
-      setMetaAttr('property', 'og:description', prevOgDesc);
-      if (canonicalEl && prevCanonical) canonicalEl.setAttribute('href', prevCanonical);
-    };
-  }, [article]);
 
   useEffect(() => {
     const handleScroll = () => {

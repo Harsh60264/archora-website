@@ -1,10 +1,14 @@
 import { useEffect } from 'react';
 import {
-  CORE_SERVICES,
+  AFRICA_MARKET_FAQS,
+  GLOBAL_SERVICES_TIER_A,
+  INDIA_MARKET_FAQS,
+  INDIA_TURNKEY_TIER_B,
   LEADERSHIP_TEAM,
   PROJECT_CASE_STUDIES,
   WHY_US_FAQS,
 } from '../data/archoraData';
+import type { JournalArticle } from '../data/archoraData';
 
 export type PageRoute =
   | '/'
@@ -32,7 +36,7 @@ export const PAGE_SEO: Record<PageRoute, SeoConfig> = {
   '/': {
     title: 'ARCHORA | Healthcare Architecture & Hospital Planning | India & Africa',
     description:
-      'Specialized healthcare architecture and master planning for India, Africa, and global markets. UK NHS-level leadership delivering JCI, HTM/HBN, COHSASA & NABH-aligned facilities.',
+      'Healthcare architecture and hospital planning for India, Africa and global markets, guided by UK NHS expertise and aligned with JCI, HTM/HBN, COHSASA and NABH.',
     keywords:
       'healthcare architecture firm, hospital architects India Africa, international hospital planning, JCI hospital design, UK NHS HTM HBN, NABH compliant hospital, ARCHORA',
     canonicalPath: '/',
@@ -59,7 +63,7 @@ export const PAGE_SEO: Record<PageRoute, SeoConfig> = {
   '/markets/africa': {
     title: 'Hospital Architects for Africa, JCI, HTM & COHSASA Design | ARCHORA',
     description:
-      'Specialized hospital architecture, phased master planning, climate & PSA oxygen resilience, and bankable DPRs for East, West & Southern Africa with local AoR collaboration.',
+      'Hospital architects for Africa: feasibility, master planning, climate resilience and JCI, HTM and COHSASA alignment with local Architects of Record.',
     keywords:
       'hospital architect Africa, healthcare architecture Kenya Nigeria Ghana Tanzania, COHSASA SafeCare hospital design, IFC World Bank EHS hospital DPR, architect of record hospital Africa',
     canonicalPath: '/markets/africa',
@@ -77,7 +81,7 @@ export const PAGE_SEO: Record<PageRoute, SeoConfig> = {
   '/facilities': {
     title: '35 Clinical Facility Typologies Across 7 Verticals | ARCHORA',
     description:
-      'Explore 35 specialized healthcare facility typologies (F-01 to F-35) spanning Hospitals, Diagnostics, Laboratories, Fertility, Education, Primary & Specialised Care.',
+      'Explore 35 healthcare facility types across hospitals, diagnostics, laboratories, fertility, medical education, primary care and specialised services.',
     keywords:
       'multispeciality hospital typology, oncology LINAC bunker design, cardiac cath lab planning, IVF lab cleanroom, NABL ISO 15189 lab, NMC medical college',
     canonicalPath: '/facilities',
@@ -139,7 +143,11 @@ function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
   el.setAttribute('content', content);
 }
 
-function buildRouteJsonLd(route: PageRoute, seo: SeoConfig): Record<string, unknown> {
+export function buildRouteJsonLd(
+  route: PageRoute,
+  seo: SeoConfig,
+  article?: JournalArticle
+): Record<string, unknown> {
   const graph: Record<string, unknown>[] = [];
 
   if (route !== '/') {
@@ -184,42 +192,48 @@ function buildRouteJsonLd(route: PageRoute, seo: SeoConfig): Record<string, unkn
       '@type': 'OfferCatalog',
       name: 'ARCHORA Global Architecture & India Turnkey Services',
       url: `https://www.archora.in${seo.canonicalPath}`,
-      itemListElement: CORE_SERVICES.map((svc, index) => ({
-        '@type': 'ListItem',
-        position: index + 1,
-        item: {
-          '@type': 'Service',
-          name: svc.title,
-          description: svc.description,
-          provider: { '@id': 'https://www.archora.in/#organization' },
-          serviceType: svc.deliverables,
-          areaServed: ['India', 'Africa', 'Middle East', 'Worldwide'],
-        },
-      })),
+      itemListElement: [
+        ...GLOBAL_SERVICES_TIER_A.map((service, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          item: {
+            '@type': 'Service',
+            name: service.title,
+            description: service.summary,
+            provider: { '@id': 'https://www.archora.in/#organization' },
+            serviceType: service.deliverables,
+            areaServed: ['India', 'Africa', 'Middle East', 'Worldwide'],
+          },
+        })),
+        ...INDIA_TURNKEY_TIER_B.map((service, index) => ({
+          '@type': 'ListItem',
+          position: GLOBAL_SERVICES_TIER_A.length + index + 1,
+          item: {
+            '@type': 'Service',
+            name: service.title,
+            description: service.summary,
+            provider: { '@id': 'https://www.archora.in/#organization' },
+            serviceType: service.deliverables,
+            areaServed: 'India',
+          },
+        })),
+      ],
     });
   }
 
-  if (route === '/markets/africa') {
+  if (route === '/markets/africa' || route === '/markets/india') {
+    const marketFaqs =
+      route === '/markets/africa' ? AFRICA_MARKET_FAQS : INDIA_MARKET_FAQS;
     graph.push({
       '@type': 'FAQPage',
-      mainEntity: [
-        {
+      mainEntity: marketFaqs.map((faq) => ({
           '@type': 'Question',
-          name: 'How does ARCHORA collaborate with local architects in Africa?',
+          name: faq.q,
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'ARCHORA leads specialized hospital master planning, clinical zoning, MEP design, equipment planning, and JCI/COHSASA/SafeCare/HTM alignment remotely, then hands over coordinated BIM packages to your local Architect of Record (AoR) for statutory permits and local site supervision.',
+            text: faq.a,
           },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can ARCHORA produce bankable hospital DPRs for DFI or PE funding in Africa?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. We prepare catchment assessments, phased bed-mix models, CapEx/OpEx forecasts, and IFC/World Bank EHS-aligned feasibility briefs suitable for private equity, diaspora investors, and development finance institutions.',
-          },
-        },
-      ],
+        })),
     });
   }
 
@@ -258,15 +272,53 @@ function buildRouteJsonLd(route: PageRoute, seo: SeoConfig): Record<string, unkn
     });
   }
 
+  if (article) {
+    const publishedAt = Date.parse(article.date);
+    const canonicalUrl =
+      article.canonicalUrl?.trim() ||
+      `https://www.archora.in/journal/${article.slug || article.id}`;
+    const articleImage = article.customImageUrl?.trim();
+    graph.push({
+      '@type': 'BlogPosting',
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+      headline: article.metaTitle?.trim() || article.title,
+      description: article.metaDescription?.trim() || article.excerpt,
+      ...(Number.isNaN(publishedAt) ? {} : { datePublished: new Date(publishedAt).toISOString() }),
+      articleSection: article.category,
+      keywords: (article.metaKeywords?.length ? article.metaKeywords : article.tags).join(', '),
+      image:
+        articleImage?.startsWith('https://') || articleImage?.startsWith('http://')
+          ? articleImage
+          : 'https://www.archora.in/assets/aistudio/image_18e60564.png',
+      author: article.author
+        ? { '@type': 'Person', name: article.author }
+        : { '@type': 'Organization', name: 'ARCHORA Editorial Desk' },
+      publisher: { '@id': 'https://www.archora.in/#organization' },
+    });
+  }
+
   return {
     '@context': 'https://schema.org',
     '@graph': graph,
   };
 }
 
-export function usePageSeo(route: PageRoute) {
+export function usePageSeo(route: PageRoute, article?: JournalArticle) {
   useEffect(() => {
-    const seo = PAGE_SEO[route] ?? PAGE_SEO['/'];
+    const pageSeo = PAGE_SEO[route] ?? PAGE_SEO['/'];
+    const articleSlug = article?.slug || article?.id;
+    const seo = article
+      ? {
+          ...pageSeo,
+          title: article.metaTitle?.trim() || `${article.title} | ARCHORA Journal`,
+          description: article.metaDescription?.trim() || article.excerpt,
+          keywords: (article.metaKeywords?.length ? article.metaKeywords : article.tags).join(', '),
+          canonicalPath: articleSlug ? `/journal/${articleSlug}` : '/journal',
+          label: article.title,
+        }
+      : pageSeo;
+    const canonicalUrl =
+      article?.canonicalUrl?.trim() || `https://www.archora.in${seo.canonicalPath}`;
     document.title = seo.title;
 
     upsertMeta('name', 'description', seo.description);
@@ -280,14 +332,24 @@ export function usePageSeo(route: PageRoute) {
     );
     upsertMeta('property', 'og:title', seo.title);
     upsertMeta('property', 'og:description', seo.description);
+    upsertMeta('property', 'og:type', article ? 'article' : 'website');
     upsertMeta('name', 'twitter:title', seo.title);
     upsertMeta('name', 'twitter:description', seo.description);
+    upsertMeta('name', 'twitter:card', 'summary_large_image');
 
     const origin =
       typeof window !== 'undefined' && window.location.origin
         ? window.location.origin
         : 'https://www.archora.in';
-    upsertMeta('property', 'og:url', `${origin}${seo.canonicalPath}`);
+    upsertMeta('property', 'og:url', canonicalUrl || `${origin}${seo.canonicalPath}`);
+    const customImage = article?.customImageUrl?.trim();
+    const imageUrl =
+      customImage?.startsWith('https://') || customImage?.startsWith('http://')
+        ? customImage
+        : `${origin}/assets/aistudio/image_18e60564.png`;
+    upsertMeta('property', 'og:image', imageUrl);
+    upsertMeta('name', 'twitter:image', imageUrl);
+    upsertMeta('name', 'googlebot', seo.noIndex ? 'noindex, nofollow' : 'index, follow');
 
     let canonicalLink = document.querySelector('link[rel="canonical"]');
     if (!canonicalLink) {
@@ -295,14 +357,14 @@ export function usePageSeo(route: PageRoute) {
       canonicalLink.setAttribute('rel', 'canonical');
       document.head.appendChild(canonicalLink);
     }
-    canonicalLink.setAttribute('href', `https://www.archora.in${seo.canonicalPath}`);
+    canonicalLink.setAttribute('href', canonicalUrl);
 
     const scriptId = 'archora-route-jsonld';
     let jsonLdScript = document.getElementById(scriptId) as HTMLScriptElement | null;
     if (seo.noIndex) {
       jsonLdScript?.remove();
     } else {
-      const payload = buildRouteJsonLd(route, seo);
+      const payload = buildRouteJsonLd(route, seo, article);
       if (!jsonLdScript) {
         jsonLdScript = document.createElement('script');
         jsonLdScript.id = scriptId;
@@ -311,5 +373,5 @@ export function usePageSeo(route: PageRoute) {
       }
       jsonLdScript.textContent = JSON.stringify(payload);
     }
-  }, [route]);
+  }, [route, article]);
 }

@@ -1,9 +1,11 @@
 import { ArrowRight, Check, ChevronDown, Globe2, Building2 } from 'lucide-react';
 import { useState } from 'react';
 import {
+  AFRICA_MARKET_FAQS,
   AFRICA_MARKET_PRIORITIES,
   COMPLIANCE_MATRIX,
   GLOBAL_SERVICES_TIER_A,
+  INDIA_MARKET_FAQS,
   INDIA_MARKET_PRIORITIES,
   INDIA_TURNKEY_TIER_B,
   INTERNATIONAL_DELIVERY_STEPS,
@@ -18,44 +20,10 @@ interface MarketsPageProps {
   onNavigate: (route: PageRoute) => void;
 }
 
-const AFRICA_FAQS = [
-  {
-    q: 'How does ARCHORA design hospitals in Kenya, Nigeria, Ghana, or Mozambique without a local branch office?',
-    a: 'We deliver full specialist hospital planning, clinical zoning, Room Data Sheets, healthcare MEP schematics, medical equipment planning, and Revit BIM packages remotely, then collaborate directly with your registered local Architect of Record (AoR) and structural engineer for country-specific building codes and municipal permits.',
-  },
-  {
-    q: 'Can you align our feasibility study and design to IFC, AfDB, or DFI lender requirements?',
-    a: 'Yes. Our bankable Detailed Project Reports (DPRs) integrate catchment demand, phased bed-mix CapEx/OpEx modelling, and IFC/World Bank EHS safeguards so private equity sponsors, diaspora hospital founders, and development finance institutions can evaluate risk cleanly.',
-  },
-  {
-    q: 'How do you handle unreliable grid power, water supply, and medical oxygen in African contexts?',
-    a: 'We design resilient hospital utility spines from schematic stage, pairing solar-hybrid power backup, borehole/RO water storage, tropical passive envelope strategies, and on-site PSA oxygen generation with HTM 02-01 medical gas pipelines.',
-  },
-  {
-    q: 'Which accreditation frameworks do you target for African hospitals?',
-    a: 'Depending on promoter goals, we align layouts to Joint Commission International (JCI), COHSASA, SafeCare, UK NHS HTM/HBN, FGI, and WHO health facility standards.',
-  },
-];
-
-const INDIA_FAQS = [
-  {
-    q: 'Can ARCHORA handle both architecture and turnkey execution in India?',
-    a: 'Yes. Every commission starts with specialized healthcare architecture, clinical zoning, and NABH/NABL-aligned MEP engineering. For Indian doctor-promoters and hospital groups, we also offer single-window turnkey civil construction, modular OT/ICU installation, equipment procurement, and statutory licensing through ARCHORA execution partners.',
-  },
-  {
-    q: 'Which Indian statutory approvals and accreditations are integrated into Day-1 drawings?',
-    a: 'We design to NABH (6th Edition), NABL (ISO 15189), NMC/INC campus norms, AERB eLORA radiation shielding, PCPNDT waiting segregation, NBC 2016 fire egress, Fire NOC, MPCB/BMW consent, and Clinical Establishment registration.',
-  },
-  {
-    q: 'Do you take up hospital conversions and brownfield redevelopments in Indian metro cities?',
-    a: 'Yes. We actively execute floor conversions, commercial-to-hospital retrofits, and operational hospital expansions, resolving structural loads, lift cores, MEP risers, and fire exits without halting adjacent active floors.',
-  },
-];
-
 export function MarketsPage({ market, services, onNavigate }: MarketsPageProps) {
   const isAfrica = market === 'africa';
   const priorities = isAfrica ? AFRICA_MARKET_PRIORITIES : INDIA_MARKET_PRIORITIES;
-  const faqs = isAfrica ? AFRICA_FAQS : INDIA_FAQS;
+  const faqs = isAfrica ? AFRICA_MARKET_FAQS : INDIA_MARKET_FAQS;
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const tierAServices =
     services && services.length > 0
