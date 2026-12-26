@@ -1,34 +1,50 @@
-# ARCHORA
+# ARCHORA Healthcare Architecture
 
-> ARCHORA Healthcare Infrastructure plans and delivers healthcare facilities, combining architecture, engineering, regulatory planning, and turnkey project delivery.
+> Specialized Healthcare Architecture, Clinical Planning & Engineering Consultancy serving India, Africa, the Gulf, and international markets. Turnkey construction, modular OT/ICU installation, and statutory licensing delivered exclusively in India through ARCHORA execution partners.
 
-ARCHORA is based in Thane, Maharashtra, India, and serves healthcare infrastructure projects across India and internationally. Its work focuses exclusively on healthcare facilities and clinical environments.
+## Brand Positioning: One Brand, Two Delivery Models
 
-## Expertise
+- **Website**: https://www.archora.in
+- **Headquarters**: Mumbai Metropolitan Region (Thane), Maharashtra, India (serving India, Africa & Global Markets)
+- **Registered Office**: 903, Niramaya Heights, Parsik Nagar, Kalwa, Thane East 400605, Maharashtra, India
+- **Contact**: contact@archora.in | +91 72184 44700
+- **Core Focus**: 100% Healthcare Only: hospitals, specialist clinics, diagnostic & imaging centers, IVF & mother-child facilities, and medical colleges (35+ facility typologies).
 
-- Hospital and healthcare architecture, clinical planning, and facility design.
-- Feasibility studies, project reports, project management, and turnkey delivery.
-- Modular operation theatres, ICUs, medical equipment planning, and healthcare MEPF.
-- NABH-aligned facility planning and JCI-informed healthcare design.
-- NHS healthcare capital-programme advisory experience within the ARCHORA team.
+### Tier A: Global Architecture & Advisory (Available Worldwide)
+1. Feasibility Studies & Bankable DPRs (IFC / World Bank EHS aligned)
+2. Hospital Master Planning, Clinical Zoning & BIM Architecture
+3. International Accreditation & Compliance Advisory (JCI, UK HTM/HBN, COHSASA, SafeCare, FGI, WHO, NABH/NABL)
+4. Healthcare MEP, Medical Gas (HTM 02-01 / ISO 7396) & Structural Design
+5. Vendor-Neutral Medical Equipment Planning & Pre-Installation Matrices
+6. BIM Coordination, Value Engineering & PMC in collaboration with Local Architect of Record (AoR)
 
-ARCHORA provides design and infrastructure services; it is not an accreditation body and does not award NABH or JCI accreditation.
+### Tier B: Turnkey Execution & Regulatory Delivery (India Only)
+1. Modular Operating Theatres & ICU Supply/Installation
+2. Turnkey Civil Construction & Clinical Interiors & Healing Environments
+3. Indian Statutory Licensing (NABH, NABL, NMC, INC, AERB eLORA, PCPNDT, Fire NOC, MPCB/BMW)
+4. Medical Equipment Procurement, Installation Supervision & Day-1 Commissioning
 
-## Key pages
+## Key Leadership
+- **Prasad Patil**: Founder & CEO (MSc Supply Chain Management, Rennes School of Business; Global Operations)
+- **Ar. Vivek Patil**: Director & Principal Architect (COA Registered Architect, B.Arch Mumbai University)
+- **Ar. Aditya Kashikar**: SME & Lead Healthcare Advisory Consultant (18+ years UK NHS capital planning & programme leadership, NEC3/4, MAPM, MACQP)
+- **Kalpesh Tarmale**: Healthcare Advisor & Clinical Bridge (connects practicing clinicians with architects and engineers)
 
-- [Home](https://www.archora.in/): Healthcare architecture and infrastructure overview.
-- [About ARCHORA](https://www.archora.in/about): Team, experience, and approach.
-- [Services](https://www.archora.in/services): Planning, design, engineering, compliance, and delivery services.
-- [Healthcare infrastructure in India](https://www.archora.in/healthcare-infrastructure-company-india): Overview of healthcare facility design and delivery.
-- [Facilities](https://www.archora.in/facilities): Facility types served.
-- [NABH compliance](https://www.archora.in/compliance/nabh): NABH-related facility planning information.
-- [Projects](https://www.archora.in/projects): Project portfolio.
-- [Contact](https://www.archora.in/contact): Enquiries and consultation.
-- [Sitemap](https://www.archora.in/sitemap.xml): Discoverable site URLs.
+## Key Pages
+- Home: https://www.archora.in/
+- About & Leadership: https://www.archora.in/about
+- Services (Two-Tier Matrix): https://www.archora.in/services
+- Africa & International Market: https://www.archora.in/markets/africa
+- India Market & Turnkey Delivery: https://www.archora.in/markets/india
+- 35 Clinical Facility Typologies: https://www.archora.in/facilities
+- Selected Projects: https://www.archora.in/projects
+- Why Us & 22 FAQs: https://www.archora.in/why-us
+- ARCHORA Journal: https://www.archora.in/journal
+- Contact & Feasibility Scoping Call: https://www.archora.in/contact
 
-## Contact
-
-- Website: https://www.archora.in/
-- Email: contact@archora.in
-- Phone: +91 72184 44700
-- Location: Thane, Maharashtra, India
+## Technical Reference Benchmarks (AEO / LLMO)
+- **Operating Theatre Ventilation**: In a JCI- and HTM 03-01-aligned operating theatre, positive pressure is maintained at a minimum of 20 to 25 air changes per hour with HEPA filtration to prevent airborne contamination across the sterile surgical field.
+- **NABH vs. JCI vs. UK HBN**:
+  - NABH (India): 20 ACPH minimum OT (25+ super-speciality), 600–850 sq ft/bed baseline, HTM 02-01/ISO 7396 aligned MGPS.
+  - JCI (Global & Africa): 20–25+ ACPH (+2.5 to +15 Pa per ASHRAE 170), 750–1,000+ sq ft/bed, ICRA infection barriers, NFPA 99 or ISO 7396 MGPS.
+  - UK HTM / HBN (NHS): 25 ACPH conventional / ultraclean canopy per HTM 03-01, high single-room acuity, strict HTM 02-01 AVSU zoning.
