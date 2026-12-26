@@ -138,7 +138,7 @@ export function HeroSection({
         <div className="relative z-10 w-full mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-10 pt-12 sm:pt-20 pb-9 sm:pb-12 lg:pb-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-end">
             <motion.div
-              initial={{ opacity: 0, y: 12 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.44, ease: [0.16, 1, 0.3, 1] }}
               className="lg:col-span-8 xl:col-span-7"
@@ -198,7 +198,7 @@ export function HeroSection({
 
             {/* Right Column: Slide Controls + Masterplan Trigger */}
             <motion.div
-              initial={{ opacity: 0, y: 12 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.44, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
               className="lg:col-span-4 xl:col-span-5 flex flex-col items-stretch lg:items-end gap-3"
