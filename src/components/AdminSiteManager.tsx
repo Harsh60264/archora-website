@@ -87,7 +87,12 @@ export function HeroSettingsManager({
     setUploading(true);
     try {
       const dataUrl = await compressImageFileToDataUrl(file, 1440, 0.8);
-      setEditingSlide({ ...editingSlide, imageUrl: dataUrl, cropMode: 'full' });
+      setEditingSlide({
+        ...editingSlide,
+        imageUrl: dataUrl,
+        imageAvifUrl: undefined,
+        cropMode: 'full',
+      });
       showToast('Slide image uploaded & compressed.');
     } catch {
       showToast('Could not process that image file.');
@@ -314,7 +319,12 @@ export function HeroSettingsManager({
                   type="text"
                   value={editingSlide.imageUrl}
                   onChange={(e) =>
-                    setEditingSlide({ ...editingSlide, imageUrl: e.target.value, cropMode: 'full' })
+                    setEditingSlide({
+                      ...editingSlide,
+                      imageUrl: e.target.value,
+                      imageAvifUrl: undefined,
+                      cropMode: 'full',
+                    })
                   }
                   placeholder="/assets/aistudio/... or https://..."
                   className={INPUT_CLS}

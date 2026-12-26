@@ -92,16 +92,21 @@ export function HeroSection({
                 />
               </svg>
             ) : (
-              <img
-                src={activeSlide.imageUrl}
-                alt={activeSlide.label}
-                referrerPolicy="no-referrer"
-                loading="eager"
-                decoding="async"
-                className={`w-full h-full object-cover ${
-                  activeSlide.objectPosition === 'right' ? 'object-right' : 'object-center'
-                }`}
-              />
+              <picture className="w-full h-full">
+                {activeSlide.imageAvifUrl && (
+                  <source srcSet={activeSlide.imageAvifUrl} type="image/avif" />
+                )}
+                <img
+                  src={activeSlide.imageUrl}
+                  alt={activeSlide.label}
+                  referrerPolicy="no-referrer"
+                  loading="eager"
+                  decoding="async"
+                  className={`w-full h-full object-cover ${
+                    activeSlide.objectPosition === 'right' ? 'object-right' : 'object-center'
+                  }`}
+                />
+              </picture>
             )}
           </motion.div>
         </AnimatePresence>

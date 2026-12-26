@@ -242,6 +242,7 @@ export interface HeroSlide {
   label: string;
   caption: string;
   imageUrl: string;
+  imageAvifUrl?: string;
   cropMode: 'full' | 'svg-crop';
   objectPosition?: 'center' | 'right';
   viewBox?: string;
@@ -285,6 +286,7 @@ export const DEFAULT_HERO_SLIDES: HeroSlide[] = [
     label: 'Multispecialty Campus',
     caption: 'Daylight-driven hospital campus with clear emergency & visitor separation.',
     imageUrl: '/assets/aistudio/image_3eb88b8a-hero.webp',
+    imageAvifUrl: '/assets/aistudio/image_3eb88b8a-hero.avif',
     cropMode: 'full',
     objectPosition: 'right',
     enabled: true,
