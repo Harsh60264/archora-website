@@ -41,19 +41,19 @@ const PORTRAIT_CROPS: Record<RealPortraitId, PortraitCropSpec> = {
     imgH: 840,
   },
   vivek: {
-    src: '/assets/aistudio/image_a5eeefd9.png',
+    src: '/assets/aistudio/image_a5eeefd9.webp',
     viewBox: '495 268 232 262',
     imgW: 1283,
     imgH: 840,
   },
   aditya: {
-    src: '/assets/aistudio/image_a5eeefd9.png',
+    src: '/assets/aistudio/image_a5eeefd9.webp',
     viewBox: '749 268 232 224',
     imgW: 1283,
     imgH: 840,
   },
   kalpesh: {
-    src: '/assets/aistudio/image_a5eeefd9.png',
+    src: '/assets/aistudio/image_a5eeefd9.webp',
     viewBox: '1002 268 232 224',
     imgW: 1283,
     imgH: 840,
@@ -133,7 +133,7 @@ export const BUILT_IN_COVERS: Record<BuiltInCoverId, { label: string; spec: Cove
   licenses: {
     label: 'Hospital Compliance Desk',
     spec: {
-      src: '/assets/aistudio/image_d44d0796.png',
+      src: '/assets/aistudio/image_d44d0796.webp',
       viewBox: '568 614 414 212',
       imgW: 1666,
       imgH: 899,
@@ -142,7 +142,7 @@ export const BUILT_IN_COVERS: Record<BuiltInCoverId, { label: string; spec: Cove
   zoning: {
     label: 'Clinical Procedure Zoning',
     spec: {
-      src: '/assets/aistudio/image_d44d0796.png',
+      src: '/assets/aistudio/image_d44d0796.webp',
       viewBox: '1008 614 414 212',
       imgW: 1666,
       imgH: 899,
@@ -160,7 +160,7 @@ export const BUILT_IN_COVERS: Record<BuiltInCoverId, { label: string; spec: Cove
   'digital-ot': {
     label: 'Digitally Integrated OT Suite',
     spec: {
-      src: '/assets/aistudio/image_a5cfb5ce.png',
+      src: '/assets/aistudio/image_a5cfb5ce.webp',
       viewBox: '492 460 414 214',
       imgW: 1451,
       imgH: 940,
@@ -169,7 +169,7 @@ export const BUILT_IN_COVERS: Record<BuiltInCoverId, { label: string; spec: Cove
   'layout-mistakes': {
     label: 'Sunlit Hospital Atrium',
     spec: {
-      src: '/assets/aistudio/image_a5cfb5ce.png',
+      src: '/assets/aistudio/image_a5cfb5ce.webp',
       viewBox: '930 460 414 214',
       imgW: 1451,
       imgH: 940,
@@ -187,7 +187,7 @@ export const BUILT_IN_COVERS: Record<BuiltInCoverId, { label: string; spec: Cove
   timeline: {
     label: 'Daylight Clinical Corridor',
     spec: {
-      src: '/assets/aistudio/image_a7674e42.png',
+      src: '/assets/aistudio/image_a7674e42.webp',
       viewBox: '534 152 414 212',
       imgW: 1563,
       imgH: 817,
@@ -196,7 +196,7 @@ export const BUILT_IN_COVERS: Record<BuiltInCoverId, { label: string; spec: Cove
   'nature-view': {
     label: 'Biophilic Recovery Suite',
     spec: {
-      src: '/assets/aistudio/image_a7674e42.png',
+      src: '/assets/aistudio/image_a7674e42.webp',
       viewBox: '974 152 412 212',
       imgW: 1563,
       imgH: 817,
@@ -297,7 +297,7 @@ const PROJECT_PHOTO_CROPS: Record<RealProjectImageId, CoverCropSpec> = {
     imgH: 899,
   },
   'jogeshwari-redev': {
-    src: '/assets/aistudio/image_4813ce65.png',
+    src: '/assets/aistudio/image_4813ce65.webp',
     viewBox: '625 632 420 124',
     imgW: 1782,
     imgH: 924,
