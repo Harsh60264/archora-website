@@ -28,6 +28,7 @@ export function Navbar() {
     { path: "/", label: "Home" },
     { path: "/about", label: "About" },
     { path: "/services", label: "Services" },
+    { path: "/markets/africa", label: "Markets" },
     { path: "/facilities", label: "Facilities" },
     { path: "/projects", label: "Projects" },
     { path: "/why-us", label: "Why Us" },

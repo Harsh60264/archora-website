@@ -11,8 +11,11 @@ import { Layout } from "./components/Layout";
 import { ServiceDetailWrapper } from "./pages/ServiceDetailWrapper";
 import { FacilityDetailPage } from "./pages/FacilityDetailPage";
 import { ComplianceDetailPage } from "./pages/ComplianceDetailPage";
+import { AdminRoute } from "../admin/pages/AdminRoute";
+import { Markets } from "./pages/Markets";
 
 export const appRoutes = [
+  { path: "/admin", Component: AdminRoute },
   {
     path: "/",
     Component: Layout,
@@ -29,6 +32,7 @@ export const appRoutes = [
       { path: "journal", Component: Journal },
       { path: "journal/:id", Component: JournalPost },
       { path: "contact", Component: Contact },
+      { path: "markets/:region", Component: Markets },
     ],
   },
 ];

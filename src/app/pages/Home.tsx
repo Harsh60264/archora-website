@@ -29,16 +29,16 @@ function SEOHead() {
   return (
     <Helmet>
       {/* Primary Meta */}
-      <title>Hospital Architecture &amp; Design in India | ARCHORA</title>
-      <meta name="description" content="ARCHORA plans hospitals, clinics, modular OTs, ICUs and diagnostic centres across India with clinical workflows, NABH-aligned design and turnkey delivery." />
-      <meta name="keywords" content="hospital architecture India, hospital design, healthcare infrastructure, NABH-aligned hospital planning, modular OT design, ICU design, diagnostic centre design, turnkey hospital projects" />
+      <title>Specialized Healthcare Architecture &amp; Hospital Planning | ARCHORA</title>
+      <meta name="description" content="ARCHORA is a specialized healthcare architecture firm for hospitals and clinics across India, Africa, and international markets, combining clinical planning, compliance, engineering, and India turnkey delivery." />
+      <meta name="keywords" content="healthcare architecture firm, hospital planning, hospital architect Africa, JCI hospital design, NABH architecture, UK HTM HBN healthcare design, modular OT design, healthcare MEP engineering" />
       <link rel="canonical" href="https://www.archora.in/" />
 
       {/* Open Graph */}
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://www.archora.in/" />
-      <meta property="og:title" content="Hospital Architecture &amp; Design in India | ARCHORA" />
-      <meta property="og:description" content="ARCHORA plans hospitals, clinics, modular OTs, ICUs and diagnostic centres across India with clinical workflows, NABH-aligned design and turnkey delivery." />
+      <meta property="og:title" content="Specialized Healthcare Architecture &amp; Hospital Planning | ARCHORA" />
+      <meta property="og:description" content="ARCHORA delivers healthcare-exclusive architecture and planning for projects across India, Africa, and international markets." />
       <meta property="og:image" content="https://www.archora.in/og-image.jpg" />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
@@ -47,8 +47,8 @@ function SEOHead() {
 
       {/* Twitter Card */}
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Hospital Architecture &amp; Design in India | ARCHORA" />
-      <meta name="twitter:description" content="ARCHORA plans hospitals, clinics, modular OTs, ICUs and diagnostic centres across India with clinical workflows, NABH-aligned design and turnkey delivery." />
+      <meta name="twitter:title" content="Specialized Healthcare Architecture &amp; Hospital Planning | ARCHORA" />
+      <meta name="twitter:description" content="Healthcare architecture, clinical planning, compliance design, engineering, and India turnkey delivery." />
       <meta name="twitter:image" content="https://www.archora.in/og-image.jpg" />
 
       {/* Geo & Language */}
@@ -59,6 +59,32 @@ function SEOHead() {
 
       {/* Robots */}
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+      <script type="application/ld+json">{JSON.stringify({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["Organization", "ProfessionalService"],
+            "@id": "https://www.archora.in/#organization",
+            "name": "ARCHORA",
+            "url": "https://www.archora.in/",
+            "description": "Specialized healthcare architecture, planning, engineering, and project advisory for India, Africa, and international markets.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Thane",
+              "addressRegion": "Maharashtra",
+              "addressCountry": "IN"
+            },
+            "areaServed": ["India", "Africa", "Gulf"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.archora.in/#website",
+            "url": "https://www.archora.in/",
+            "name": "ARCHORA",
+            "publisher": { "@id": "https://www.archora.in/#organization" }
+          }
+        ]
+      })}</script>
 
     </Helmet>
   );
@@ -104,31 +130,10 @@ function AnimatedCounter({ to, suffix = "" }: { to: number; suffix?: string }) {
 const heroSlides = [
   {
     src: "/images/projects/gallery/binar-mp-03.png",
-    label: "01, Architecture",
-    tag: "India's Dedicated Partner",
-    headline: "India's Dedicated Healthcare Infrastructure Partner",
-    sub: "We design, build, and deliver hospitals, clinics, modular OTs, ICUs, laboratories, and medical colleges across India, under one roof.",
-  },
-  {
-    src: "/images/hero/hero-slide-2.jpg",
-    label: "02, Compliance",
-    tag: "NABH From Day One",
-    headline: "NABH-Compliant Design.\nFrom Day One.",
-    sub: "No retrofitting. No last-minute corrections. Every standard integrated from the very first drawing.",
-  },
-  {
-    src: "/images/hero/hero-slide-3.jpg",
-    label: "03, Delivery",
-    tag: "Single Accountability",
-    headline: "One Team. One Contract.\nFull Accountability.",
-    sub: "From concept to commissioning, ARCHORA takes complete responsibility so you don't manage 15 vendors alone.",
-  },
-  {
-    src: "/images/projects/gallery/binar-mp-06.png",
-    label: "04, Innovation",
-    tag: "Global Standards",
-    headline: "Global Standards. International Delivery.",
-    sub: "NHS-level healthcare infrastructure expertise meets India-specific clinical realities, in every project we deliver.",
+    label: "Healthcare Architecture",
+    tag: "India · Africa · International",
+    headline: "Healthcare Architecture Engineered for Clinical Excellence",
+    sub: "ARCHORA plans and designs accreditation-ready hospitals, clinics, and specialty centers worldwide—with practical India turnkey delivery through our execution partners.",
   },
 ];
 
@@ -149,7 +154,28 @@ const metrics = [
   { val: 20, suffix: "+", label: "Years Collective Experience" },
   { val: 100, suffix: "%", label: "Healthcare Projects Only" },
   { val: 10, suffix: "", label: "Core Service Disciplines" },
-  { val: 35, suffix: "+", label: "Facility Type Specialisations" },
+  { val: 35, suffix: "+", label: "Clinical Facility Typologies" },
+];
+
+const leadership = [
+  {
+    name: "Ar. Aditya Kashikar",
+    role: "Lead Healthcare Consultant",
+    image: "/images/team/aditya-kashikar.png",
+    bio: "Over 18 years of healthcare capital planning and infrastructure programme leadership, including NHS project experience.",
+  },
+  {
+    name: "Dr. Kalpesh Tarmale",
+    role: "Healthcare Advisor",
+    image: "/images/team/kalpesh.png",
+    bio: "Frontline clinical and hospital operations experience, validating workflows and facility needs from a practitioner perspective.",
+  },
+  {
+    name: "Ar. Vivek Patil",
+    role: "Director & Principal Architect",
+    image: "/images/team/vivek-patil.png",
+    bio: "Registered architect leading clinical planning, healthcare architecture, and integrated project delivery.",
+  },
 ];
 
 // ─────────────────────────────────────────────
@@ -197,9 +223,9 @@ export function Home() {
   const prev = useCallback(() => goTo((heroIndex - 1 + heroSlides.length) % heroSlides.length, -1), [heroIndex, goTo]);
 
   useEffect(() => {
-    timerRef.current = setInterval(next, 7000);
+    if (timerRef.current) clearInterval(timerRef.current);
     return () => { if (timerRef.current) clearInterval(timerRef.current); };
-  }, [next]);
+  }, []);
 
   const heroRef = useRef<HTMLElement>(null);
   const { scrollYProgress: heroScroll } = useScroll({ target: heroRef, offset: ["start start", "end start"] });
@@ -424,7 +450,6 @@ export function Home() {
                   src={heroSlides[heroIndex].src}
                   alt={heroSlides[heroIndex].headline}
                   style={{ width: "100%", height: "110%", objectFit: "cover", objectPosition: "center" }}
-                  fetchPriority="high"
                 />
               </motion.div>
               <div style={{ position: "absolute", inset: 0, background: "linear-gradient(110deg, rgba(4,28,46,0.6) 0%, rgba(4,28,46,0.34) 50%, rgba(4,28,46,0.08) 100%)" }} />
@@ -455,28 +480,12 @@ export function Home() {
           <div className="home-hero-content">
             <div className="home-hero-inner">
               <motion.div
-                style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 32 }}
-                initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
-              >
-                <span style={{ color: "rgba(255,255,255,0.3)", fontSize: 14, fontFamily: FONT }}>0{heroIndex + 1}</span>
-                <div style={{ position: "relative", height: 1, width: 60, background: "rgba(255,255,255,0.15)", overflow: "hidden" }}>
-                  <motion.div
-                    key={heroIndex}
-                    style={{ position: "absolute", inset: 0, background: C.teal, transformOrigin: "left" }}
-                    initial={{ scaleX: 0 }} animate={{ scaleX: 1 }}
-                    transition={{ duration: 7, ease: "linear" }}
-                  />
-                </div>
-                <span style={{ color: "rgba(255,255,255,0.2)", fontSize: 14, fontFamily: FONT }}>0{heroSlides.length}</span>
-              </motion.div>
-
-              <motion.div
                 style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 20 }}
                 initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
                 <span style={{ color: "rgba(255,255,255,0.90)", fontSize: 13, fontWeight: 700, letterSpacing: "0.28em", textTransform: "uppercase", fontFamily: FONT }}>
-                  Healthcare Infrastructure Partner
+                  Specialized Healthcare Architecture
                 </span>
               </motion.div>
 
@@ -514,41 +523,19 @@ export function Home() {
                 initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.9, delay: 0.58 }}
               >
-                <HeroBtn primary onClick={() => navigate("/contact")}>Book a Free Consultation</HeroBtn>
-                <HeroBtn onClick={() => navigate("/services")}>Explore Our Services</HeroBtn>
+                <HeroBtn primary onClick={() => navigate("/contact")}>Book a Project Scoping Call</HeroBtn>
+                <HeroBtn onClick={() => navigate("/projects")}>Explore Our Projects</HeroBtn>
               </motion.div>
 
               <motion.p
                 style={{ marginTop: 20, fontSize: 12, color: "rgba(255,255,255,0.25)", letterSpacing: "0.1em", fontFamily: FONT }}
                 initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.1 }}
               >
-                No obligation · No sales pressure · Honest expert advice
+                30-minute scoping review · Global consultancy · India turnkey delivery
               </motion.p>
             </div>
           </div>
 
-          {/* Bottom carousel controls */}
-          <div className="home-carousel-controls">
-            <NavBtn onClick={prev} aria-label="Previous slide">‹</NavBtn>
-            <div style={{ display: "flex", gap: 6 }} role="tablist" aria-label="Slide navigation">
-              {heroSlides.map((_, i) => (
-                <button
-                  key={i}
-                  role="tab"
-                  aria-selected={i === heroIndex}
-                  aria-label={`Slide ${i + 1}`}
-                  onClick={() => goTo(i, i > heroIndex ? 1 : -1)}
-                  style={{
-                    height: 2, border: "none", cursor: "pointer", padding: 0,
-                    width: i === heroIndex ? 44 : 18,
-                    background: i === heroIndex ? C.teal : "rgba(255,255,255,0.2)",
-                    transition: "all 0.3s ease",
-                  }}
-                />
-              ))}
-            </div>
-            <NavBtn onClick={next} aria-label="Next slide">›</NavBtn>
-          </div>
         </section>
 
         {/* ══════════════════════════════════════════
@@ -586,19 +573,19 @@ export function Home() {
               <motion.div {...fadeUp}>
                 <SectionLabel text="The Problem We Solve" light  />
                 <h2 id="problem-heading" style={{ color: C.white, fontSize: "clamp(1.9rem, 5vw, 3.4rem)", lineHeight: 1.18, marginBottom: 28, fontWeight: 400, fontFamily: FONT }}>
-                  Most Healthcare Facilities in India Are Built by the Wrong Team
+                  Hospitals Are Not Commercial Buildings
                 </h2>
 
                 {[
-                  "Building a hospital is not the same as building a commercial space. Clinical workflows, infection control, regulatory compliance, patient safety, and 24×7 operational demands make healthcare construction one of the most specialised disciplines in the built environment.",
-                  "Yet most hospitals in India are designed by general architects, built by general contractors, and coordinated by promoters left managing 15 different vendors on their own.",
+                  "General architects design for aesthetics; general contractors build for speed. Neither necessarily prevents flawed clinical workflows, infection-control failures, accreditation gaps, or costly rework after equipment arrives.",
+                  "Across India and emerging international markets, fragmented teams leave hospital promoters managing consultants, contractors, clinicians, and compliance requirements independently.",
                 ].map((text, i) => (
                   <p key={i} style={{ color: "rgba(255,255,255,0.95)", lineHeight: 1.85, marginBottom: 18, fontSize: 16, fontWeight: 400, fontFamily: FONT }}>{text}</p>
                 ))}
 
                 <div style={{ borderLeft: `3px solid ${C.red}`, paddingLeft: 20, marginBottom: 32, marginTop: 28 }}>
                   <p style={{ color: "rgba(192,57,43,0.85)", lineHeight: 1.8, fontStyle: "italic", margin: 0, fontSize: 16, fontWeight: 400, fontFamily: FONT }}>
-                    Facilities that fail NABH audits. Departments that don't function as clinicians need. Projects that run over budget and time.
+                    Facilities that fail audits. Departments that do not fit clinical workflows. Projects that lose time and capital to avoidable rework.
                   </p>
                 </div>
 
@@ -646,19 +633,19 @@ export function Home() {
               >
                 <SectionLabel text="Who We Are" />
                 <h2 id="whoweare-heading" style={{ color: C.navy, fontSize: "clamp(1.9rem, 5vw, 3.4rem)", lineHeight: 1.18, marginBottom: 24, fontWeight: 400, fontFamily: FONT }}>
-                  A Team That Works Exclusively in Healthcare Infrastructure
+                  Healthcare-Exclusive Architecture, Planning & Advisory
                 </h2>
                 <p style={{ color: "#111111", lineHeight: 1.85, marginBottom: 18, fontSize: 16, fontWeight: 400, fontFamily: FONT }}>
-                  ARCHORA is not a general architecture or construction firm that also takes healthcare projects. Every architect, every engineer, and every project manager works exclusively on healthcare facilities.
+                  ARCHORA is a specialized healthcare architecture firm working across India, Africa, the Gulf, and international markets. Our team integrates clinical workflows, compliance, engineering, and project governance from the earliest stage.
                 </p>
                 <p style={{ color: "#111111", lineHeight: 1.85, marginBottom: 32, fontSize: 16, fontWeight: 400, fontFamily: FONT }}>
-                  This focus means we understand the compliance standards, the clinical workflows, the infection control requirements, and the operational realities that make healthcare infrastructure different from every other building type.
+                  The same healthcare brief is delivered through two clear models: remote or cross-border architecture and advisory for global projects, and India-only turnkey delivery through coordinated execution partners.
                 </p>
 
                 <div style={{ display: "flex", alignItems: "center", gap: 14, padding: "16px 20px", background: C.navy, marginBottom: 36 }}>
                   <div style={{ width: 2, height: 36, background: C.teal, flexShrink: 0 }} />
                   <p style={{ color: C.teal, fontSize: 16, fontStyle: "italic", margin: 0, opacity: 0.9, lineHeight: 1.5, fontWeight: 400, fontFamily: FONT }}>
-                    One team. One point of accountability. From concept to commissioning.
+                    Global expertise. Local collaboration. One accountable design team.
                   </p>
                 </div>
 
@@ -695,9 +682,39 @@ export function Home() {
                 ))}
                 <div style={{ position: "absolute", bottom: 16, left: 16, background: C.navy, padding: "10px 16px", borderLeft: `3px solid ${C.red}`, maxWidth: "calc(100% - 32px)" }}>
                   <p style={{ color: C.white, fontSize: 15, margin: 0, fontFamily: FONT, fontWeight: 400 }}>Healthcare Only. Always.</p>
-                  <p style={{ color: "rgba(255,255,255,0.90)", fontSize: 12, margin: "4px 0 0", fontFamily: FONT, letterSpacing: "0.08em", fontWeight: 400 }}>Nothing outside infrastructure.</p>
+                  <p style={{ color: "rgba(255,255,255,0.90)", fontSize: 12, margin: "4px 0 0", fontFamily: FONT, letterSpacing: "0.08em", fontWeight: 400 }}>Architecture, planning &amp; delivery for healthcare.</p>
                 </div>
               </motion.div>
+            </div>
+          </div>
+        </section>
+
+        {/* ══════════════════════════════════════════
+            LEADERSHIP
+        ══════════════════════════════════════════ */}
+        <section aria-labelledby="leadership-heading" style={{ background: "#f1f5f7", padding: "80px 0" }}>
+          <div className="home-wrap">
+            <motion.div style={{ textAlign: "center", marginBottom: 44 }} {...fadeUp}>
+              <SectionLabel text="Leadership" centered />
+              <h2 id="leadership-heading" style={{ color: C.navy, fontSize: "clamp(1.9rem, 5vw, 3.4rem)", lineHeight: 1.18, margin: "0 auto 18px", maxWidth: 900, fontWeight: 400, fontFamily: FONT }}>
+                Architecture, Programme Leadership &amp; Clinical Practice
+              </h2>
+              <p style={{ color: "#31515f", maxWidth: 720, margin: "0 auto", lineHeight: 1.75, fontSize: 16, fontFamily: FONT }}>
+                Senior healthcare expertise keeps clinical needs, design decisions, compliance, and delivery aligned.
+              </p>
+            </motion.div>
+
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 18 }}>
+              {leadership.map((leader) => (
+                <motion.article key={leader.name} {...fadeUp} style={{ background: C.white, border: "1px solid rgba(15,76,117,0.10)", overflow: "hidden" }}>
+                  <img src={leader.image} alt={leader.name} style={{ width: "100%", height: 260, objectFit: "cover", display: "block" }} loading="lazy" />
+                  <div style={{ padding: 22 }}>
+                    <p style={{ color: C.blue, fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", margin: "0 0 8px", fontFamily: FONT }}>{leader.role}</p>
+                    <h3 style={{ color: C.navy, fontSize: 20, margin: "0 0 10px", fontFamily: FONT }}>{leader.name}</h3>
+                    <p style={{ color: "#31515f", fontSize: 14, lineHeight: 1.7, margin: 0, fontFamily: FONT }}>{leader.bio}</p>
+                  </div>
+                </motion.article>
+              ))}
             </div>
           </div>
         </section>
@@ -715,7 +732,7 @@ export function Home() {
                 className={`home-metric-cell${i < 3 ? " has-border" : ""}`}
               >
                 <div style={{ fontSize: 40, color: C.white, fontFamily: FONT, lineHeight: 1, marginBottom: 8, fontWeight: 400 }}>
-                  <AnimatedCounter to={m.val} suffix={m.suffix} />
+                  {m.val}{m.suffix}
                 </div>
                 <p style={{ color: "rgba(255,255,255,0.6)", fontSize: 12.5, textTransform: "uppercase", letterSpacing: "0.16em", lineHeight: 1.5, margin: 0, fontFamily: FONT, fontWeight: 400 }}>
                   {m.label}
@@ -733,10 +750,10 @@ export function Home() {
             <motion.div style={{ marginBottom: 56, textAlign: "center" }} {...fadeUp}>
               <SectionLabel text="What We Do" light centered />
               <h2 id="services-heading" style={{ color: C.white, fontSize: "clamp(1.9rem, 5vw, 3.4rem)", fontWeight: 400, fontFamily: FONT, margin: "0 auto 16px" }}>
-                Everything You Need to Design, Build & Deliver
+                Global Architecture &amp; Advisory, plus India Turnkey Delivery
               </h2>
               <p style={{ color: "rgba(255,255,255,0.90)", maxWidth: 520, margin: "0 auto", lineHeight: 1.75, fontSize: 16, fontWeight: 400, fontFamily: FONT }}>
-                ARCHORA provides the complete range of healthcare infrastructure services under one roof.
+                Choose cross-border healthcare design and PMC, or coordinated India-only turnkey execution.
               </p>
             </motion.div>
 

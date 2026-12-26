@@ -2,6 +2,7 @@ import { useState, useRef } from "react";
 import { Link } from "react-router";
 import { motion, AnimatePresence, useInView } from "motion/react";
 import { Helmet } from "react-helmet";
+import { submitInquiry } from "../../admin/lib/archoraStore";
 
 // ─────────────────────────────────────────────
 // DESIGN TOKENS (matching Home.tsx)
@@ -171,6 +172,25 @@ function FormTextarea({ id, label, placeholder, rows = 5, required }: { id: stri
   );
 }
 
+function FormSelect({ id, label, options, required }: { id: string; label: string; options: string[]; required?: boolean }) {
+  const [focused, setFocused] = useState(false);
+  return (
+    <div>
+      <label htmlFor={id} style={labelStyle}>{label}{required && <span style={{ color: C.red, marginLeft: 4 }}>*</span>}</label>
+      <select
+        id={id}
+        name={id}
+        required={required}
+        onFocus={() => setFocused(true)}
+        onBlur={() => setFocused(false)}
+        style={{ ...inputStyle, borderColor: focused ? "rgba(75,204,212,0.6)" : "rgba(75,204,212,0.18)", background: focused ? "rgba(75,204,212,0.05)" : "#0a2233", color: C.white }}
+      >
+        {options.map((option) => <option key={option} value={option} style={{ background: "#0a2233", color: C.white }}>{option}</option>)}
+      </select>
+    </div>
+  );
+}
+
 // ─────────────────────────────────────────────
 // DATA
 // ─────────────────────────────────────────────
@@ -211,6 +231,7 @@ export function Contact() {
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const [submitWarning, setSubmitWarning] = useState<string | null>(null);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -240,6 +261,25 @@ export function Contact() {
 
       if (result.success) {
         setSubmitted(true);
+        try {
+          await submitInquiry({
+            fullName: String(formData.get("fullName") ?? ""),
+            phone: String(formData.get("phone") ?? ""),
+            email: String(formData.get("email") ?? ""),
+            city: String(formData.get("city") ?? ""),
+            brief: [
+              `Project country: ${String(formData.get("projectCountry") ?? "")}`,
+              `Required scope: ${String(formData.get("projectScope") ?? "")}`,
+              `Message: ${String(formData.get("message") ?? "")}`,
+            ].join("\n"),
+          });
+        } catch (error) {
+          setSubmitWarning(
+            error instanceof Error
+              ? `Your enquiry was emailed, but could not be added to the admin inbox: ${error.message}`
+              : "Your enquiry was emailed, but could not be added to the admin inbox."
+          );
+        }
       } else {
         setSubmitError("Something went wrong sending your enquiry. Please try WhatsApp instead, or email us directly.");
       }
@@ -398,6 +438,11 @@ export function Contact() {
                       <p style={{ color: "rgba(255,255,255,0.5)", fontSize: 16, lineHeight: 1.75, maxWidth: 360, margin: "0 auto 28px" }}>
                         Our team will get back to you within 24 working hours. For urgent queries, WhatsApp us directly.
                       </p>
+                      {submitWarning && (
+                        <p role="alert" style={{ color: "#fca5a5", fontSize: 13, lineHeight: 1.6, maxWidth: 500, margin: "0 auto 20px" }}>
+                          {submitWarning}
+                        </p>
+                      )}
                       <a
                         href="https://wa.me/917218444700?text=Hi%20ARCHORA%2C%20I%20am%20interested%20in%20discussing%20a%20healthcare%20infrastructure%20project."
                         target="_blank" rel="noopener noreferrer"
@@ -437,6 +482,26 @@ export function Contact() {
                         </FieldGroup>
                         <FieldGroup delay={0.2}>
                           <FormInput id="city" label="City / Project Location" placeholder="Mumbai, Maharashtra" />
+                        </FieldGroup>
+                      </div>
+
+                      {/* Row 3: Project country + scope */}
+                      <div className="contact-form-row">
+                        <FieldGroup delay={0.25}>
+                          <FormSelect
+                            id="projectCountry"
+                            label="Project Country"
+                            required
+                            options={["India", "Africa", "Gulf / Middle East", "Other International Market"]}
+                          />
+                        </FieldGroup>
+                        <FieldGroup delay={0.25}>
+                          <FormSelect
+                            id="projectScope"
+                            label="Required Scope"
+                            required
+                            options={["Architecture & Hospital Planning", "Compliance & Engineering", "PMC / Project Management", "India Turnkey Execution", "Medical Equipment Planning", "Feasibility / DPR"]}
+                          />
                         </FieldGroup>
                       </div>
 

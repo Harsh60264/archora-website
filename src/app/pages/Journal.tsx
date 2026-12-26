@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { motion, AnimatePresence } from "motion/react";
 import { Calendar, Clock, ArrowRight } from "lucide-react";
 import { Helmet } from "react-helmet";
+import { loadPublishedJournalArticles } from "../../admin/lib/publicJournal";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // SEO
@@ -142,7 +143,7 @@ const C = {
 // ARTICLE DATA
 // ─────────────────────────────────────────────────────────────────────────────
 export interface ArticleMeta {
-  id: number;
+  id: number | string;
   slug: string;
   category: string;
   title: string;
@@ -284,8 +285,6 @@ const categoryColors: Record<string, { bg: string; text: string; border: string 
   "Hospital Planning":     { bg: "rgba(74,26,110,0.1)",   text: "#4a1a6e", border: "rgba(74,26,110,0.2)" },
   "Trends":                { bg: "rgba(74,26,110,0.1)",   text: "#4a1a6e", border: "rgba(74,26,110,0.2)" },
 };
-
-const allCategories = ["All", ...Array.from(new Set(articlesMeta.map(a => a.category)))];
 
 // ─────────────────────────────────────────────────────────────────────────────
 // SHARED DECORATIONS
@@ -474,6 +473,41 @@ export function Journal() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [email, setEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
+  const [cmsArticles, setCmsArticles] = useState<ArticleMeta[] | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    loadPublishedJournalArticles()
+      .then((loaded) => {
+        if (active) {
+          setCmsArticles(loaded.map((article) => ({
+            id: article.id,
+            slug: article.slug,
+            category: article.category,
+            title: article.title,
+            excerpt: article.excerpt,
+            date: article.date,
+            readTime: article.readTime,
+            author: article.author,
+            tags: article.tags,
+            image: article.image,
+          })));
+        }
+      })
+      .catch((error: unknown) => {
+        console.error(error instanceof Error ? error.message : "Could not load published journal articles.");
+        if (active) setCmsArticles([]);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const publishedSlugs = new Set((cmsArticles ?? []).map((article) => article.slug));
+  const visibleArticles = cmsArticles
+    ? [...cmsArticles, ...articlesMeta.filter((article) => !publishedSlugs.has(article.slug))]
+    : articlesMeta;
+  const allCategories = ["All", ...Array.from(new Set(visibleArticles.map((article) => article.category)))];
 
   function handleSubscribe() {
     if (!email || !email.includes("@")) return;
@@ -482,8 +516,8 @@ export function Journal() {
   }
 
   const filtered = activeCategory === "All"
-    ? articlesMeta
-    : articlesMeta.filter(a => a.category === activeCategory);
+    ? visibleArticles
+    : visibleArticles.filter(a => a.category === activeCategory);
 
   const featured = filtered[0];
   const rest = filtered.slice(1);

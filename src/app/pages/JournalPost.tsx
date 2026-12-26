@@ -1,10 +1,11 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router";
 import { motion, AnimatePresence } from "motion/react";
 import { ArrowLeft, Calendar, Clock, ArrowRight } from "lucide-react";
 import { Helmet } from "react-helmet";
 import { enrichMetaDescription } from "../seo";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { loadPublishedJournalArticle, type PublicJournalArticle } from "../../admin/lib/publicJournal";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // TYPES
@@ -21,7 +22,7 @@ type ContentBlock =
   | { type: "faq"; items: { q: string; a: string }[] };
 
 interface Article {
-  id: number;
+  id: number | string;
   slug: string;
   category: string;
   title: string;
@@ -2152,16 +2153,50 @@ const responsiveStyles = `
   }
 `;
 
+function fromPublicArticle(article: PublicJournalArticle): Article {
+  return {
+    ...article,
+    content: article.content,
+  };
+}
+
 // ─────────────────────────────────────────────────────────────────────────────
 // MAIN PAGE COMPONENT
 // ─────────────────────────────────────────────────────────────────────────────
 export function JournalPost() {
   const { id } = useParams();
-  const article = articles.find(
+  const [cmsArticle, setCmsArticle] = useState<Article | null>(null);
+  const [cmsLoaded, setCmsLoaded] = useState(false);
+
+  useEffect(() => {
+    if (!id) return;
+    let active = true;
+    setCmsArticle(null);
+    setCmsLoaded(false);
+    loadPublishedJournalArticle(id)
+      .then((loaded) => {
+        if (active && loaded) setCmsArticle(fromPublicArticle(loaded));
+      })
+      .catch((error: unknown) => {
+        console.error(error instanceof Error ? error.message : "Could not load published journal article.");
+      })
+      .finally(() => {
+        if (active) setCmsLoaded(true);
+      });
+    return () => {
+      active = false;
+    };
+  }, [id]);
+
+  const staticArticle = articles.find(
     (a) => String(a.id) === String(id) || a.slug === id
   );
+  const article = cmsArticle?.slug === id ? cmsArticle : staticArticle;
 
   if (!article) {
+    if (!cmsLoaded) {
+      return <div style={{ minHeight: "100vh", display: "grid", placeItems: "center" }}>Loading article…</div>;
+    }
     return (
       <div
         style={{
@@ -2374,7 +2409,7 @@ export function JournalPost() {
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.09, duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
                 >
-                  <Link to={`/journal/${rel.id}`} style={{ textDecoration: "none" }}>
+                  <Link to={`/journal/${rel.slug}`} style={{ textDecoration: "none" }}>
                     <div
                       style={{
                         borderRadius: 12,

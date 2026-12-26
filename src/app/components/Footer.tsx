@@ -12,14 +12,15 @@ export function Footer() {
   const quickLinks = [
     { to: "/about", label: "About Us" },
     { to: "/services", label: "Services" },
+    { to: "/markets/africa", label: "Africa Projects" },
+    { to: "/markets/india", label: "India Delivery" },
     { to: "/projects", label: "Projects" },
-    { to: "/why-us", label: "Why Us" },
     { to: "/journal", label: "Journal" },
   ];
 
   const services = [
     "Hospital Planning",
-    "Interior Design",
+    "Hospital Interior Architecture",
     "ICU Design",
     "Turnkey Projects",
     "Compliance Planning",
@@ -383,7 +384,7 @@ export function Footer() {
               <div className="footer-col-head">Get in Touch</div>
               <div className="footer-contact-row">
                 <MapPin className="footer-contact-icon" size={14} />
-                <span>903 Niramaya Heights, Parsik Nagar, Kalwa,<br />Thane East, Thane, 400605, Maharashtra</span>
+                <span>Thane, Mumbai Metropolitan Region, India<br />Serving India, Africa &amp; International Markets</span>
               </div>
               <div className="footer-contact-row">
                 <Phone className="footer-contact-icon" size={14} />
