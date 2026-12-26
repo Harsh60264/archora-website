@@ -96,7 +96,11 @@ export function HeroSection({
                 src={activeSlide.imageUrl}
                 alt={activeSlide.label}
                 referrerPolicy="no-referrer"
-                className="w-full h-full object-cover object-center"
+                loading="eager"
+                decoding="async"
+                className={`w-full h-full object-cover ${
+                  activeSlide.objectPosition === 'right' ? 'object-right' : 'object-center'
+                }`}
               />
             )}
           </motion.div>

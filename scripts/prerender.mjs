@@ -222,7 +222,7 @@ try {
     if (pathname === '/') {
       document = document.replace(
         '</head>',
-        '<link rel="preload" as="image" href="/assets/aistudio/image_3eb88b8a.webp" fetchpriority="high" />\n</head>',
+        '<link rel="preload" as="image" href="/assets/aistudio/image_3eb88b8a-hero.webp" fetchpriority="high" />\n</head>',
       );
     }
 
@@ -277,7 +277,7 @@ try {
       throw new Error(`${pathname} prerendered output does not match its route SEO metadata.`);
     }
     const hasHeroPreload = document.includes(
-      'rel="preload" as="image" href="/assets/aistudio/image_3eb88b8a.webp" fetchpriority="high"',
+      'rel="preload" as="image" href="/assets/aistudio/image_3eb88b8a-hero.webp" fetchpriority="high"',
     );
     if (hasHeroPreload !== (pathname === '/')) {
       throw new Error(`${pathname} has an unexpected homepage hero image preload.`);

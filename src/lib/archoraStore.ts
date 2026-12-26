@@ -243,6 +243,7 @@ export interface HeroSlide {
   caption: string;
   imageUrl: string;
   cropMode: 'full' | 'svg-crop';
+  objectPosition?: 'center' | 'right';
   viewBox?: string;
   imgW?: number;
   imgH?: number;
@@ -283,11 +284,9 @@ export const DEFAULT_HERO_SLIDES: HeroSlide[] = [
     id: 'slide-daylight-campus',
     label: 'Multispecialty Campus',
     caption: 'Daylight-driven hospital campus with clear emergency & visitor separation.',
-    imageUrl: '/assets/aistudio/image_3eb88b8a.webp',
-    cropMode: 'svg-crop',
-    viewBox: '0 22 1248 702',
-    imgW: 1248,
-    imgH: 832,
+    imageUrl: '/assets/aistudio/image_3eb88b8a-hero.webp',
+    cropMode: 'full',
+    objectPosition: 'right',
     enabled: true,
   },
   {
