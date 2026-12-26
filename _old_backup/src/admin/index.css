@@ -1,0 +1,263 @@
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-obsidian: #07101f;
+  --color-obsidian-soft: #0c1a30;
+  --color-sapphire: #102442;
+  --color-gold-light: #ecc878;
+  --color-gold-deep: #c9963e;
+  --color-cyan-cad: #38bdf8;
+  --color-teal-care: #2dd4bf;
+}
+
+.archora-admin-root {
+  min-height: 100vh;
+  overflow-x: clip;
+  background-color: #07101f;
+  color: #f4f7fc;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.archora-admin-root .no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.archora-admin-root .no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Atmospheric alternating architectural section bands */
+.band-sapphire {
+  background:
+    radial-gradient(ellipse 68% 55% at 14% 0%, rgba(56, 189, 248, 0.13) 0%, transparent 65%),
+    radial-gradient(ellipse 52% 45% at 88% 100%, rgba(229, 191, 112, 0.1) 0%, transparent 65%),
+    linear-gradient(180deg, #071122 0%, #09162b 100%);
+}
+
+.band-twilight {
+  background:
+    radial-gradient(ellipse 60% 52% at 84% 12%, rgba(45, 212, 191, 0.11) 0%, transparent 62%),
+    radial-gradient(ellipse 55% 48% at 12% 90%, rgba(56, 189, 248, 0.1) 0%, transparent 62%),
+    linear-gradient(180deg, #0c1a31 0%, #0e1f3a 52%, #0b182e 100%);
+}
+
+.band-clinical {
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 0%, rgba(14, 165, 233, 0.16) 0%, transparent 66%),
+    radial-gradient(ellipse 55% 50% at 92% 85%, rgba(45, 212, 191, 0.12) 0%, transparent 62%),
+    linear-gradient(160deg, #09182e 0%, #0c223b 50%, #081529 100%);
+}
+
+.band-gold-cta {
+  background:
+    radial-gradient(ellipse 65% 70% at 50% 50%, rgba(236, 200, 120, 0.2) 0%, rgba(56, 189, 248, 0.08) 42%, transparent 72%),
+    linear-gradient(180deg, #0b182d 0%, #0f1f36 52%, #071121 100%);
+}
+
+/* Subtle architectural CAD grid canvas */
+.cad-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(125, 211, 252, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(236, 200, 120, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.cad-grid-fine {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Dimensional sapphire frosted glass panel with specular highlight */
+.glass-panel {
+  background: linear-gradient(155deg, rgba(19, 36, 64, 0.78) 0%, rgba(10, 21, 41, 0.86) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(148, 202, 255, 0.16);
+  box-shadow:
+    0 12px 32px -18px rgba(2, 8, 20, 0.82),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition:
+    border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    background 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(236, 200, 120, 0.56);
+  background: linear-gradient(155deg, rgba(25, 48, 82, 0.88) 0%, rgba(13, 27, 50, 0.92) 100%);
+  box-shadow:
+    0 20px 44px -18px rgba(2, 8, 22, 0.9),
+    0 0 0 1px rgba(236, 200, 120, 0.16),
+    0 0 32px -10px rgba(56, 189, 248, 0.24),
+    inset 0 1px 0 rgba(246, 226, 179, 0.28);
+}
+
+.glass-nav {
+  background: linear-gradient(180deg, rgba(16, 32, 58, 0.82) 0%, rgba(9, 19, 36, 0.78) 100%);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(148, 202, 255, 0.19);
+  box-shadow:
+    0 20px 50px -20px rgba(2, 8, 22, 0.82),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -1px 0 rgba(236, 200, 120, 0.16);
+}
+
+/* Tonal accent glass surfaces for visual variety */
+.surface-gold-tint {
+  background:
+    radial-gradient(circle at 12% 0%, rgba(236, 200, 120, 0.16) 0%, transparent 58%),
+    linear-gradient(155deg, rgba(28, 38, 60, 0.86) 0%, rgba(12, 22, 42, 0.9) 100%);
+  border-color: rgba(236, 200, 120, 0.34);
+}
+
+.surface-azure-tint {
+  background:
+    radial-gradient(circle at 90% 0%, rgba(56, 189, 248, 0.18) 0%, transparent 58%),
+    linear-gradient(155deg, rgba(16, 40, 72, 0.86) 0%, rgba(9, 22, 44, 0.9) 100%);
+  border-color: rgba(56, 189, 248, 0.32);
+}
+
+.surface-teal-tint {
+  background:
+    radial-gradient(circle at 88% 8%, rgba(45, 212, 191, 0.16) 0%, transparent 58%),
+    linear-gradient(155deg, rgba(14, 42, 62, 0.86) 0%, rgba(9, 24, 40, 0.9) 100%);
+  border-color: rgba(45, 212, 191, 0.3);
+}
+
+/* Luminous brushed champagne-brass gradient button */
+.btn-gold {
+  background: linear-gradient(135deg, #f8e5b4 0%, #ecc673 46%, #cc973d 100%);
+  color: #07101f;
+  box-shadow:
+    0 0 26px -4px rgba(236, 198, 115, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  transition:
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 180ms ease;
+}
+
+.btn-gold:hover {
+  filter: brightness(1.06);
+  box-shadow:
+    0 0 36px -2px rgba(236, 198, 115, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  transform: translateY(-1px);
+}
+
+.btn-gold:active {
+  transform: translateY(0px) scale(0.99);
+}
+
+/* Luminous azure-to-gold secondary action accent */
+.btn-azure {
+  background: linear-gradient(135deg, #7dd3fc 0%, #38bdf8 50%, #0ea5e9 100%);
+  color: #061325;
+  box-shadow:
+    0 0 24px -6px rgba(56, 189, 248, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  transition:
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 180ms ease;
+}
+
+.btn-azure:hover {
+  filter: brightness(1.06);
+  box-shadow:
+    0 0 32px -2px rgba(56, 189, 248, 0.72),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  transform: translateY(-1px);
+}
+
+/* Luminous pure white hero CTA */
+.btn-white-glow {
+  background: linear-gradient(180deg, #ffffff 0%, #eaf3ff 100%);
+  color: #07101f;
+  box-shadow:
+    0 0 32px -4px rgba(186, 230, 253, 0.55),
+    0 12px 26px -10px rgba(2, 8, 22, 0.7);
+  transition:
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-white-glow:hover {
+  box-shadow:
+    0 0 44px -2px rgba(236, 200, 120, 0.65),
+    0 16px 30px -10px rgba(2, 8, 22, 0.75);
+  transform: translateY(-1px);
+}
+
+.btn-white-glow:active {
+  transform: translateY(0px) scale(0.99);
+}
+
+/* Harmonized gradient text tokens */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #faecc4 0%, #ecc673 48%, #d29c42 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-azure-gradient {
+  background: linear-gradient(135deg, #e0f2fe 0%, #7dd3fc 52%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-teal-gradient {
+  background: linear-gradient(135deg, #ccfbf1 0%, #5eead4 52%, #14b8a6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle slow Ken Burns zoom for hero architectural visual */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.055) translate3d(-0.8%, -0.5%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 28s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ken-burns {
+    animation: none;
+  }
+}
+
+/* Custom scrollbar matching Midnight Sapphire & Champagne Brass */
+.archora-admin-root::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.archora-admin-root::-webkit-scrollbar-track {
+  background: #060e1c;
+}
+.archora-admin-root::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.38), rgba(236, 200, 120, 0.42));
+  border-radius: 999px;
+}
+.archora-admin-root::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.65), rgba(236, 200, 120, 0.68));
+}
