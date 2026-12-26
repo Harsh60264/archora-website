@@ -27,6 +27,7 @@ export interface LeaderItem {
   initials: string;
   portraitId: RealPortraitId;
   customImageUrl?: string;
+  linkedinUrl?: string;
   role: string;
   credential: string;
   bio: string;
@@ -287,6 +288,7 @@ export const LEADERSHIP_TEAM: LeaderItem[] = [
     "name": "Prasad Patil",
     "initials": "PP",
     "portraitId": "prasad",
+    "linkedinUrl": "https://www.linkedin.com/in/prasad-patil/",
     "role": "Founder & CEO",
     "credential": "MSc Rennes School of Business · Global Operations",
     "bio": "Leads ARCHORA with a mission to replace fragmented, multi-vendor hospital construction with a single-window delivery system aligning strategy, budgets, and commissioning across India and MENA.",
@@ -316,6 +318,7 @@ export const LEADERSHIP_TEAM: LeaderItem[] = [
     "name": "Ar. Vivek Patil",
     "initials": "VP",
     "portraitId": "vivek",
+    "linkedinUrl": "https://www.linkedin.com/in/ar-vivek-patil/",
     "role": "Director & Principal Architect",
     "credential": "COA Registered Architect · B.Arch, Mumbai University",
     "bio": "Registered Architect leading NABH & JCI compliant hospital architecture, modular OT/ICU design, clinical zoning, and turnkey execution across India.",
@@ -347,6 +350,7 @@ export const LEADERSHIP_TEAM: LeaderItem[] = [
     "name": "Ar. Aditya Kashikar",
     "initials": "AK",
     "portraitId": "aditya",
+    "linkedinUrl": "https://www.linkedin.com/in/aditya-kashikar/",
     "role": "Lead Healthcare Consultant",
     "credential": "18+ Yrs UK NHS Programmes · NEC3/4 Accredited PM",
     "bio": "Brings over 18 years of healthcare capital planning and programme leadership from the UK NHS to optimise hospital governance, procurement, and clinical flows in India.",

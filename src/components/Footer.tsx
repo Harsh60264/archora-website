@@ -1,4 +1,14 @@
-import { ArrowRight, Mail, MapPin, Phone, Shield } from 'lucide-react';
+import {
+  ArrowRight,
+  Facebook,
+  Instagram,
+  Linkedin,
+  Mail,
+  MapPin,
+  Phone,
+  Shield,
+  Youtube,
+} from 'lucide-react';
 import { FOOTER_NAV_ITEMS, HQ_DETAILS } from '../data/archoraData';
 import type { PageRoute } from '../hooks/usePageSeo';
 import type { SiteSettings } from '../lib/archoraStore';
@@ -15,6 +25,12 @@ export function Footer({ onNavigate, settings }: FooterProps) {
   const email = settings?.email || HQ_DETAILS.email;
   const footerSummary = settings?.footerSummary || HQ_DETAILS.footerSummary;
   const hours = settings?.hours || HQ_DETAILS.hours;
+  const socialLinks = [
+    { label: 'Instagram', href: 'https://www.instagram.com/archoraofficial', icon: Instagram },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/archora/?viewAsMember=true', icon: Linkedin },
+    { label: 'Facebook', href: 'https://www.facebook.com/share/1EpNTof8Wi/?mibextid=wwXIfr', icon: Facebook },
+    { label: 'YouTube', href: 'https://www.youtube.com/@Archoraofficial', icon: Youtube },
+  ];
   return (
     <footer className="bg-[#081C38] text-white border-t border-[#163661]">
       <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-10 py-14 lg:py-16">
@@ -194,6 +210,21 @@ export function Footer({ onNavigate, settings }: FooterProps) {
           </p>
           <div className="flex flex-wrap items-center gap-5">
             <span>{hours}</span>
+            <div className="flex items-center gap-2" aria-label="ARCHORA social media">
+              {socialLinks.map(({ label, href, icon: Icon }) => (
+                <a
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={label}
+                  title={label}
+                  className="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 text-slate-300 transition-colors hover:border-[#93C5FD] hover:text-white"
+                >
+                  <Icon className="h-4 w-4" />
+                </a>
+              ))}
+            </div>
             <a
               href="#/admin"
               onClick={(e) => {

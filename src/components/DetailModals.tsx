@@ -12,6 +12,7 @@ import {
   Award,
   Briefcase,
   BookOpen,
+  Linkedin,
 } from 'lucide-react';
 import type {
   ProjectCaseStudy,
@@ -705,9 +706,23 @@ export function LeaderProfileModal({ leader, onClose, onConnect }: LeaderProfile
                 </div>
 
                 <div className="mt-8 pt-5 border-t border-[#DCE4EF] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                  <span className="text-[12px] font-medium text-[#64748B]">
-                    ARCHORA Leadership Desk
-                  </span>
+                  <div className="flex items-center gap-3">
+                    <span className="text-[12px] font-medium text-[#64748B]">
+                      ARCHORA Leadership Desk
+                    </span>
+                    {leader.linkedinUrl && (
+                      <a
+                        href={leader.linkedinUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`View ${leader.name} on LinkedIn`}
+                        title="LinkedIn Profile"
+                        className="flex h-8 w-8 items-center justify-center rounded-full border border-[#C6D8EC] text-[#0F4C9C] transition-colors hover:bg-[#EDF3FA]"
+                      >
+                        <Linkedin className="h-4 w-4" />
+                      </a>
+                    )}
+                  </div>
                   <button
                     type="button"
                     onClick={() => {

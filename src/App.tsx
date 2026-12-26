@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback, useMemo } from 'react';
 import { MotionConfig, AnimatePresence, motion } from 'framer-motion';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
+import { WhatsAppFloatButton } from './components/WhatsAppFloatButton';
 import { MasterplanModal } from './components/MasterplanModal';
 import { CaseStudyModal, ArticleModal } from './components/DetailModals';
 import { HomePage } from './pages/HomePage';
@@ -295,6 +296,7 @@ export default function App() {
         </main>
 
         <Footer settings={siteSettings} onNavigate={navigate} />
+        <WhatsAppFloatButton />
 
         <MasterplanModal
           open={masterplanOpen}
